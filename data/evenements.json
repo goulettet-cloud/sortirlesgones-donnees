@@ -1,31 +1,5 @@
 [
  {
-  "id": "dt-e6b590ca-f664-3ee1-a48e-1fff0ce7393e",
-  "source": "datatourisme",
-  "source_id": "https://data.datatourisme.fr/13/e6b590ca-f664-3ee1-a48e-1fff0ce7393e",
-  "source_url": "https://www.gadagne-lyon.fr/",
-  "titre": "Les pieds dans l'eau - Vivre avec le Rhône et la Saône",
-  "date": "2026-12-02",
-  "debut": "2026-01-01",
-  "fin": "2026-12-31",
-  "heure": "",
-  "lieu": {
-   "adresse": "1 place du Petit Collège Musée d'Histoire de Lyon - Musées Gadagne",
-   "commune": "Lyon 5e Arrondissement",
-   "cp": "69005",
-   "lat": 45.763901,
-   "lng": 4.827674
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "ExhibitionEvent",
-  "statut": "publie",
-  "licence": "Licence Ouverte 2.0",
-  "attribution": "DATAtourisme / Lyon Tourisme et Congrès / ONLYLYON Tourisme",
-  "maj_le": "2026-07-20"
- },
- {
   "id": "dt-fac76d39-8571-3f15-8a74-cad029b71e65",
   "source": "datatourisme",
   "source_id": "https://data.datatourisme.fr/13/fac76d39-8571-3f15-8a74-cad029b71e65",
