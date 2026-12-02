@@ -11,7 +11,9 @@ const JOURS = 90;                            // on garde les événements des 90
 // Métropole de Lyon : codes postaux 69xxx + cadre géographique (approximation à affiner)
 const BBOX = { latMin: 45.64, latMax: 45.93, lngMin: 4.68, lngMax: 5.08 };
 
-const OUI = ['jeune public', 'enfant', 'famille', 'familial', 'conte', 'marionnette', 'guignol', 'atelier', 'bébé', 'bebe', 'tout-petit', 'goûter', 'gouter', 'ciné-goûter', 'chasse aux trésors', 'chasse aux oeufs', 'kids', 'junior', 'dès 3 ans', 'des 3 ans', 'dès 6 ans', 'des 6 ans', 'lecture', 'ludothèque', 'jeux'];
+// Mots-clés forts : public enfant certain -> publié. Mots-clés faibles : possible -> « à vérifier ».
+const OUI = ['jeune public', 'enfant', 'conte', 'marionnette', 'guignol', 'bebe', 'tout-petit', 'tout petit', 'cine-gouter', 'cine gouter', 'kids', 'junior', 'chasse aux tresors', 'chasse aux oeufs', 'pere noel', 'spectacle familial'];
+const PEUT_ETRE = ['famille', 'familial', 'atelier', 'lecture', 'ludotheque', 'jeux', 'gouter', 'tous publics', 'tout public', 'cirque', 'magie', 'animaux', 'ferme', 'dinosaure'];
 const NON = ['salon professionnel', 'b2b', 'dégustation', 'degustation', 'vin ', 'oenolog', 'œnolog', 'soirée', 'clubbing', 'afterwork', 'dj set', 'speed dating', 'réservé aux adultes', '18 ans et plus', '+18', 'conférence', 'colloque', 'congrès', 'assemblée générale'];
 
 // ---------- CSV (RFC 4180 : guillemets, virgules et retours à la ligne dans les champs) ----------
@@ -85,11 +87,13 @@ function lienSource(contacts) {
 
 function classeEnfants(texte) {
   const t = norm(texte);
-  const oui = OUI.some(k => t.includes(norm(k)));
-  const non = NON.some(k => t.includes(norm(k)));
-  if (oui && !non) return 'publie';
-  if (non && !oui) return 'ecarte';
-  return oui ? 'a_verifier' : (/(spectacle|cinema|cirque|musee|exposition|animation|visite)/.test(t) ? 'a_verifier' : 'ecarte');
+  const has = l => l.some(k => t.includes(norm(k)));
+  const age = t.match(/(?:des|a partir de)\s*(\d{1,2})\s*ans/);
+  const fort = has(OUI) || (age && +age[1] <= 10);
+  if (has(NON)) return fort ? 'a_verifier' : 'ecarte';
+  if (fort) return 'publie';
+  if (has(PEUT_ETRE)) return 'a_verifier';
+  return 'ecarte';
 }
 
 function ages(texte) {
