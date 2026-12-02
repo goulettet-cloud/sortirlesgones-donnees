@@ -1,0 +1,155 @@
+// Sortir les gones — collecte quotidienne des événements (source : DATAtourisme, Licence Ouverte 2.0)
+// Node 20+, aucune dépendance. Usage :
+//   node scripts/collecte.mjs                 -> télécharge l'export du jour sur data.gouv.fr
+//   node scripts/collecte.mjs --csv fichier   -> lit un CSV local (tests)
+// Produit : data/evenements.json (publiés), data/a-verifier.json (cas douteux), data/meta.json
+
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+
+const DATASET = '5b598be088ee387c0c353714'; // DATAtourisme sur data.gouv.fr
+const JOURS = 90;                            // on garde les événements des 90 prochains jours
+// Métropole de Lyon : codes postaux 69xxx + cadre géographique (approximation à affiner)
+const BBOX = { latMin: 45.64, latMax: 45.93, lngMin: 4.68, lngMax: 5.08 };
+
+const OUI = ['jeune public', 'enfant', 'famille', 'familial', 'conte', 'marionnette', 'guignol', 'atelier', 'bébé', 'bebe', 'tout-petit', 'goûter', 'gouter', 'ciné-goûter', 'chasse aux trésors', 'chasse aux oeufs', 'kids', 'junior', 'dès 3 ans', 'des 3 ans', 'dès 6 ans', 'des 6 ans', 'lecture', 'ludothèque', 'jeux'];
+const NON = ['salon professionnel', 'b2b', 'dégustation', 'degustation', 'vin ', 'oenolog', 'œnolog', 'soirée', 'clubbing', 'afterwork', 'dj set', 'speed dating', 'réservé aux adultes', '18 ans et plus', '+18', 'conférence', 'colloque', 'congrès', 'assemblée générale'];
+
+// ---------- CSV (RFC 4180 : guillemets, virgules et retours à la ligne dans les champs) ----------
+function parseCSV(txt) {
+  const rows = []; let row = [], f = '', q = false;
+  for (let i = 0; i < txt.length; i++) {
+    const c = txt[i];
+    if (q) { if (c === '"') { if (txt[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+    else if (c === '"') q = true;
+    else if (c === ',') { row.push(f); f = ''; }
+    else if (c === '\n') { row.push(f); rows.push(row); row = []; f = ''; }
+    else if (c !== '\r') f += c;
+  }
+  if (f || row.length) { row.push(f); rows.push(row); }
+  return rows;
+}
+const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+
+// Les noms de colonnes de l'export peuvent évoluer : on les repère par mots-clés.
+function colonnes(header) {
+  const h = header.map(norm);
+  // les mots-clés sont essayés dans l'ordre (le plus précis d'abord)
+  const find = (...keys) => { for (const k of keys) { const i = h.findIndex(x => x.includes(k)); if (i >= 0) return i; } return -1; };
+  return {
+    id: find('uri', 'identifiant', 'id du poi'), titre: find('nom_du_poi', 'titre', 'label', 'nom'),
+    types: find('categorie', 'type'), periodes: find('period'), lat: find('latitude'), lng: find('longitude'),
+    adresse: find('adresse'), cp: find('code_postal', 'commune', 'postalcode'), contacts: find('contact'),
+    desc: find('description', 'comment'), maj: find('mise_a_jour', 'lastupdate'), createur: find('createur', 'creator'),
+  };
+}
+
+// ---------- Téléchargement ----------
+async function exportDuJour() {
+  const r = await fetch(`https://www.data.gouv.fr/api/1/datasets/${DATASET}/`);
+  if (!r.ok) throw new Error(`data.gouv.fr ${r.status}`);
+  const ds = await r.json();
+  const res = ds.resources || [];
+  // priorité : export « événements » (FMA), sinon l'export de la région Auvergne-Rhône-Alpes
+  const pick = res.find(x => /fma/i.test(x.title || x.url)) || res.find(x => /reg-ara/i.test(x.title || x.url));
+  if (!pick) throw new Error('Export DATAtourisme introuvable : ' + res.map(x => x.title).join(', '));
+  console.log('Fichier source :', pick.title, pick.url);
+  const f = await fetch(pick.url);
+  if (!f.ok) throw new Error(`Téléchargement ${f.status}`);
+  return { csv: await f.text(), fichier: pick.title };
+}
+
+// ---------- Normalisation ----------
+const today = new Date(); today.setHours(0, 0, 0, 0);
+const limite = new Date(today); limite.setDate(limite.getDate() + JOURS);
+const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
+function prochaineDate(periodes) {
+  // Les périodes contiennent des dates ISO (début/fin, éventuellement heures) séparées par | # <>
+  const out = [];
+  for (const p of String(periodes || '').split('|')) {
+    const d = p.match(/\d{4}-\d{2}-\d{2}/g); if (!d) continue;
+    const h = p.match(/T?(\d{2}):(\d{2})/);
+    out.push({ debut: d[0], fin: d[1] || d[0], heure: h ? `${h[1]}:${h[2]}` : '' });
+  }
+  const t = iso(today), l = iso(limite);
+  const futures = out.filter(o => o.fin >= t && o.debut <= l).sort((a, b) => a.debut.localeCompare(b.debut));
+  if (!futures.length) return null;
+  const o = futures[0];
+  return { ...o, jour: o.debut < t ? t : o.debut }; // en cours -> affiché à aujourd'hui
+}
+
+function lienSource(contacts) {
+  const m = String(contacts || '').match(/https?:\/\/[^\s#|<>"]+/);
+  return m ? m[0] : '';
+}
+
+function classeEnfants(texte) {
+  const t = norm(texte);
+  const oui = OUI.some(k => t.includes(norm(k)));
+  const non = NON.some(k => t.includes(norm(k)));
+  if (oui && !non) return 'publie';
+  if (non && !oui) return 'ecarte';
+  return oui ? 'a_verifier' : (/(spectacle|cinema|cirque|musee|exposition|animation|visite)/.test(t) ? 'a_verifier' : 'ecarte');
+}
+
+function ages(texte) {
+  const t = norm(texte);
+  const m = t.match(/(?:des|a partir de)\s*(\d{1,2})\s*ans/) || t.match(/(\d{1,2})\s*[-–a]\s*(\d{1,2})\s*ans/);
+  if (!m) return { age_min: null, age_max: null };
+  return m[2] ? { age_min: +m[1], age_max: +m[2] } : { age_min: +m[1], age_max: 12 };
+}
+
+function prix(texte) {
+  const t = norm(texte);
+  if (/gratuit|entree libre|acces libre/.test(t)) return 'Gratuit';
+  if (/\d+([.,]\d+)?\s*(€|euros?)/.test(t)) return 'Payant';
+  return '';
+}
+
+function transformer(rows) {
+  const [header, ...data] = rows;
+  const c = colonnes(header);
+  if (c.titre < 0 || c.periodes < 0 || c.lat < 0) throw new Error('Colonnes non reconnues : ' + header.join(' | '));
+  const g = (r, k) => (c[k] >= 0 ? (r[c[k]] || '').trim() : '');
+  const publies = [], douteux = []; let vus = 0;
+  for (const r of data) {
+    const types = g(r, 'types');
+    if (c.types >= 0 && !/event|manifestation|fete|fma|evenement|événement|show|exhibition/i.test(types)) continue;
+    const lat = parseFloat(g(r, 'lat').replace(',', '.')), lng = parseFloat(g(r, 'lng').replace(',', '.'));
+    if (!(lat >= BBOX.latMin && lat <= BBOX.latMax && lng >= BBOX.lngMin && lng <= BBOX.lngMax)) continue;
+    const [cp, commune] = g(r, 'cp').split('#');
+    if (cp && !cp.startsWith('69')) continue;
+    const quand = prochaineDate(g(r, 'periodes')); if (!quand) continue;
+    vus++;
+    const titre = g(r, 'titre'); const desc = g(r, 'desc');
+    const texte = `${titre} ${types} ${desc}`;
+    const statut = classeEnfants(texte); if (statut === 'ecarte') continue;
+    const uri = g(r, 'id');
+    const ev = {
+      id: 'dt-' + (uri.split('/').pop() || Buffer.from(titre + quand.debut).toString('base64url').slice(0, 12)),
+      source: 'datatourisme', source_id: uri, source_url: lienSource(g(r, 'contacts')),
+      titre, date: quand.jour, debut: quand.debut, fin: quand.fin, heure: quand.heure,
+      lieu: { adresse: g(r, 'adresse'), commune: commune || '', cp: cp || '', lat, lng },
+      ...ages(texte), prix: prix(desc), categorie: (types.split(/[|<>#]/).pop() || '').replace(/.*[#/]/, ''),
+      statut, licence: 'Licence Ouverte 2.0', attribution: 'DATAtourisme' + (g(r, 'createur') ? ' / ' + g(r, 'createur') : ''), maj_le: g(r, 'maj'),
+    };
+    (statut === 'publie' ? publies : douteux).push(ev);
+  }
+  // dédoublonnage simple : même titre normalisé + même jour + même commune
+  const seen = new Set(); const uniq = [];
+  for (const e of publies.sort((a, b) => a.date.localeCompare(b.date) || a.heure.localeCompare(b.heure))) {
+    const k = norm(e.titre).replace(/\W+/g, '') + e.date + norm(e.lieu.commune);
+    if (!seen.has(k)) { seen.add(k); uniq.push(e); }
+  }
+  return { publies: uniq, douteux, vus };
+}
+
+// ---------- Main ----------
+const arg = process.argv.indexOf('--csv');
+const { csv, fichier } = arg > 0 ? { csv: await readFile(process.argv[arg + 1], 'utf8'), fichier: process.argv[arg + 1] } : await exportDuJour();
+const { publies, douteux, vus } = transformer(parseCSV(csv));
+await mkdir('data', { recursive: true });
+await writeFile('data/evenements.json', JSON.stringify(publies, null, 1));
+await writeFile('data/a-verifier.json', JSON.stringify(douteux, null, 1));
+await writeFile('data/meta.json', JSON.stringify({ maj: new Date().toISOString(), source: 'DATAtourisme — data.gouv.fr', fichier, licence: 'Licence Ouverte 2.0 (Etalab)', dans_la_metropole: vus, publies: publies.length, a_verifier: douteux.length }, null, 1));
+console.log(`Métropole : ${vus} événements à venir · publiés : ${publies.length} · à vérifier : ${douteux.length}`);
