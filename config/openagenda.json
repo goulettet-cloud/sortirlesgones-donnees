@@ -1,0 +1,10 @@
+{
+  "_note": "Registre des agendas OpenAgenda importés. Vérifier la licence de chaque agenda avant de passer 'actif' à true.",
+  "agendas": [
+    { "slug": "villeurbanne", "nom": "Ville de Villeurbanne", "licence": "à vérifier", "actif": true },
+    { "slug": "villeurbanne-mediatheques", "nom": "Villeurbanne Médiathèques", "licence": "à vérifier", "actif": true },
+    { "slug": "le-rize-villeurbanne", "nom": "Le Rize - Villeurbanne", "licence": "à vérifier", "actif": true },
+    { "slug": "villeurbanne2022", "nom": "Villeurbanne - Agenda culturel", "licence": "à vérifier", "actif": true },
+    { "slug": "mjc-de-villeurbanne", "nom": "MJC de Villeurbanne", "licence": "à vérifier", "actif": true }
+  ]
+}
