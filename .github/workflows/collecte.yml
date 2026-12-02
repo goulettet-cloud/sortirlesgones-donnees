@@ -16,6 +16,8 @@ jobs:
         with:
           node-version: 20
       - name: Collecter les événements
+        env:
+          OPENAGENDA_KEY: ${{ secrets.OPENAGENDA_KEY }}   # clé ajoutée par Thomas dans Settings > Secrets
         run: node scripts/collecte.mjs
       - name: Publier les fichiers s'ils ont changé
         run: |
