@@ -1,10 +1,35 @@
 {
-  "_note": "Registre des agendas OpenAgenda importés. Vérifier la licence de chaque agenda avant de passer 'actif' à true.",
+  "_note": "Registre des agendas OpenAgenda importés. Licence vérifiée le 2 déc. 2026 : les CGU d'OpenAgenda prévoient que les annonces d'événements publiques sont réutilisables par des tiers sous licence ouverte (licence par défaut des agendas). On n'importe ni texte long ni image.",
   "agendas": [
-    { "slug": "villeurbanne", "nom": "Ville de Villeurbanne", "licence": "à vérifier", "actif": true },
-    { "slug": "villeurbanne-mediatheques", "nom": "Villeurbanne Médiathèques", "licence": "à vérifier", "actif": true },
-    { "slug": "le-rize-villeurbanne", "nom": "Le Rize - Villeurbanne", "licence": "à vérifier", "actif": true },
-    { "slug": "villeurbanne2022", "nom": "Villeurbanne - Agenda culturel", "licence": "à vérifier", "actif": true },
-    { "slug": "mjc-de-villeurbanne", "nom": "MJC de Villeurbanne", "licence": "à vérifier", "actif": true }
+    {
+      "slug": "villeurbanne",
+      "nom": "Ville de Villeurbanne",
+      "licence": "Licence Ouverte (CGU OpenAgenda)",
+      "actif": true
+    },
+    {
+      "slug": "villeurbanne-mediatheques",
+      "nom": "Villeurbanne Médiathèques",
+      "licence": "Licence Ouverte (CGU OpenAgenda)",
+      "actif": true
+    },
+    {
+      "slug": "le-rize-villeurbanne",
+      "nom": "Le Rize - Villeurbanne",
+      "licence": "Licence Ouverte (CGU OpenAgenda)",
+      "actif": true
+    },
+    {
+      "slug": "villeurbanne2022",
+      "nom": "Villeurbanne - Agenda culturel",
+      "licence": "Licence Ouverte (CGU OpenAgenda)",
+      "actif": true
+    },
+    {
+      "slug": "mjc-de-villeurbanne",
+      "nom": "MJC de Villeurbanne",
+      "licence": "Licence Ouverte (CGU OpenAgenda)",
+      "actif": true
+    }
   ]
 }
