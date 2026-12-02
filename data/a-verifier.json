@@ -1,0 +1,80 @@
+[
+ {
+  "id": "dt-255ac2e1-9807-388c-bfcc-e87361e60681",
+  "source": "datatourisme",
+  "source_id": "https://data.datatourisme.fr/13/255ac2e1-9807-388c-bfcc-e87361e60681",
+  "source_url": "https://www.gadagne-lyon.fr/mhl",
+  "titre": "Portraits de Lyon - Se repérer dans la ville",
+  "date": "2026-12-02",
+  "debut": "2026-01-01",
+  "fin": "2026-12-31",
+  "heure": "",
+  "lieu": {
+   "adresse": "1 place du Petit Collège Musée d'Histoire de Lyon - Musées Gadagne",
+   "commune": "Lyon 5e Arrondissement",
+   "cp": "69005",
+   "lat": 45.763901,
+   "lng": 4.827674
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "ExhibitionEvent",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "DATAtourisme / Lyon Tourisme et Congrès / ONLYLYON Tourisme",
+  "maj_le": "2024-03-28"
+ },
+ {
+  "id": "dt-cf0d048f-9578-3d56-bfbe-4b0ec8b5c716",
+  "source": "datatourisme",
+  "source_id": "https://data.datatourisme.fr/13/cf0d048f-9578-3d56-bfbe-4b0ec8b5c716",
+  "source_url": "http://www.mairie-chaponost.fr/",
+  "titre": "Marché de producteurs locaux",
+  "date": "2026-12-02",
+  "debut": "2026-01-01",
+  "fin": "2026-12-31",
+  "heure": "",
+  "lieu": {
+   "adresse": "Parking Bellevue",
+   "commune": "Chaponost",
+   "cp": "69630",
+   "lat": 45.711843,
+   "lng": 4.748111
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "SaleEvent",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "DATAtourisme / Destination Monts du Lyonnais",
+  "maj_le": "2022-03-22"
+ },
+ {
+  "id": "dt-99bc8ee5-2a47-39ca-846c-7e54e82d9e9b",
+  "source": "datatourisme",
+  "source_id": "https://data.datatourisme.fr/13/99bc8ee5-2a47-39ca-846c-7e54e82d9e9b",
+  "source_url": "https://cm-tonygarnier.org/",
+  "titre": "Visite guidée De l'appartement témoin à \"voyage en cité\"",
+  "date": "2026-12-02",
+  "debut": "2026-02-01",
+  "fin": "2026-12-18",
+  "heure": "",
+  "lieu": {
+   "adresse": "4 rue des Serpollières Cité Musée Tony Garnier",
+   "commune": "Lyon 8e Arrondissement",
+   "cp": "69008",
+   "lat": 45.733534,
+   "lng": 4.863024
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "Product",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "DATAtourisme / Lyon Tourisme et Congrès / ONLYLYON Tourisme",
+  "maj_le": "2026-07-23"
+ }
+]
