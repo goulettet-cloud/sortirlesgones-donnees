@@ -6,7 +6,7 @@
 //   node scripts/collecte.mjs --csv fichier   -> lit un CSV local (tests)
 // Produit : data/evenements.json (publiés), data/a-verifier.json (cas douteux), data/meta.json
 
-import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 
 const DATASET = '5b598be088ee387c0c353714'; // DATAtourisme sur data.gouv.fr
 const JOURS = 90;                            // on garde les événements des 90 prochains jours
@@ -229,16 +229,33 @@ const oa = arg > 0 ? { publies: [], douteux: [], vus: 0, erreurs: [] } : await o
 // dédoublonnage entre sources : même titre normalisé + même jour + même commune (DATAtourisme gardé en premier)
 const cle = e => norm(e.titre).replace(/\W+/g, '') + e.date + norm(e.lieu.commune).replace(/\W+/g, '').slice(0, 10);
 const seen = new Set(dt.publies.map(cle));
-const publies = [...dt.publies, ...oa.publies.filter(e => !seen.has(cle(e)) && seen.add(cle(e)))]
+let publies = [...dt.publies, ...oa.publies.filter(e => !seen.has(cle(e)) && seen.add(cle(e)))]
   .sort((a, b) => a.date.localeCompare(b.date) || a.heure.localeCompare(b.heure));
-const douteux = [...dt.douteux, ...oa.douteux];
+let douteux = [...dt.douteux, ...oa.douteux];
+// ---------- Modération (revue hebdomadaire) ----------
+// Chaque fichier config/moderation/*.json contient { "valides": [ids], "retires": [ids] }.
+// Un événement retiré ne revient jamais ; un événement validé est publié même s'il était « à vérifier ».
+const valides = new Set(), retires = new Set();
+try {
+  for (const f of (await readdir('config/moderation')).filter(f => f.endsWith('.json')).sort()) {
+    try { const m = JSON.parse(await readFile('config/moderation/' + f, 'utf8'));
+      (m.valides || []).forEach(id => { valides.add(String(id)); retires.delete(String(id)); });
+      (m.retires || []).forEach(id => { retires.add(String(id)); valides.delete(String(id)); });
+    } catch (e) { console.log('Modération : fichier illisible', f); }
+  }
+} catch (e) { /* pas encore de dossier de modération */ }
+const promus = douteux.filter(e => valides.has(e.id));
+publies = [...publies.filter(e => !retires.has(e.id)), ...promus.map(e => ({ ...e, statut: 'publie' }))]
+  .sort((a, b) => a.date.localeCompare(b.date) || a.heure.localeCompare(b.heure));
+douteux = douteux.filter(e => !retires.has(e.id) && !valides.has(e.id));
 await mkdir('data', { recursive: true });
 await writeFile('data/evenements.json', JSON.stringify(publies, null, 1));
 await writeFile('data/a-verifier.json', JSON.stringify(douteux, null, 1));
+await writeFile('data/moderation-etat.json', JSON.stringify({ valides: [...valides], retires: [...retires] }));
 await writeFile('data/meta.json', JSON.stringify({
   maj: new Date().toISOString(), licence: 'Licence Ouverte 2.0 (Etalab) pour DATAtourisme ; licence propre à chaque agenda OpenAgenda',
   sources: [{ nom: 'DATAtourisme — data.gouv.fr', fichier, dans_la_metropole: dt.vus, publies: dt.publies.length, a_verifier: dt.douteux.length },
             { nom: 'OpenAgenda', dans_la_metropole: oa.vus, publies: oa.publies.length, a_verifier: oa.douteux.length, erreurs: oa.erreurs }],
-  publies: publies.length, a_verifier: douteux.length,
+  publies: publies.length, a_verifier: douteux.length, retires: retires.size, valides: valides.size,
 }, null, 1));
 console.log(`DATAtourisme : ${dt.vus} à venir, ${dt.publies.length} publiés · OpenAgenda : ${oa.vus} à venir, ${oa.publies.length} publiés · total publiés : ${publies.length}, à vérifier : ${douteux.length}`);
