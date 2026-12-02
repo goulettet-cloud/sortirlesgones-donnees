@@ -1,4 +1,6 @@
-// Sortir les gones — collecte quotidienne des événements (source : DATAtourisme, Licence Ouverte 2.0)
+// Sortir les gones — collecte quotidienne des événements
+// Sources : DATAtourisme (Licence Ouverte 2.0) + agendas OpenAgenda listés dans config/openagenda.json
+// La clé OpenAgenda est lue dans la variable d'environnement OPENAGENDA_KEY (secret GitHub), jamais écrite dans le code.
 // Node 20+, aucune dépendance. Usage :
 //   node scripts/collecte.mjs                 -> télécharge l'export du jour sur data.gouv.fr
 //   node scripts/collecte.mjs --csv fichier   -> lit un CSV local (tests)
@@ -148,12 +150,92 @@ function transformer(rows) {
   return { publies: uniq, douteux, vus };
 }
 
+// ---------- OpenAgenda ----------
+const OA = 'https://api.openagenda.com/v2';
+const txt = v => (v && typeof v === 'object') ? (v.fr || Object.values(v)[0] || '') : (v || '');
+async function oaGet(path, key) {
+  const sep = path.includes('?') ? '&' : '?';
+  const r = await fetch(`${OA}${path}${sep}key=${encodeURIComponent(key)}`);
+  if (!r.ok) throw new Error(`OpenAgenda ${r.status} sur ${path.split('?')[0]}`);
+  return r.json();
+}
+function oaProchain(ev) {
+  const t = iso(today), l = iso(limite);
+  const list = [ev.nextTiming, ...(ev.timings || []), ev.firstTiming].filter(Boolean)
+    .map(x => ({ b: String(x.begin || ''), e: String(x.end || x.begin || '') }))
+    .filter(x => x.b && x.e.slice(0, 10) >= t && x.b.slice(0, 10) <= l)
+    .sort((a, b) => a.b.localeCompare(b.b));
+  if (!list.length) return null;
+  const d = new Date(list[0].b); // heure locale de Lyon (le runner est en UTC : on formate en Europe/Paris)
+  const p = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(d);
+  const g = k => (p.find(x => x.type === k) || {}).value;
+  const jour = `${g('year')}-${g('month')}-${g('day')}`;
+  return { jour: jour < t ? t : jour, debut: jour, fin: list[0].e.slice(0, 10), heure: `${g('hour')}:${g('minute')}` };
+}
+async function openAgenda() {
+  const key = process.env.OPENAGENDA_KEY;
+  if (!key) { console.log('OpenAgenda : pas de clé (OPENAGENDA_KEY), source ignorée.'); return { publies: [], douteux: [], vus: 0, erreurs: [] }; }
+  const conf = JSON.parse(await readFile('config/openagenda.json', 'utf8'));
+  const publies = [], douteux = [], erreurs = []; let vus = 0;
+  for (const a of conf.agendas.filter(x => x.actif)) {
+    try {
+      const found = await oaGet(`/agendas?slug[]=${encodeURIComponent(a.slug)}`, key);
+      const ag = (found.agendas || [])[0];
+      if (!ag) throw new Error('agenda introuvable');
+      let after = null, n = 0;
+      do {
+        const q = `/agendas/${ag.uid}/events?size=300&detailed=1&monolingual=fr&relative[]=current&relative[]=upcoming` + (after ? after.map(v => `&after[]=${encodeURIComponent(v)}`).join('') : '');
+        const res = await oaGet(q, key);
+        for (const ev of res.events || []) {
+          const loc = ev.location || {};
+          const lat = +loc.latitude, lng = +loc.longitude;
+          if (!(lat >= BBOX.latMin && lat <= BBOX.latMax && lng >= BBOX.lngMin && lng <= BBOX.lngMax)) continue;
+          const quand = oaProchain(ev); if (!quand) continue;
+          vus++;
+          const titre = txt(ev.title);
+          const texte = `${titre} ${(txt(ev.keywords) && [].concat(txt(ev.keywords)).join(' ')) || ''} ${txt(ev.description)} ${txt(ev.longDescription)} ${txt(ev.conditions)}`;
+          const am = ev.age && ev.age.min != null ? +ev.age.min : null, aM = ev.age && ev.age.max != null ? +ev.age.max : null;
+          let statut = classeEnfants(texte);
+          if (am != null && am <= 12) statut = (aM != null && aM < 3 && am < 1) ? statut : 'publie';
+          if (am != null && am > 12) statut = 'ecarte';
+          if (statut === 'ecarte') continue;
+          const reg = (ev.registration || []).find(r => r && r.type === 'link');
+          const e = {
+            id: 'oa-' + ev.uid, source: 'openagenda', source_id: String(ev.uid),
+            source_url: ev.slug ? `https://openagenda.com/${a.slug}/events/${ev.slug}` : (reg ? reg.value : ''),
+            titre, date: quand.jour, debut: quand.debut, fin: quand.fin, heure: quand.heure,
+            lieu: { nom: loc.name || '', adresse: loc.address || '', commune: loc.city || '', cp: loc.postalCode || '', lat, lng },
+            age_min: am, age_max: aM, prix: prix(txt(ev.conditions)), categorie: '',
+            statut, licence: a.licence, attribution: `OpenAgenda / ${a.nom}`, maj_le: ev.updatedAt || '',
+          };
+          (statut === 'publie' ? publies : douteux).push(e);
+        }
+        after = res.after && (res.events || []).length ? res.after : null;
+      } while (after && ++n < 10);
+      console.log(`OpenAgenda ${a.slug} : OK`);
+    } catch (err) { erreurs.push(`${a.slug} : ${err.message}`); console.log(`OpenAgenda ${a.slug} : ${err.message}`); }
+  }
+  return { publies, douteux, vus, erreurs };
+}
+
 // ---------- Main ----------
 const arg = process.argv.indexOf('--csv');
 const { csv, fichier } = arg > 0 ? { csv: await readFile(process.argv[arg + 1], 'utf8'), fichier: process.argv[arg + 1] } : await exportDuJour();
-const { publies, douteux, vus } = transformer(parseCSV(csv));
+const dt = transformer(parseCSV(csv));
+const oa = arg > 0 ? { publies: [], douteux: [], vus: 0, erreurs: [] } : await openAgenda();
+// dédoublonnage entre sources : même titre normalisé + même jour + même commune (DATAtourisme gardé en premier)
+const cle = e => norm(e.titre).replace(/\W+/g, '') + e.date + norm(e.lieu.commune).replace(/\W+/g, '').slice(0, 10);
+const seen = new Set(dt.publies.map(cle));
+const publies = [...dt.publies, ...oa.publies.filter(e => !seen.has(cle(e)) && seen.add(cle(e)))]
+  .sort((a, b) => a.date.localeCompare(b.date) || a.heure.localeCompare(b.heure));
+const douteux = [...dt.douteux, ...oa.douteux];
 await mkdir('data', { recursive: true });
 await writeFile('data/evenements.json', JSON.stringify(publies, null, 1));
 await writeFile('data/a-verifier.json', JSON.stringify(douteux, null, 1));
-await writeFile('data/meta.json', JSON.stringify({ maj: new Date().toISOString(), source: 'DATAtourisme — data.gouv.fr', fichier, licence: 'Licence Ouverte 2.0 (Etalab)', dans_la_metropole: vus, publies: publies.length, a_verifier: douteux.length }, null, 1));
-console.log(`Métropole : ${vus} événements à venir · publiés : ${publies.length} · à vérifier : ${douteux.length}`);
+await writeFile('data/meta.json', JSON.stringify({
+  maj: new Date().toISOString(), licence: 'Licence Ouverte 2.0 (Etalab) pour DATAtourisme ; licence propre à chaque agenda OpenAgenda',
+  sources: [{ nom: 'DATAtourisme — data.gouv.fr', fichier, dans_la_metropole: dt.vus, publies: dt.publies.length, a_verifier: dt.douteux.length },
+            { nom: 'OpenAgenda', dans_la_metropole: oa.vus, publies: oa.publies.length, a_verifier: oa.douteux.length, erreurs: oa.erreurs }],
+  publies: publies.length, a_verifier: douteux.length,
+}, null, 1));
+console.log(`DATAtourisme : ${dt.vus} à venir, ${dt.publies.length} publiés · OpenAgenda : ${oa.vus} à venir, ${oa.publies.length} publiés · total publiés : ${publies.length}, à vérifier : ${douteux.length}`);
