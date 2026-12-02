@@ -87,14 +87,16 @@ function lienSource(contacts) {
   return m ? m[0] : '';
 }
 
-function classeEnfants(texte) {
-  const t = norm(texte);
-  const has = l => l.some(k => t.includes(norm(k)));
-  const age = t.match(/(?:des|a partir de)\s*(\d{1,2})\s*ans/);
-  const fort = has(OUI) || (age && +age[1] <= 10);
-  if (has(NON)) return fort ? 'a_verifier' : 'ecarte';
-  if (fort) return 'publie';
-  if (has(PEUT_ETRE)) return 'a_verifier';
+// titre = titre + types/mots-clés (fiable) ; desc = description (souvent « tarif enfant » : moins fiable)
+function classeEnfants(titre, desc = '') {
+  const t = norm(titre), d = norm(desc);
+  const has = (x, l) => l.some(k => x.includes(norm(k)));
+  const ageDe = x => { const m = x.match(/(?:des|a partir de)\s*(\d{1,2})\s*ans/); return m ? +m[1] : null; };
+  const at = ageDe(t), ad = ageDe(d);
+  if (has(t, NON) || (at != null && at > 12)) return 'ecarte';
+  if (has(t, OUI) || (at != null && at <= 10)) return has(d, NON) ? 'a_verifier' : 'publie';
+  if (has(d, NON)) return 'ecarte';
+  if (has(d, OUI) || (ad != null && ad <= 10) || has(t, PEUT_ETRE)) return 'a_verifier';
   return 'ecarte';
 }
 
@@ -129,7 +131,7 @@ function transformer(rows) {
     vus++;
     const titre = g(r, 'titre'); const desc = g(r, 'desc');
     const texte = `${titre} ${types} ${desc}`;
-    const statut = classeEnfants(texte); if (statut === 'ecarte') continue;
+    const statut = classeEnfants(`${titre} ${types}`, desc); if (statut === 'ecarte') continue;
     const uri = g(r, 'id');
     const ev = {
       id: 'dt-' + (uri.split('/').pop() || Buffer.from(titre + quand.debut).toString('base64url').slice(0, 12)),
@@ -195,9 +197,10 @@ async function openAgenda() {
           const titre = txt(ev.title);
           const texte = `${titre} ${(txt(ev.keywords) && [].concat(txt(ev.keywords)).join(' ')) || ''} ${txt(ev.description)} ${txt(ev.longDescription)} ${txt(ev.conditions)}`;
           const am = ev.age && ev.age.min != null ? +ev.age.min : null, aM = ev.age && ev.age.max != null ? +ev.age.max : null;
-          let statut = classeEnfants(texte);
-          if (am != null && am <= 12) statut = (aM != null && aM < 3 && am < 1) ? statut : 'publie';
-          if (am != null && am > 12) statut = 'ecarte';
+          const kw = [].concat(txt(ev.keywords) || []).join(' ');
+          let statut = classeEnfants(`${titre} ${kw}`, `${txt(ev.description)} ${txt(ev.longDescription)} ${txt(ev.conditions)}`);
+          // l'âge indiqué par l'organisateur prime : jusqu'à 8 ans -> publié ; 9-12 ans -> à vérifier ; au-delà -> écarté
+          if (am != null) statut = am <= 8 ? (statut === 'ecarte' && aM == null ? 'a_verifier' : 'publie') : am <= 12 ? 'a_verifier' : 'ecarte';
           if (statut === 'ecarte') continue;
           const reg = (ev.registration || []).find(r => r && r.type === 'link');
           const e = {
