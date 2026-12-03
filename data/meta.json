@@ -1,24 +1,24 @@
 {
- "maj": "2026-12-02T20:45:03.587Z",
+ "maj": "2026-12-03T06:15:20.603Z",
  "licence": "Licence Ouverte 2.0 (Etalab) pour DATAtourisme ; licence propre à chaque agenda OpenAgenda",
  "sources": [
   {
    "nom": "DATAtourisme — data.gouv.fr",
    "fichier": "datatourisme-fma.csv",
-   "dans_la_metropole": 199,
+   "dans_la_metropole": 197,
    "publies": 1,
    "a_verifier": 2
   },
   {
    "nom": "OpenAgenda",
-   "dans_la_metropole": 462,
-   "publies": 167,
+   "dans_la_metropole": 466,
+   "publies": 170,
    "a_verifier": 125,
    "erreurs": []
   }
  ],
- "publies": 90,
- "a_verifier": 127,
- "retires": 0,
- "valides": 0
+ "publies": 104,
+ "a_verifier": 97,
+ "retires": 10,
+ "valides": 8
 }
