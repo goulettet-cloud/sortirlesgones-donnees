@@ -5,7 +5,7 @@
   "source_id": "https://data.datatourisme.fr/13/08e3c557-31e5-384c-859a-b34e84c908b7",
   "source_url": "http://www.montsdulyonnaistourisme.fr/",
   "titre": "Visite audio guidée de l'aqueduc",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "debut": "2026-11-05",
   "fin": "2026-12-31",
   "heure": "",
@@ -57,9 +57,9 @@
   "source_id": "24083808",
   "source_url": "https://openagenda.com/villeurbanne/events/atelier-theatre-3666989",
   "titre": "Atelier théâtre",
-  "date": "2026-12-03",
-  "debut": "2026-12-03",
-  "fin": "2026-12-03",
+  "date": "2026-12-10",
+  "debut": "2026-12-10",
+  "fin": "2026-12-10",
   "heure": "19:30",
   "lieu": {
    "nom": "Maison Berty-Albrecht, la maison des loisirs et des cultures",
@@ -77,33 +77,6 @@
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
   "maj_le": "2026-10-26T09:02:41.000Z"
- },
- {
-  "id": "oa-68090056",
-  "source": "openagenda",
-  "source_id": "68090056",
-  "source_url": "https://openagenda.com/villeurbanne/events/pour-dire-ton-nom-frantz-fanon",
-  "titre": "POUR DIRE TON NOM, FRANTZ FANON",
-  "date": "2026-12-03",
-  "debut": "2026-12-03",
-  "fin": "2026-12-03",
-  "heure": "19:19",
-  "lieu": {
-   "nom": "Théâtre Astrée - Université Lyon 1",
-   "adresse": "6 avenue Gaston Berger, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.783357,
-   "lng": 4.870438
-  },
-  "age_min": 12,
-  "age_max": 99,
-  "prix": "Payant",
-  "categorie": "",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-09-25T08:09:37.000Z"
  },
  {
   "id": "oa-43358802",
@@ -293,6 +266,33 @@
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
   "maj_le": "2026-10-23T11:07:49.000Z"
+ },
+ {
+  "id": "oa-5251909",
+  "source": "openagenda",
+  "source_id": "5251909",
+  "source_url": "https://openagenda.com/villeurbanne/events/troc-de-jouets-et-de-livre",
+  "titre": "Troc de jouets et de livre",
+  "date": "2026-12-13",
+  "debut": "2026-12-13",
+  "fin": "2026-12-13",
+  "heure": "11:00",
+  "lieu": {
+   "nom": "Avenue Henri-Barbusse",
+   "adresse": "Avenue Henri-Barbusse 69100 Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.767469,
+   "lng": 4.879549
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-04T04:55:05.000Z"
  },
  {
   "id": "oa-44075470",
@@ -994,7 +994,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-26T11:15:07.000Z"
+  "maj_le": "2026-12-03T16:15:03.000Z"
  },
  {
   "id": "oa-61453826",
@@ -1804,7 +1804,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-26T11:15:08.000Z"
+  "maj_le": "2026-12-03T16:15:05.000Z"
  },
  {
   "id": "oa-61453826",
