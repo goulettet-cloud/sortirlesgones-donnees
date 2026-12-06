@@ -5,7 +5,7 @@
   "source_id": "https://data.datatourisme.fr/13/fac76d39-8571-3f15-8a74-cad029b71e65",
   "source_url": "https://www.labiennaledelyon.com/",
   "titre": "Biennale d'Art Contemporain de Lyon",
-  "date": "2026-12-04",
+  "date": "2026-12-06",
   "debut": "2026-09-19",
   "fin": "2026-12-13",
   "heure": "",
@@ -26,15 +26,69 @@
   "maj_le": "2026-10-12"
  },
  {
+  "id": "oa-96767915",
+  "source": "openagenda",
+  "source_id": "96767915",
+  "source_url": "https://openagenda.com/villeurbanne/events/boutique-de-noel-a-latelier-tolstoi",
+  "titre": "Boutique de Noël à l'Atelier Tolstoï",
+  "date": "2026-12-06",
+  "debut": "2026-12-06",
+  "fin": "2026-12-06",
+  "heure": "11:00",
+  "lieu": {
+   "nom": "Atelier Tolstoï",
+   "adresse": "137 cours tolstoï",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.760918,
+   "lng": 4.885099
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "publie",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-11-24T08:06:29.000Z"
+ },
+ {
+  "id": "oa-62345326",
+  "source": "openagenda",
+  "source_id": "62345326",
+  "source_url": "https://openagenda.com/villeurbanne/events/jeune-creation-internationale-18e-biennale-de-lyon-art-contemporain",
+  "titre": "Jeune création internationale - 18e Biennale de Lyon art contemporain",
+  "date": "2026-12-06",
+  "debut": "2026-12-06",
+  "fin": "2026-12-06",
+  "heure": "13:00",
+  "lieu": {
+   "nom": "Institut d'art contemporain (IAC)",
+   "adresse": "11, rue Docteur-Dolard à Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.762473,
+   "lng": 4.872415
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "publie",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-09-16T08:19:54.000Z"
+ },
+ {
   "id": "oa-89400639",
   "source": "openagenda",
   "source_id": "89400639",
   "source_url": "https://openagenda.com/villeurbanne/events/grand-concours-dhistoires-courtes-grains-de-sel-fete-du-livre-jeunesse-4665690",
   "titre": "Grand concours d'histoires courtes Grains de Sel [Fête du livre jeunesse]",
-  "date": "2026-12-04",
-  "debut": "2026-12-04",
-  "fin": "2026-12-04",
-  "heure": "11:00",
+  "date": "2026-12-07",
+  "debut": "2026-12-07",
+  "fin": "2026-12-07",
+  "heure": "14:00",
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -58,306 +112,9 @@
   "source_id": "23461352",
   "source_url": "https://openagenda.com/villeurbanne/events/rocknroll-guerilla-fanxoa-berurier-noir-5230150",
   "titre": "Rock'n'roll Guérilla. FanXoa (Bérurier Noir)",
-  "date": "2026-12-04",
-  "debut": "2026-12-04",
-  "fin": "2026-12-04",
-  "heure": "11:00",
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-19T14:15:02.000Z"
- },
- {
-  "id": "oa-62345326",
-  "source": "openagenda",
-  "source_id": "62345326",
-  "source_url": "https://openagenda.com/villeurbanne/events/jeune-creation-internationale-18e-biennale-de-lyon-art-contemporain",
-  "titre": "Jeune création internationale - 18e Biennale de Lyon art contemporain",
-  "date": "2026-12-04",
-  "debut": "2026-12-04",
-  "fin": "2026-12-04",
-  "heure": "14:00",
-  "lieu": {
-   "nom": "Institut d'art contemporain (IAC)",
-   "adresse": "11, rue Docteur-Dolard à Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.762473,
-   "lng": 4.872415
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-09-16T08:19:54.000Z"
- },
- {
-  "id": "oa-40997189",
-  "source": "openagenda",
-  "source_id": "40997189",
-  "source_url": "https://openagenda.com/villeurbanne/events/cafetricothe-4882622",
-  "titre": "Cafétrico'thé",
-  "date": "2026-12-04",
-  "debut": "2026-12-04",
-  "fin": "2026-12-04",
-  "heure": "17:00",
-  "lieu": {
-   "nom": "Médiathèque du Tonkin",
-   "adresse": "2 bis promenade du lys orangé, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 8,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-01T09:15:03.000Z"
- },
- {
-  "id": "oa-81640292",
-  "source": "openagenda",
-  "source_id": "81640292",
-  "source_url": "https://openagenda.com/villeurbanne/events/fete-des-lumieres-place-grandclement",
-  "titre": "Fête des lumières - Place Grandclément",
-  "date": "2026-12-04",
-  "debut": "2026-12-04",
-  "fin": "2026-12-04",
-  "heure": "17:30",
-  "lieu": {
-   "nom": "place Jules Grandclément",
-   "adresse": "place Jules Grandclément",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.758869,
-   "lng": 4.887618
-  },
-  "age_min": 0,
-  "age_max": 99,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-19T09:39:19.000Z"
- },
- {
-  "id": "oa-83760137",
-  "source": "openagenda",
-  "source_id": "83760137",
-  "source_url": "https://openagenda.com/villeurbanne/events/22eme-soupe-du-monde-du-quartier",
-  "titre": "22ème soupe du monde du quartier",
-  "date": "2026-12-04",
-  "debut": "2026-12-04",
-  "fin": "2026-12-04",
-  "heure": "19:00",
-  "lieu": {
-   "nom": "Avenue Antoine de Saint-Exupéry",
-   "adresse": "Avenue Antoine de Saint-Exupéry 69100",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.757912,
-   "lng": 4.881658
-  },
-  "age_min": 0,
-  "age_max": 99,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-13T13:57:01.000Z"
- },
- {
-  "id": "oa-53005141",
-  "source": "openagenda",
-  "source_id": "53005141",
-  "source_url": "https://openagenda.com/villeurbanne/events/entre-deux-chapitres-atelier-decriture-5729682",
-  "titre": "Entre deux chapitres : atelier d'écriture",
-  "date": "2026-12-05",
-  "debut": "2026-12-05",
-  "fin": "2026-12-05",
-  "heure": "10:00",
-  "lieu": {
-   "nom": "Médiathèque du Tonkin",
-   "adresse": "2 bis promenade du lys orangé, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 8,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-19T15:15:03.000Z"
- },
- {
-  "id": "oa-4663818",
-  "source": "openagenda",
-  "source_id": "4663818",
-  "source_url": "https://openagenda.com/villeurbanne/events/musicalins-1-7980313",
-  "titre": "Musicâlins (1)",
-  "date": "2026-12-05",
-  "debut": "2026-12-05",
-  "fin": "2026-12-05",
-  "heure": "10:15",
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 0,
-  "age_max": 6,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-19T14:15:02.000Z"
- },
- {
-  "id": "oa-81315736",
-  "source": "openagenda",
-  "source_id": "81315736",
-  "source_url": "https://openagenda.com/villeurbanne/events/musicalins-2479426",
-  "titre": "Musicâlins",
-  "date": "2026-12-05",
-  "debut": "2026-12-05",
-  "fin": "2026-12-05",
-  "heure": "10:30",
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
- },
- {
-  "id": "oa-13931569",
-  "source": "openagenda",
-  "source_id": "13931569",
-  "source_url": "https://openagenda.com/villeurbanne/events/fabriquer-ma-petite-station-meteo-330523",
-  "titre": "Fabriquer ma petite station météo",
-  "date": "2026-12-05",
-  "debut": "2026-12-05",
-  "fin": "2026-12-05",
-  "heure": "10:30",
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 10,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
- },
- {
-  "id": "oa-13931569",
-  "source": "openagenda",
-  "source_id": "13931569",
-  "source_url": "https://openagenda.com/villeurbanne-mediatheques/events/fabriquer-ma-petite-station-meteo-330523",
-  "titre": "Fabriquer ma petite station météo",
-  "date": "2026-12-05",
-  "debut": "2026-12-05",
-  "fin": "2026-12-05",
-  "heure": "10:30",
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 10,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-29T09:15:05.000Z"
- },
- {
-  "id": "oa-27738499",
-  "source": "openagenda",
-  "source_id": "27738499",
-  "source_url": "https://openagenda.com/villeurbanne/events/musicalins-2-3893170",
-  "titre": "Musicâlins (2)",
-  "date": "2026-12-05",
-  "debut": "2026-12-05",
-  "fin": "2026-12-05",
-  "heure": "11:00",
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 0,
-  "age_max": 6,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-19T14:15:02.000Z"
- },
- {
-  "id": "oa-4538914",
-  "source": "openagenda",
-  "source_id": "4538914",
-  "source_url": "https://openagenda.com/villeurbanne/events/jeux-video-en-famille-5399776",
-  "titre": "Jeux vidéo en famille",
-  "date": "2026-12-05",
-  "debut": "2026-12-05",
-  "fin": "2026-12-05",
+  "date": "2026-12-07",
+  "debut": "2026-12-07",
+  "fin": "2026-12-07",
   "heure": "14:00",
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
@@ -367,60 +124,6 @@
    "lat": 45.768033,
    "lng": 4.887698
   },
-  "age_min": 8,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-19T14:15:02.000Z"
- },
- {
-  "id": "oa-13981357",
-  "source": "openagenda",
-  "source_id": "13981357",
-  "source_url": "https://openagenda.com/villeurbanne/events/rendez-vous-contes-7620870",
-  "titre": "Rendez-vous contes ! [D'un conte à l'autre ]",
-  "date": "2026-12-05",
-  "debut": "2026-12-05",
-  "fin": "2026-12-05",
-  "heure": "15:45",
-  "lieu": {
-   "nom": "Espace Tonkin",
-   "adresse": "Avenue Salvador Allende, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.776763,
-   "lng": 4.864073
-  },
-  "age_min": 4,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-18T15:15:05.000Z"
- },
- {
-  "id": "oa-96767915",
-  "source": "openagenda",
-  "source_id": "96767915",
-  "source_url": "https://openagenda.com/villeurbanne/events/boutique-de-noel-a-latelier-tolstoi",
-  "titre": "Boutique de Noël à l'Atelier Tolstoï",
-  "date": "2026-12-05",
-  "debut": "2026-12-05",
-  "fin": "2026-12-05",
-  "heure": "17:00",
-  "lieu": {
-   "nom": "Atelier Tolstoï",
-   "adresse": "137 cours tolstoï",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.760918,
-   "lng": 4.885099
-  },
   "age_min": null,
   "age_max": null,
   "prix": "",
@@ -428,7 +131,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-24T08:06:29.000Z"
+  "maj_le": "2026-11-19T14:15:02.000Z"
  },
  {
   "id": "oa-46375052",
@@ -644,7 +347,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-84174633",
@@ -698,7 +401,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-93607584",
@@ -779,7 +482,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-12545138",
@@ -860,7 +563,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-16377302",
@@ -887,7 +590,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-13578762",
@@ -914,7 +617,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-16377302",
@@ -941,7 +644,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-1198076",
@@ -968,7 +671,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-38221149",
@@ -1130,7 +833,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-46037454",
@@ -1184,7 +887,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-6716313",
@@ -1272,7 +975,7 @@
   "source": "openagenda",
   "source_id": "222115",
   "source_url": "https://openagenda.com/villeurbanne/events/spectacle-le-chant-des-faunes-1238222",
-  "titre": "Le chant des faunes",
+  "titre": "Le chant des faunes -COMPLET",
   "date": "2026-12-19",
   "debut": "2026-12-19",
   "fin": "2026-12-19",
@@ -1292,7 +995,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-19T15:15:03.000Z"
+  "maj_le": "2026-12-05T12:15:03.000Z"
  },
  {
   "id": "oa-18950392",
@@ -1346,7 +1049,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-49663881",
@@ -1373,7 +1076,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-54325496",
@@ -1616,7 +1319,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-67905728",
@@ -1670,7 +1373,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-7007027",
@@ -1724,7 +1427,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-61548184",
@@ -1808,6 +1511,33 @@
   "maj_le": "2026-10-26T09:38:21.000Z"
  },
  {
+  "id": "oa-4538914",
+  "source": "openagenda",
+  "source_id": "4538914",
+  "source_url": "https://openagenda.com/villeurbanne/events/jeux-video-en-famille-5399776",
+  "titre": "Jeux vidéo en famille",
+  "date": "2027-01-16",
+  "debut": "2027-01-16",
+  "fin": "2027-01-16",
+  "heure": "14:00",
+  "lieu": {
+   "nom": "Maison du livre, de l'image et du son",
+   "adresse": "247 cours émile Zola, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.768033,
+   "lng": 4.887698
+  },
+  "age_min": 8,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "publie",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-11-19T14:15:02.000Z"
+ },
+ {
   "id": "oa-33249793",
   "source": "openagenda",
   "source_id": "33249793",
@@ -1886,7 +1616,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-88446201",
@@ -1940,7 +1670,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-83759251",
@@ -2048,7 +1778,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-20556178",
@@ -2159,10 +1889,10 @@
   "maj_le": "2026-11-19T14:15:02.000Z"
  },
  {
-  "id": "oa-79073156",
+  "id": "oa-21157370",
   "source": "openagenda",
-  "source_id": "79073156",
-  "source_url": "https://openagenda.com/villeurbanne/events/sweet-books-1-51996",
+  "source_id": "21157370",
+  "source_url": "https://openagenda.com/villeurbanne/events/sweet-books-1-9383571",
   "titre": "Sweet Books (1)",
   "date": "2027-01-28",
   "debut": "2027-01-28",
@@ -2183,7 +1913,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:06.000Z"
  },
  {
   "id": "oa-70600930",
@@ -2213,10 +1943,10 @@
   "maj_le": "2026-10-26T09:33:29.000Z"
  },
  {
-  "id": "oa-5501271",
+  "id": "oa-6892835",
   "source": "openagenda",
-  "source_id": "5501271",
-  "source_url": "https://openagenda.com/villeurbanne/events/sweet-books-2-1073100",
+  "source_id": "6892835",
+  "source_url": "https://openagenda.com/villeurbanne/events/sweet-books-2-4958470",
   "titre": "Sweet Books (2)",
   "date": "2027-01-28",
   "debut": "2027-01-28",
@@ -2237,7 +1967,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:08.000Z"
  },
  {
   "id": "oa-52370031",
@@ -2264,7 +1994,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-300276",
@@ -2318,7 +2048,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-26455083",
@@ -2372,7 +2102,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-62283049",
@@ -2399,7 +2129,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-70018990",
@@ -2453,7 +2183,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-29539616",
@@ -2669,7 +2399,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-8409662",
@@ -2723,7 +2453,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-64377881",
@@ -2750,7 +2480,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-15350996",

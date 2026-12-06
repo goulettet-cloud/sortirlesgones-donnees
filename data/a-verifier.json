@@ -5,7 +5,7 @@
   "source_id": "https://data.datatourisme.fr/13/08e3c557-31e5-384c-859a-b34e84c908b7",
   "source_url": "http://www.montsdulyonnaistourisme.fr/",
   "titre": "Visite audio guidée de l'aqueduc",
-  "date": "2026-12-04",
+  "date": "2026-12-06",
   "debut": "2026-11-05",
   "fin": "2026-12-31",
   "heure": "",
@@ -77,114 +77,6 @@
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
   "maj_le": "2026-10-26T09:02:41.000Z"
- },
- {
-  "id": "oa-43358802",
-  "source": "openagenda",
-  "source_id": "43358802",
-  "source_url": "https://openagenda.com/villeurbanne/events/tricote-papote-5526773",
-  "titre": "Tricote papote",
-  "date": "2026-12-05",
-  "debut": "2026-12-05",
-  "fin": "2026-12-05",
-  "heure": "10:30",
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 8,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
- },
- {
-  "id": "oa-64738770",
-  "source": "openagenda",
-  "source_id": "64738770",
-  "source_url": "https://openagenda.com/villeurbanne/events/la-voix-des-otakus-1935740",
-  "titre": "La voix des otakus",
-  "date": "2026-12-05",
-  "debut": "2026-12-05",
-  "fin": "2026-12-05",
-  "heure": "14:30",
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 12,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-21T15:15:03.000Z"
- },
- {
-  "id": "oa-91396891",
-  "source": "openagenda",
-  "source_id": "91396891",
-  "source_url": "https://openagenda.com/villeurbanne/events/partage-de-coup-de-foudre-les-coups-de-coeur-en-romance",
-  "titre": "Partage de coup de foudre : les coups de cœur en romance",
-  "date": "2026-12-05",
-  "debut": "2026-12-05",
-  "fin": "2026-12-05",
-  "heure": "16:00",
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 12,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-19T14:15:02.000Z"
- },
- {
-  "id": "oa-4875887",
-  "source": "openagenda",
-  "source_id": "4875887",
-  "source_url": "https://openagenda.com/villeurbanne/events/sihli-and-jaleo-8220322",
-  "titre": "Sihli & Jaleo",
-  "date": "2026-12-05",
-  "debut": "2026-12-05",
-  "fin": "2026-12-05",
-  "heure": "18:00",
-  "lieu": {
-   "nom": "Théâtre de l'Iris",
-   "adresse": "331 rue Francis de Pressensé",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.766508,
-   "lng": 4.898008
-  },
-  "age_min": 10,
-  "age_max": 99,
-  "prix": "",
-  "categorie": "",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-10-20T13:11:33.000Z"
  },
  {
   "id": "oa-66032072",
@@ -319,7 +211,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-51285568",
@@ -347,6 +239,33 @@
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
   "maj_le": "2026-11-27T04:55:07.000Z"
+ },
+ {
+  "id": "oa-54353204",
+  "source": "openagenda",
+  "source_id": "54353204",
+  "source_url": "https://openagenda.com/villeurbanne/events/aqua-rize-la-derniere",
+  "titre": "Aqua Rize : la dernière",
+  "date": "2026-12-17",
+  "debut": "2026-12-17",
+  "fin": "2026-12-17",
+  "heure": "18:30",
+  "lieu": {
+   "nom": "Le Rize",
+   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.759928,
+   "lng": 4.883507
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-06T00:30:02.000Z"
  },
  {
   "id": "oa-1479090",
@@ -511,6 +430,33 @@
   "maj_le": "2026-11-19T15:15:03.000Z"
  },
  {
+  "id": "oa-64738770",
+  "source": "openagenda",
+  "source_id": "64738770",
+  "source_url": "https://openagenda.com/villeurbanne/events/la-voix-des-otakus-1935740",
+  "titre": "La voix des otakus",
+  "date": "2027-01-09",
+  "debut": "2027-01-09",
+  "fin": "2027-01-09",
+  "heure": "14:30",
+  "lieu": {
+   "nom": "Maison du livre, de l'image et du son",
+   "adresse": "247 cours émile Zola, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.768033,
+   "lng": 4.887698
+  },
+  "age_min": 12,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-11-21T15:15:03.000Z"
+ },
+ {
   "id": "oa-3069254",
   "source": "openagenda",
   "source_id": "3069254",
@@ -643,7 +589,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-33746326",
@@ -697,7 +643,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-5229083",
@@ -778,7 +724,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-27T17:15:03.000Z"
+  "maj_le": "2026-12-04T11:15:04.000Z"
  },
  {
   "id": "oa-12129959",
@@ -859,7 +805,34 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
+ },
+ {
+  "id": "oa-82958624",
+  "source": "openagenda",
+  "source_id": "82958624",
+  "source_url": "https://openagenda.com/villeurbanne/events/enfance-en-mots-et-en-musique-nuits-de-la-lecture-6257038",
+  "titre": "Enfance en mots et en musique [Nuits de la lecture]",
+  "date": "2027-01-23",
+  "debut": "2027-01-23",
+  "fin": "2027-01-23",
+  "heure": "18:15",
+  "lieu": {
+   "nom": "Maison du livre, de l'image et du son",
+   "adresse": "247 cours émile Zola, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.768033,
+   "lng": 4.887698
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-04T11:15:09.000Z"
  },
  {
   "id": "oa-57998743",
@@ -967,7 +940,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-71951150",
@@ -1156,7 +1129,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-5532462",
@@ -1183,7 +1156,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-1022175",
@@ -1264,7 +1237,34 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
+ },
+ {
+  "id": "oa-43358802",
+  "source": "openagenda",
+  "source_id": "43358802",
+  "source_url": "https://openagenda.com/villeurbanne/events/tricote-papote-5526773",
+  "titre": "Tricote papote",
+  "date": "2027-02-20",
+  "debut": "2027-02-20",
+  "fin": "2027-02-20",
+  "heure": "10:30",
+  "lieu": {
+   "nom": "Médiathèque du Rize",
+   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.759667,
+   "lng": 4.883353
+  },
+  "age_min": 8,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-69691765",
@@ -1291,7 +1291,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-87478181",
@@ -1321,45 +1321,45 @@
   "maj_le": "2026-10-07T14:34:19.000Z"
  },
  {
-  "id": "oa-43358802",
+  "id": "oa-48238686",
   "source": "openagenda",
-  "source_id": "43358802",
-  "source_url": "https://openagenda.com/villeurbanne-mediatheques/events/tricote-papote-5526773",
-  "titre": "Tricote papote",
-  "date": "2026-12-05",
-  "debut": "2026-12-05",
-  "fin": "2026-12-05",
-  "heure": "10:30",
+  "source_id": "48238686",
+  "source_url": "https://openagenda.com/villeurbanne/events/atelier-gospel-1503180",
+  "titre": "Atelier Gospel",
+  "date": "2027-03-06",
+  "debut": "2027-03-06",
+  "fin": "2027-03-06",
+  "heure": "09:00",
   "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
+   "nom": "Demathieu-Bard Bâtiment Sud-Est",
+   "adresse": "16 rue du 8 Mai 1945, 69100, Villeurbanne",
    "commune": "Villeurbanne",
    "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
+   "lat": 45.781875,
+   "lng": 4.890667
   },
-  "age_min": 8,
+  "age_min": null,
   "age_max": null,
   "prix": "",
   "categorie": "",
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-10-26T09:02:41.000Z"
  },
  {
-  "id": "oa-64738770",
+  "id": "oa-39777641",
   "source": "openagenda",
-  "source_id": "64738770",
-  "source_url": "https://openagenda.com/villeurbanne-mediatheques/events/la-voix-des-otakus-1935740",
-  "titre": "La voix des otakus",
-  "date": "2026-12-05",
-  "debut": "2026-12-05",
-  "fin": "2026-12-05",
-  "heure": "14:30",
+  "source_id": "39777641",
+  "source_url": "https://openagenda.com/villeurbanne/events/la-nouvelle-mediatheque-du-tonkin-visite-de-chantier-8185072",
+  "titre": "La nouvelle médiathèque du Tonkin : visite de chantier",
+  "date": "2027-03-06",
+  "debut": "2027-03-06",
+  "fin": "2027-03-06",
+  "heure": "14:15",
   "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
+   "nom": "Médiathèque du Tonkin",
+   "adresse": "2 bis promenade du lys orangé, Villeurbanne",
    "commune": "Villeurbanne",
    "cp": "69100",
    "lat": 45.768033,
@@ -1371,35 +1371,8 @@
   "categorie": "",
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-21T15:15:03.000Z"
- },
- {
-  "id": "oa-91396891",
-  "source": "openagenda",
-  "source_id": "91396891",
-  "source_url": "https://openagenda.com/villeurbanne-mediatheques/events/partage-de-coup-de-foudre-les-coups-de-coeur-en-romance",
-  "titre": "Partage de coup de foudre : les coups de cœur en romance",
-  "date": "2026-12-05",
-  "debut": "2026-12-05",
-  "fin": "2026-12-05",
-  "heure": "16:00",
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 12,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-19T14:15:02.000Z"
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-11-19T15:15:03.000Z"
  },
  {
   "id": "oa-44075470",
@@ -1426,7 +1399,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-50472004",
@@ -1537,6 +1510,33 @@
   "maj_le": "2026-11-19T15:15:03.000Z"
  },
  {
+  "id": "oa-64738770",
+  "source": "openagenda",
+  "source_id": "64738770",
+  "source_url": "https://openagenda.com/villeurbanne-mediatheques/events/la-voix-des-otakus-1935740",
+  "titre": "La voix des otakus",
+  "date": "2027-01-09",
+  "debut": "2027-01-09",
+  "fin": "2027-01-09",
+  "heure": "14:30",
+  "lieu": {
+   "nom": "Maison du livre, de l'image et du son",
+   "adresse": "247 cours émile Zola, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.768033,
+   "lng": 4.887698
+  },
+  "age_min": 12,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Villeurbanne Médiathèques",
+  "maj_le": "2026-11-21T15:15:03.000Z"
+ },
+ {
   "id": "oa-98185771",
   "source": "openagenda",
   "source_id": "98185771",
@@ -1588,7 +1588,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-7613100",
@@ -1615,7 +1615,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-31130649",
@@ -1669,7 +1669,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-27T17:15:03.000Z"
+  "maj_le": "2026-12-04T11:15:05.000Z"
  },
  {
   "id": "oa-97045293",
@@ -1723,7 +1723,34 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
+ },
+ {
+  "id": "oa-82958624",
+  "source": "openagenda",
+  "source_id": "82958624",
+  "source_url": "https://openagenda.com/villeurbanne-mediatheques/events/enfance-en-mots-et-en-musique-nuits-de-la-lecture-6257038",
+  "titre": "Enfance en mots et en musique [Nuits de la lecture]",
+  "date": "2027-01-23",
+  "debut": "2027-01-23",
+  "fin": "2027-01-23",
+  "heure": "18:15",
+  "lieu": {
+   "nom": "Maison du livre, de l'image et du son",
+   "adresse": "247 cours émile Zola, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.768033,
+   "lng": 4.887698
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Villeurbanne Médiathèques",
+  "maj_le": "2026-12-04T11:15:07.000Z"
  },
  {
   "id": "oa-86265662",
@@ -1777,7 +1804,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-71951150",
@@ -1966,7 +1993,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-5532462",
@@ -1993,7 +2020,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-1022175",
@@ -2047,7 +2074,34 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
+ },
+ {
+  "id": "oa-43358802",
+  "source": "openagenda",
+  "source_id": "43358802",
+  "source_url": "https://openagenda.com/villeurbanne-mediatheques/events/tricote-papote-5526773",
+  "titre": "Tricote papote",
+  "date": "2027-02-20",
+  "debut": "2027-02-20",
+  "fin": "2027-02-20",
+  "heure": "10:30",
+  "lieu": {
+   "nom": "Médiathèque du Rize",
+   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.759667,
+   "lng": 4.883353
+  },
+  "age_min": 8,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Villeurbanne Médiathèques",
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
   "id": "oa-69691765",
@@ -2074,34 +2128,34 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-29T09:15:05.000Z"
+  "maj_le": "2026-12-04T09:15:02.000Z"
  },
  {
-  "id": "oa-21219395",
+  "id": "oa-39777641",
   "source": "openagenda",
-  "source_id": "21219395",
-  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/tricote-papote-3063610",
-  "titre": "Tricote papote",
-  "date": "2026-12-05",
-  "debut": "2026-12-05",
-  "fin": "2026-12-05",
-  "heure": "10:30",
+  "source_id": "39777641",
+  "source_url": "https://openagenda.com/villeurbanne-mediatheques/events/la-nouvelle-mediatheque-du-tonkin-visite-de-chantier-8185072",
+  "titre": "La nouvelle médiathèque du Tonkin : visite de chantier",
+  "date": "2027-03-06",
+  "debut": "2027-03-06",
+  "fin": "2027-03-06",
+  "heure": "14:15",
   "lieu": {
-   "nom": "Le Rize",
-   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
+   "nom": "Médiathèque du Tonkin",
+   "adresse": "2 bis promenade du lys orangé, Villeurbanne",
    "commune": "Villeurbanne",
    "cp": "69100",
-   "lat": 45.759928,
-   "lng": 4.883507
+   "lat": 45.768033,
+   "lng": 4.887698
   },
-  "age_min": null,
+  "age_min": 12,
   "age_max": null,
   "prix": "",
   "categorie": "",
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-10-26T09:31:38.000Z"
+  "attribution": "OpenAgenda / Villeurbanne Médiathèques",
+  "maj_le": "2026-11-19T15:15:03.000Z"
  },
  {
   "id": "oa-66032072",
@@ -2183,6 +2237,33 @@
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Le Rize - Villeurbanne",
   "maj_le": "2026-10-26T09:32:04.000Z"
+ },
+ {
+  "id": "oa-54353204",
+  "source": "openagenda",
+  "source_id": "54353204",
+  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/aqua-rize-la-derniere",
+  "titre": "Aqua Rize : la dernière",
+  "date": "2026-12-17",
+  "debut": "2026-12-17",
+  "fin": "2026-12-17",
+  "heure": "18:30",
+  "lieu": {
+   "nom": "Le Rize",
+   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.759928,
+   "lng": 4.883507
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
+  "maj_le": "2026-12-06T00:30:02.000Z"
  },
  {
   "id": "oa-21773972",
@@ -2479,7 +2560,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-12-02T18:30:15.000Z"
+  "maj_le": "2026-12-04T18:30:09.000Z"
  },
  {
   "id": "oa-76065895",
