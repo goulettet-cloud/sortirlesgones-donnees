@@ -5,7 +5,7 @@
   "source_id": "https://data.datatourisme.fr/13/08e3c557-31e5-384c-859a-b34e84c908b7",
   "source_url": "http://www.montsdulyonnaistourisme.fr/",
   "titre": "Visite audio guidée de l'aqueduc",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "debut": "2026-11-05",
   "fin": "2026-12-31",
   "heure": "",
@@ -52,33 +52,6 @@
   "maj_le": "2026-07-21"
  },
  {
-  "id": "oa-24083808",
-  "source": "openagenda",
-  "source_id": "24083808",
-  "source_url": "https://openagenda.com/villeurbanne/events/atelier-theatre-3666989",
-  "titre": "Atelier théâtre",
-  "date": "2026-12-10",
-  "debut": "2026-12-10",
-  "fin": "2026-12-10",
-  "heure": "19:30",
-  "lieu": {
-   "nom": "Maison Berty-Albrecht, la maison des loisirs et des cultures",
-   "adresse": "14 place Grandclément, 69100, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.758412,
-   "lng": 4.886199
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-10-26T09:02:41.000Z"
- },
- {
   "id": "oa-66032072",
   "source": "openagenda",
   "source_id": "66032072",
@@ -103,7 +76,61 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-10-26T09:31:45.000Z"
+  "maj_le": "2026-12-07T10:25:04.000Z"
+ },
+ {
+  "id": "oa-5251909",
+  "source": "openagenda",
+  "source_id": "5251909",
+  "source_url": "https://openagenda.com/villeurbanne/events/troc-de-jouets-et-de-livre",
+  "titre": "Troc de jouets et de livre",
+  "date": "2026-12-13",
+  "debut": "2026-12-13",
+  "fin": "2026-12-13",
+  "heure": "11:00",
+  "lieu": {
+   "nom": "Avenue Henri-Barbusse",
+   "adresse": "Avenue Henri-Barbusse 69100 Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.767469,
+   "lng": 4.879549
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-07T10:25:15.000Z"
+ },
+ {
+  "id": "oa-51285568",
+  "source": "openagenda",
+  "source_id": "51285568",
+  "source_url": "https://openagenda.com/villeurbanne/events/cest-lhiver-apres-midi-jeux-en-famille",
+  "titre": "C’est l’hiver ! Après-midi jeux en famille",
+  "date": "2026-12-16",
+  "debut": "2026-12-16",
+  "fin": "2026-12-16",
+  "heure": "15:00",
+  "lieu": {
+   "nom": "La MIETE - Maison des Initiatives de l'Engagement, du Troc et de l'Echange",
+   "adresse": "150 rue du 4 août 1789, 69100, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.764489,
+   "lng": 4.88979
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "Gratuit",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-07T10:25:26.000Z"
  },
  {
   "id": "oa-17692109",
@@ -160,22 +187,22 @@
   "maj_le": "2026-10-23T11:07:49.000Z"
  },
  {
-  "id": "oa-5251909",
+  "id": "oa-24083808",
   "source": "openagenda",
-  "source_id": "5251909",
-  "source_url": "https://openagenda.com/villeurbanne/events/troc-de-jouets-et-de-livre",
-  "titre": "Troc de jouets et de livre",
-  "date": "2026-12-13",
-  "debut": "2026-12-13",
-  "fin": "2026-12-13",
-  "heure": "11:00",
+  "source_id": "24083808",
+  "source_url": "https://openagenda.com/villeurbanne/events/atelier-theatre-3666989",
+  "titre": "Atelier théâtre",
+  "date": "2026-12-10",
+  "debut": "2026-12-10",
+  "fin": "2026-12-10",
+  "heure": "19:30",
   "lieu": {
-   "nom": "Avenue Henri-Barbusse",
-   "adresse": "Avenue Henri-Barbusse 69100 Villeurbanne",
+   "nom": "Maison Berty-Albrecht, la maison des loisirs et des cultures",
+   "adresse": "14 place Grandclément, 69100, Villeurbanne",
    "commune": "Villeurbanne",
    "cp": "69100",
-   "lat": 45.767469,
-   "lng": 4.879549
+   "lat": 45.758412,
+   "lng": 4.886199
   },
   "age_min": null,
   "age_max": null,
@@ -184,7 +211,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-04T04:55:05.000Z"
+  "maj_le": "2026-12-07T10:21:15.000Z"
  },
  {
   "id": "oa-44075470",
@@ -211,34 +238,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-04T09:15:02.000Z"
- },
- {
-  "id": "oa-51285568",
-  "source": "openagenda",
-  "source_id": "51285568",
-  "source_url": "https://openagenda.com/villeurbanne/events/cest-lhiver-apres-midi-jeux-en-famille",
-  "titre": "C’est l’hiver ! Après-midi jeux en famille",
-  "date": "2026-12-16",
-  "debut": "2026-12-16",
-  "fin": "2026-12-16",
-  "heure": "15:00",
-  "lieu": {
-   "nom": "La MIETE - Maison des Initiatives de l'Engagement, du Troc et de l'Echange",
-   "adresse": "150 rue du 4 août 1789, 69100, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.764489,
-   "lng": 4.88979
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "Gratuit",
-  "categorie": "",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-27T04:55:07.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
   "id": "oa-54353204",
@@ -400,7 +400,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-01T10:16:49.000Z"
+  "maj_le": "2026-12-07T16:15:08.000Z"
  },
  {
   "id": "oa-64150371",
@@ -430,10 +430,10 @@
   "maj_le": "2026-11-19T15:15:03.000Z"
  },
  {
-  "id": "oa-64738770",
+  "id": "oa-82861278",
   "source": "openagenda",
-  "source_id": "64738770",
-  "source_url": "https://openagenda.com/villeurbanne/events/la-voix-des-otakus-1935740",
+  "source_id": "82861278",
+  "source_url": "https://openagenda.com/villeurbanne/events/la-voix-des-otakus-5508895",
   "titre": "La voix des otakus",
   "date": "2027-01-09",
   "debut": "2027-01-09",
@@ -454,7 +454,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-21T15:15:03.000Z"
+  "maj_le": "2026-12-06T09:15:07.000Z"
  },
  {
   "id": "oa-3069254",
@@ -589,7 +589,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-04T09:15:02.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
   "id": "oa-33746326",
@@ -643,7 +643,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-04T09:15:02.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
   "id": "oa-5229083",
@@ -697,7 +697,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-23T15:15:09.000Z"
+  "maj_le": "2026-12-07T16:15:05.000Z"
  },
  {
   "id": "oa-23491866",
@@ -805,7 +805,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-04T09:15:02.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
   "id": "oa-82958624",
@@ -940,7 +940,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-04T09:15:02.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
   "id": "oa-71951150",
@@ -1129,7 +1129,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-04T09:15:02.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
   "id": "oa-5532462",
@@ -1156,7 +1156,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-04T09:15:02.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
   "id": "oa-1022175",
@@ -1237,34 +1237,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-04T09:15:02.000Z"
- },
- {
-  "id": "oa-43358802",
-  "source": "openagenda",
-  "source_id": "43358802",
-  "source_url": "https://openagenda.com/villeurbanne/events/tricote-papote-5526773",
-  "titre": "Tricote papote",
-  "date": "2027-02-20",
-  "debut": "2027-02-20",
-  "fin": "2027-02-20",
-  "heure": "10:30",
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 8,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-04T09:15:02.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
   "id": "oa-69691765",
@@ -1291,7 +1264,34 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-04T09:15:02.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
+ },
+ {
+  "id": "oa-76236865",
+  "source": "openagenda",
+  "source_id": "76236865",
+  "source_url": "https://openagenda.com/villeurbanne/events/tricote-papote-3839019",
+  "titre": "Tricote papote",
+  "date": "2027-02-20",
+  "debut": "2027-02-20",
+  "fin": "2027-02-20",
+  "heure": "10:30",
+  "lieu": {
+   "nom": "Médiathèque du Rize",
+   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.759667,
+   "lng": 4.883353
+  },
+  "age_min": 8,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-06T09:15:06.000Z"
  },
  {
   "id": "oa-87478181",
@@ -1399,7 +1399,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-04T09:15:02.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
   "id": "oa-50472004",
@@ -1480,7 +1480,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-01T10:16:50.000Z"
+  "maj_le": "2026-12-07T16:15:09.000Z"
  },
  {
   "id": "oa-64150371",
@@ -1510,10 +1510,10 @@
   "maj_le": "2026-11-19T15:15:03.000Z"
  },
  {
-  "id": "oa-64738770",
+  "id": "oa-82861278",
   "source": "openagenda",
-  "source_id": "64738770",
-  "source_url": "https://openagenda.com/villeurbanne-mediatheques/events/la-voix-des-otakus-1935740",
+  "source_id": "82861278",
+  "source_url": "https://openagenda.com/villeurbanne-mediatheques/events/la-voix-des-otakus-5508895",
   "titre": "La voix des otakus",
   "date": "2027-01-09",
   "debut": "2027-01-09",
@@ -1534,7 +1534,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-21T15:15:03.000Z"
+  "maj_le": "2026-12-06T09:15:06.000Z"
  },
  {
   "id": "oa-98185771",
@@ -1588,7 +1588,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-04T09:15:02.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
   "id": "oa-7613100",
@@ -1615,7 +1615,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-04T09:15:02.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
   "id": "oa-31130649",
@@ -1642,7 +1642,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-11-23T15:15:10.000Z"
+  "maj_le": "2026-12-07T16:15:05.000Z"
  },
  {
   "id": "oa-23491866",
@@ -1723,7 +1723,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-04T09:15:02.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
   "id": "oa-82958624",
@@ -1804,7 +1804,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-04T09:15:02.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
   "id": "oa-71951150",
@@ -1993,7 +1993,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-04T09:15:02.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
   "id": "oa-5532462",
@@ -2020,7 +2020,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-04T09:15:02.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
   "id": "oa-1022175",
@@ -2074,34 +2074,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-04T09:15:02.000Z"
- },
- {
-  "id": "oa-43358802",
-  "source": "openagenda",
-  "source_id": "43358802",
-  "source_url": "https://openagenda.com/villeurbanne-mediatheques/events/tricote-papote-5526773",
-  "titre": "Tricote papote",
-  "date": "2027-02-20",
-  "debut": "2027-02-20",
-  "fin": "2027-02-20",
-  "heure": "10:30",
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 8,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-04T09:15:02.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
   "id": "oa-69691765",
@@ -2128,7 +2101,34 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-04T09:15:02.000Z"
+  "maj_le": "2026-12-06T09:15:04.000Z"
+ },
+ {
+  "id": "oa-76236865",
+  "source": "openagenda",
+  "source_id": "76236865",
+  "source_url": "https://openagenda.com/villeurbanne-mediatheques/events/tricote-papote-3839019",
+  "titre": "Tricote papote",
+  "date": "2027-02-20",
+  "debut": "2027-02-20",
+  "fin": "2027-02-20",
+  "heure": "10:30",
+  "lieu": {
+   "nom": "Médiathèque du Rize",
+   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.759667,
+   "lng": 4.883353
+  },
+  "age_min": 8,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Villeurbanne Médiathèques",
+  "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
   "id": "oa-39777641",
@@ -2561,33 +2561,6 @@
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Le Rize - Villeurbanne",
   "maj_le": "2026-12-04T18:30:09.000Z"
- },
- {
-  "id": "oa-76065895",
-  "source": "openagenda",
-  "source_id": "76065895",
-  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/cinemalin",
-  "titre": "CINÉMALIN",
-  "date": "2027-02-13",
-  "debut": "2027-02-13",
-  "fin": "2027-02-13",
-  "heure": "10:30",
-  "lieu": {
-   "nom": "Le Rize",
-   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759928,
-   "lng": 4.883507
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-11-12T12:30:12.000Z"
  },
  {
   "id": "oa-6560270",
