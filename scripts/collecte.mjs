@@ -6,6 +6,7 @@
 //   node scripts/collecte.mjs --csv fichier   -> lit un CSV local (tests)
 // Produit : data/evenements.json (publiés), data/a-verifier.json (cas douteux), data/meta.json,
 //           data/agenda.json (sélection de la revue), data/moderation-etat.json
+//           et, le lundi (ou si le catalogue n'existe pas encore), le catalogue d'activités via scripts/activites.mjs
 
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 
@@ -316,3 +317,11 @@ await writeFile('data/meta.json', JSON.stringify({
   publies: publies.length, a_verifier: douteux.length, retires: retires.size, valides: valides.size, agenda: agenda.length,
 }, null, 1));
 console.log(`DATAtourisme : ${dt.vus} à venir, ${dt.publies.length} publiés · OpenAgenda : ${oa.vus} à venir, ${oa.publies.length} publiés · total publiés : ${publies.length}, à vérifier : ${douteux.length}`);
+
+// ---------- Catalogue d'activités : le lundi, ou s'il n'existe pas encore ----------
+// (lancé ici pour ne pas dépendre d'un second workflow GitHub)
+let catalogue = false; // vide ou absent -> on (re)tente
+try { catalogue = JSON.parse(await readFile('data/activites.json', 'utf8')).length > 0; } catch (e) { /* absent */ }
+if (new Date().getDay() === 1 || !catalogue) {
+  try { await import('./activites.mjs'); } catch (e) { console.log('Catalogue d\'activités : erreur', e.message); }
+}
