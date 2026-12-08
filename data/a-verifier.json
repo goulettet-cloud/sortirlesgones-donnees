@@ -5,7 +5,7 @@
   "source_id": "https://data.datatourisme.fr/13/08e3c557-31e5-384c-859a-b34e84c908b7",
   "source_url": "http://www.montsdulyonnaistourisme.fr/",
   "titre": "Visite audio guidée de l'aqueduc",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "debut": "2026-11-05",
   "fin": "2026-12-31",
   "heure": "",
@@ -373,7 +373,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-10-26T09:02:40.000Z"
+  "maj_le": "2026-12-08T04:55:04.000Z"
  },
  {
   "id": "oa-24954545",
@@ -563,6 +563,33 @@
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
   "maj_le": "2026-12-02T15:15:03.000Z"
+ },
+ {
+  "id": "oa-84183435",
+  "source": "openagenda",
+  "source_id": "84183435",
+  "source_url": "https://openagenda.com/villeurbanne/events/noel-ethiopien-7059052",
+  "titre": "Noël éthiopien",
+  "date": "2027-01-16",
+  "debut": "2027-01-16",
+  "fin": "2027-01-16",
+  "heure": "18:00",
+  "lieu": {
+   "nom": "CCVA - Centre Culturel et de la Vie Associative",
+   "adresse": "234, cours Emile Zola, 69100, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.767893,
+   "lng": 4.887866
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "Gratuit",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-08T04:55:10.000Z"
  },
  {
   "id": "oa-59851452",
@@ -1345,7 +1372,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-10-26T09:02:41.000Z"
+  "maj_le": "2026-12-08T04:55:07.000Z"
  },
  {
   "id": "oa-39777641",
@@ -2587,7 +2614,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-11-12T18:30:37.000Z"
+  "maj_le": "2026-12-08T00:30:02.000Z"
  },
  {
   "id": "oa-51727666",
