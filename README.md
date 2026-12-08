@@ -12,6 +12,18 @@ Collecte quotidienne des événements pour enfants (0–12 ans) dans la Métropo
 | `evenements.json` | événements publiés dans l'appli |
 | `a-verifier.json` | cas douteux, à relire une fois par semaine |
 | `meta.json` | date de mise à jour, source, compteurs |
+| `agenda.json` | sélection manuelle de l'agenda (mercredis et week-ends, par tranche d'âge) |
+| `activites.json` | catalogue d'activités (lieux permanents : piscines, escalade, médiathèques, théâtres…), avec `retire: true` pour les cartes retirées |
+| `activites-meta.json` | bilan du catalogue : sources, colonnes repérées, erreurs |
+| `moderation-etat.json` | état cumulé de la revue (validés, retirés, agenda, cartes retirées) |
+
+## Revue (page /revue.html du site beta)
+La page lit les fichiers ci-dessus et produit un fichier `config/moderation/AAAA-MM-JJ-HHMM.json` à déposer dans ce dépôt.
+Champs possibles (tous facultatifs) : `valides`, `retires` (événements), `agenda` (`[{id, creneau: "2026-W52-mer" | "2026-W52-we", tranches: ["0-3","4-6","7-9","10-12"]}]`, tranches vides = retiré de l'agenda), `activites_retires`, `activites_remis`.
+
+## Catalogue d'activités
+`scripts/activites.mjs` (le lundi, `.github/workflows/activites.yml`) interroge les portails open data listés dans `config/activites.json` : Data ES (Ministère des Sports) et Basilic (Ministère de la Culture), Licence Ouverte 2.0. Faits uniquement : nom, type, adresse, coordonnées, propriétaire public/privé, lien.
+Si une source est en panne, les cartes de la semaine précédente sont gardées et l'erreur est notée dans `activites-meta.json`.
 
 ## Fonctionnement
 GitHub Actions lance `scripts/collecte.mjs` chaque nuit (`.github/workflows/collecte.yml`) et enregistre les fichiers dans `data/`.
@@ -20,4 +32,5 @@ L'appli lit `data/evenements.json` directement sur GitHub : **aucun redéploieme
 ## Tester en local
 ```
 node scripts/collecte.mjs --csv test/exemple.csv
+node scripts/activites.mjs --fixtures test/activites
 ```

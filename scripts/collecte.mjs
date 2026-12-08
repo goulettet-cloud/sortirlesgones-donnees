@@ -4,7 +4,8 @@
 // Node 20+, aucune dépendance. Usage :
 //   node scripts/collecte.mjs                 -> télécharge l'export du jour sur data.gouv.fr
 //   node scripts/collecte.mjs --csv fichier   -> lit un CSV local (tests)
-// Produit : data/evenements.json (publiés), data/a-verifier.json (cas douteux), data/meta.json
+// Produit : data/evenements.json (publiés), data/a-verifier.json (cas douteux), data/meta.json,
+//           data/agenda.json (sélection de la revue), data/moderation-etat.json
 
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 
@@ -79,7 +80,15 @@ function prochaineDate(periodes) {
   const futures = out.filter(o => o.fin >= t && o.debut <= l).sort((a, b) => a.debut.localeCompare(b.debut));
   if (!futures.length) return null;
   const o = futures[0];
-  return { ...o, jour: o.debut < t ? t : o.debut }; // en cours -> affiché à aujourd'hui
+  // toutes les dates ponctuelles à venir (pour préparer l'agenda 2-3 semaines à l'avance)
+  const occurrences = uniqDates(futures.filter(x => x.debut === x.fin && x.debut >= t).map(x => ({ date: x.debut, heure: x.heure })));
+  return { ...o, jour: o.debut < t ? t : o.debut, occurrences };
+}
+// une entrée par jour (la plus tôt), 60 maximum
+function uniqDates(list) {
+  const m = new Map();
+  for (const x of list.sort((a, b) => (a.date + a.heure).localeCompare(b.date + b.heure))) if (!m.has(x.date)) m.set(x.date, x);
+  return [...m.values()].slice(0, 60);
 }
 
 function lienSource(contacts) {
@@ -136,7 +145,7 @@ function transformer(rows) {
     const ev = {
       id: 'dt-' + (uri.split('/').pop() || Buffer.from(titre + quand.debut).toString('base64url').slice(0, 12)),
       source: 'datatourisme', source_id: uri, source_url: lienSource(g(r, 'contacts')),
-      titre, date: quand.jour, debut: quand.debut, fin: quand.fin, heure: quand.heure,
+      titre, date: quand.jour, debut: quand.debut, fin: quand.fin, heure: quand.heure, occurrences: quand.occurrences,
       lieu: { adresse: g(r, 'adresse'), commune: commune || '', cp: cp || '', lat, lng },
       ...ages(texte), prix: prix(desc), categorie: (types.split(/[|<>#]/).pop() || '').replace(/.*[#/]/, ''),
       statut, licence: 'Licence Ouverte 2.0', attribution: 'DATAtourisme' + (g(r, 'createur') ? ' / ' + g(r, 'createur') : ''), maj_le: g(r, 'maj'),
@@ -168,11 +177,16 @@ function oaProchain(ev) {
     .filter(x => x.b && x.e.slice(0, 10) >= t && x.b.slice(0, 10) <= l)
     .sort((a, b) => a.b.localeCompare(b.b));
   if (!list.length) return null;
-  const d = new Date(list[0].b); // heure locale de Lyon (le runner est en UTC : on formate en Europe/Paris)
-  const p = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(d);
+  const { date: jour, heure } = paris(list[0].b);
+  const occurrences = uniqDates(list.map(x => paris(x.b)).filter(x => x.date >= t && x.date <= l));
+  return { jour: jour < t ? t : jour, debut: jour, fin: list[0].e.slice(0, 10), heure, occurrences };
+}
+// date et heure locales de Lyon (le runner est en UTC : on formate en Europe/Paris)
+const fmtParis = new Intl.DateTimeFormat('fr-FR', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
+function paris(s) {
+  const p = fmtParis.formatToParts(new Date(s));
   const g = k => (p.find(x => x.type === k) || {}).value;
-  const jour = `${g('year')}-${g('month')}-${g('day')}`;
-  return { jour: jour < t ? t : jour, debut: jour, fin: list[0].e.slice(0, 10), heure: `${g('hour')}:${g('minute')}` };
+  return { date: `${g('year')}-${g('month')}-${g('day')}`, heure: `${g('hour')}:${g('minute')}` };
 }
 async function openAgenda() {
   const key = process.env.OPENAGENDA_KEY;
@@ -206,7 +220,7 @@ async function openAgenda() {
           const e = {
             id: 'oa-' + ev.uid, source: 'openagenda', source_id: String(ev.uid),
             source_url: ev.slug ? `https://openagenda.com/${a.slug}/events/${ev.slug}` : (reg ? reg.value : ''),
-            titre, date: quand.jour, debut: quand.debut, fin: quand.fin, heure: quand.heure,
+            titre, date: quand.jour, debut: quand.debut, fin: quand.fin, heure: quand.heure, occurrences: quand.occurrences,
             lieu: { nom: loc.name || '', adresse: loc.address || '', commune: loc.city || '', cp: loc.postalCode || '', lat, lng },
             age_min: am, age_max: aM, prix: prix(txt(ev.conditions)), categorie: '',
             statut, licence: a.licence, attribution: `OpenAgenda / ${a.nom}`, maj_le: ev.updatedAt || '',
@@ -233,17 +247,33 @@ let publies = [...dt.publies, ...oa.publies.filter(e => !seen.has(cle(e)) && see
   .sort((a, b) => a.date.localeCompare(b.date) || a.heure.localeCompare(b.heure));
 let douteux = [...dt.douteux, ...oa.douteux];
 // ---------- Modération (revue hebdomadaire) ----------
-// Chaque fichier config/moderation/*.json contient { "valides": [ids], "retires": [ids] }.
+// Chaque fichier config/moderation/*.json contient (tous les champs sont facultatifs) :
+//   "valides": [ids], "retires": [ids]                     -> événements
+//   "agenda": [{ "id", "creneau": "2026-W52-mer" | "2026-W52-we", "tranches": ["0-3", ...] }]
+//             (tranches vides = retiré de l'agenda)
+//   "activites_retires": [ids], "activites_remis": [ids]   -> cartes du catalogue d'activités
+// Les fichiers sont lus dans l'ordre des noms : le plus récent l'emporte.
 // Un événement retiré ne revient jamais ; un événement validé est publié même s'il était « à vérifier ».
-const valides = new Set(), retires = new Set();
+const valides = new Set(), retires = new Set(), actRetires = new Set();
+const agendaSel = new Map(); // "id|creneau" -> { id, creneau, tranches }
 try {
   for (const f of (await readdir('config/moderation')).filter(f => f.endsWith('.json')).sort()) {
     try { const m = JSON.parse(await readFile('config/moderation/' + f, 'utf8'));
       (m.valides || []).forEach(id => { valides.add(String(id)); retires.delete(String(id)); });
       (m.retires || []).forEach(id => { retires.add(String(id)); valides.delete(String(id)); });
+      for (const a of m.agenda || []) {
+        if (!a || !a.id || !/^\d{4}-W\d{2}-(mer|we)$/.test(a.creneau || '')) continue;
+        const k = `${a.id}|${a.creneau}`;
+        if ((a.tranches || []).length) agendaSel.set(k, { id: String(a.id), creneau: a.creneau, tranches: a.tranches.map(String) });
+        else agendaSel.delete(k);
+      }
+      (m.activites_retires || []).forEach(id => actRetires.add(String(id)));
+      (m.activites_remis || []).forEach(id => actRetires.delete(String(id)));
     } catch (e) { console.log('Modération : fichier illisible', f); }
   }
 } catch (e) { /* pas encore de dossier de modération */ }
+// un événement choisi pour l'agenda est forcément validé
+for (const a of agendaSel.values()) { valides.add(a.id); retires.delete(a.id); }
 const promus = douteux.filter(e => valides.has(e.id));
 publies = [...publies.filter(e => !retires.has(e.id)), ...promus.map(e => ({ ...e, statut: 'publie' }))]
   .sort((a, b) => a.date.localeCompare(b.date) || a.heure.localeCompare(b.heure));
@@ -251,11 +281,38 @@ douteux = douteux.filter(e => !retires.has(e.id) && !valides.has(e.id));
 await mkdir('data', { recursive: true });
 await writeFile('data/evenements.json', JSON.stringify(publies, null, 1));
 await writeFile('data/a-verifier.json', JSON.stringify(douteux, null, 1));
-await writeFile('data/moderation-etat.json', JSON.stringify({ valides: [...valides], retires: [...retires] }));
+// ---------- Agenda (sélection manuelle : mercredis et week-ends) ----------
+// Lundi de la semaine ISO "AAAA-Wss" -> dates du créneau
+function datesCreneau(c) {
+  const [, y, w, s] = c.match(/^(\d{4})-W(\d{2})-(mer|we)$/);
+  const jan4 = new Date(Date.UTC(+y, 0, 4));
+  const lundi = new Date(jan4); lundi.setUTCDate(jan4.getUTCDate() - ((jan4.getUTCDay() + 6) % 7) + (+w - 1) * 7);
+  const j = n => { const d = new Date(lundi); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+  return s === 'mer' ? { debut: j(2), fin: j(2) } : { debut: j(4), fin: j(6) };
+}
+const parId = new Map(publies.map(e => [e.id, e]));
+const agenda = [];
+for (const a of agendaSel.values()) {
+  const e = parId.get(a.id); if (!e) continue;          // événement disparu de la source
+  const { debut, fin } = datesCreneau(a.creneau);
+  if (fin < iso(today)) continue;                        // créneau passé
+  agenda.push({ creneau: a.creneau, creneau_debut: debut, creneau_fin: fin, tranches: a.tranches, evenement: e });
+}
+agenda.sort((x, y) => x.creneau_debut.localeCompare(y.creneau_debut) || x.evenement.date.localeCompare(y.evenement.date));
+await writeFile('data/agenda.json', JSON.stringify(agenda, null, 1));
+// ---------- Catalogue d'activités : on applique les retraits chaque jour ----------
+try {
+  const acts = JSON.parse(await readFile('data/activites.json', 'utf8'));
+  for (const a of acts) a.retire = actRetires.has(a.id);
+  await writeFile('data/activites.json', JSON.stringify(acts, null, 1));
+} catch (e) { /* catalogue pas encore créé */ }
+await writeFile('data/moderation-etat.json', JSON.stringify({
+  valides: [...valides], retires: [...retires], agenda: [...agendaSel.values()], activites_retires: [...actRetires],
+}));
 await writeFile('data/meta.json', JSON.stringify({
   maj: new Date().toISOString(), licence: 'Licence Ouverte 2.0 (Etalab) pour DATAtourisme ; licence propre à chaque agenda OpenAgenda',
   sources: [{ nom: 'DATAtourisme — data.gouv.fr', fichier, dans_la_metropole: dt.vus, publies: dt.publies.length, a_verifier: dt.douteux.length },
             { nom: 'OpenAgenda', dans_la_metropole: oa.vus, publies: oa.publies.length, a_verifier: oa.douteux.length, erreurs: oa.erreurs }],
-  publies: publies.length, a_verifier: douteux.length, retires: retires.size, valides: valides.size,
+  publies: publies.length, a_verifier: douteux.length, retires: retires.size, valides: valides.size, agenda: agenda.length,
 }, null, 1));
 console.log(`DATAtourisme : ${dt.vus} à venir, ${dt.publies.length} publiés · OpenAgenda : ${oa.vus} à venir, ${oa.publies.length} publiés · total publiés : ${publies.length}, à vérifier : ${douteux.length}`);

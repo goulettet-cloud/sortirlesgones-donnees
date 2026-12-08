@@ -1,0 +1,64 @@
+{
+  "_note": "Sources open data du catalogue d'activités (lieux permanents). Portails Opendatasoft, Licence Ouverte 2.0. On ne garde que des faits : nom, type, adresse, coordonnées, propriétaire, lien. Les noms de colonnes sont repérés automatiquement parmi les candidats listés (le premier trouvé gagne). Les règles classent chaque lieu dans une catégorie de l'appli ; un lieu qui ne correspond à aucune règle est ignoré.",
+  "bbox": { "latMin": 45.64, "latMax": 45.93, "lngMin": 4.68, "lngMax": 5.08 },
+  "sources": [
+    {
+      "id": "data-es",
+      "nom": "Data ES — Ministère des Sports",
+      "portail": "https://equipements.sports.gouv.fr",
+      "dataset": "data-es",
+      "licence": "Licence Ouverte 2.0",
+      "actif": true,
+      "champs": {
+        "id": ["inst_numero", "inst_num", "equip_numero"],
+        "nom": ["inst_nom", "installation", "equip_nom", "nom"],
+        "type": ["equip_type_name", "equip_type_libelle", "type_equipement", "type"],
+        "famille": ["equip_type_famille", "famille"],
+        "adresse": ["inst_adresse", "adresse"],
+        "cp": ["inst_cp", "code_postal", "cp"],
+        "commune": ["new_name", "inst_com_nom", "com_nom", "commune"],
+        "proprietaire": ["equip_prop_type", "proprietaire_type", "proprietaire"],
+        "url": ["equip_url", "inst_url", "url", "site_web"]
+      },
+      "exclure": ["scolaire", "lycee", "college", "militaire", "penitentiaire", "hopital", "privatif"],
+      "regles": [
+        { "mots": ["bassin", "natation", "piscine", "pataugeoire"], "categorie": "piscine" },
+        { "mots": ["patinoire", "glace"], "categorie": "patinoire" },
+        { "mots": ["escalade", "s.a.e", "sae ", "bloc"], "categorie": "escalade" },
+        { "mots": ["skate", "roller", "bmx", "pumptrack", "pump track"], "categorie": "skate-roller" },
+        { "mots": ["equestre", "equitation", "poney"], "categorie": "equitation" },
+        { "mots": ["bowling"], "categorie": "bowling" },
+        { "mots": ["parcours acrobatique", "accrobranche"], "categorie": "accrobranche" },
+        { "mots": ["mini-golf", "minigolf", "golf"], "categorie": "golf" },
+        { "mots": ["base nautique", "canoe", "kayak", "voile"], "categorie": "nautique" }
+      ]
+    },
+    {
+      "id": "basilic",
+      "nom": "Basilic — Base des lieux et équipements culturels, Ministère de la Culture",
+      "portail": "https://data.culture.gouv.fr",
+      "dataset": "base-des-lieux-et-des-equipements-culturels",
+      "licence": "Licence Ouverte 2.0",
+      "actif": true,
+      "champs": {
+        "id": ["identifiant", "id_deps", "id"],
+        "nom": ["nom", "nom_du_lieu", "libelle"],
+        "type": ["type_equipement_ou_lieu", "type_equipement", "type", "fonction_1"],
+        "famille": ["domaine", "label_et_appellation", "sous_domaines"],
+        "adresse": ["adresse_postale", "adresse"],
+        "cp": ["code_postal", "cp"],
+        "commune": ["commune", "libelle_geographique", "ville"],
+        "proprietaire": ["type_de_gestion", "statut", "proprietaire"],
+        "url": ["site_internet", "url", "site_web"]
+      },
+      "exclure": ["archives", "monument historique", "centre de documentation"],
+      "regles": [
+        { "mots": ["bibliotheque", "mediatheque", "ludotheque"], "categorie": "bibliotheque" },
+        { "mots": ["theatre", "scene", "marionnette", "cirque"], "categorie": "theatre" },
+        { "mots": ["cinema"], "categorie": "cinema" },
+        { "mots": ["musee", "museum", "planetarium"], "categorie": "musee" },
+        { "mots": ["conservatoire", "ecole de musique", "ecole de danse"], "categorie": "musique-danse" }
+      ]
+    }
+  ]
+}
