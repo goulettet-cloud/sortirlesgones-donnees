@@ -1,0 +1,5964 @@
+[
+ {
+  "id": "act-9d3ca6dd8c",
+  "nom": "City aventure",
+  "categories": [
+   "accrobranche"
+  ],
+  "types": [
+   "Parcours Acrobatique en Hauteur/Site d'accrobranche"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "chemin de la Courtille",
+   "cp": "69110",
+   "commune": "Sainte-Foy-lès-Lyon",
+   "lat": 45.72599,
+   "lng": 4.79281
+  },
+  "url": "http://www.cityaventure.com/parc-aventure/lyon-ste-foy/index.html",
+  "source": "data-es",
+  "source_id": "I692020014",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-d104545d4c",
+  "nom": "Fourvière aventure",
+  "categories": [
+   "accrobranche"
+  ],
+  "types": [
+   "Parcours Acrobatique en Hauteur/Site d'accrobranche"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "3 place du 158ème régiment - piste de la Sarra",
+   "cp": "69005",
+   "commune": "Lyon 5e Arrondissement",
+   "lat": 45.76342,
+   "lng": 4.81522
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693850003",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-c8b28f506a",
+  "nom": "Bowling de l'ouest lyonnais",
+  "categories": [
+   "bowling"
+  ],
+  "types": [
+   "Bowling",
+   "Salle de billard"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "1 Rue de l’Industrie",
+   "cp": "69530",
+   "commune": "Brignais",
+   "lat": 45.6788052972825,
+   "lng": 4.77406772750902
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690270012",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-90dc031876",
+  "nom": "bowling du 8ème",
+  "categories": [
+   "bowling"
+  ],
+  "types": [
+   "Salle de billard",
+   "Bowling"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "80 rue marius berliet",
+   "cp": "69008",
+   "commune": "Lyon 8e Arrondissement",
+   "lat": 45.74111,
+   "lng": 4.86203
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693880061",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-0e57c8b1ae",
+  "nom": "A CHEVAL RANDO LIBRE",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Structure de tourisme équestre"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "3 ROUTE DE SAINT HILAIRE",
+   "cp": "69650",
+   "commune": "Saint-Germain-au-Mont-d'Or",
+   "lat": 45.87974,
+   "lng": 4.79693
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692070001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-7e2e15f4d8",
+  "nom": "carriere",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière de dressage/rond de longe",
+   "Carrière"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "4 chemin des terres d'or",
+   "cp": "69280",
+   "commune": "Marcy-l'Étoile",
+   "lat": 45.7816,
+   "lng": 4.71462
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691270001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-7c48f66ead",
+  "nom": "Carriere a chevaux",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière de dressage/rond de longe",
+   "Carrière"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "150 Route du tata sénégalais",
+   "cp": "69380",
+   "commune": "Chasselay",
+   "lat": 45.877864,
+   "lng": 4.761112
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690490007",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-2bd33073a5",
+  "nom": "Centre Equestre Bouchet fréderic",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière",
+   "Manège",
+   "Carrière de dressage/rond de longe"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "8 chemin des brelles",
+   "cp": "69380",
+   "commune": "Lissieu",
+   "lat": 45.8504,
+   "lng": 4.75588
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691170009",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-2b0c503d75",
+  "nom": "Centre équestre de la jumenterie",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Parcours de cross",
+   "Carrière",
+   "Manège"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "60 chemin des dames",
+   "cp": "69780",
+   "commune": "Saint-Pierre-de-Chandieu",
+   "lat": 45.64307,
+   "lng": 4.9776
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692890001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-80cd14d930",
+  "nom": "Centre équestre de Pragomard",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "37 chemin de la molinette",
+   "cp": "69230",
+   "commune": "Saint-Genis-Laval",
+   "lat": 45.70835,
+   "lng": 4.7881
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692040004",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-74307fc977",
+  "nom": "centre équestre de tournebride",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Manège",
+   "Carrière"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "45 chemin de la beffe",
+   "cp": "69570",
+   "commune": "Dardilly",
+   "lat": 45.80347,
+   "lng": 4.73031
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690720002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-21dbee928d",
+  "nom": "centre équestre du findez",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Manège",
+   "Carrière"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "chemin du findez",
+   "cp": "69340",
+   "commune": "Francheville",
+   "lat": 45.73378,
+   "lng": 4.73091
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690890003",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-5227361213",
+  "nom": "centre équestre UCPA",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Manège",
+   "Carrière"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "112 Chemin de saint bonnet",
+   "cp": "69800",
+   "commune": "Saint-Priest",
+   "lat": 45.69247,
+   "lng": 4.96609
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692900001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-14f9fffd4b",
+  "nom": "Centre équestre Vieux bouchet simone",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière",
+   "Carrière de dressage/rond de longe"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "49 Chemin de la Clotre",
+   "cp": "69380",
+   "commune": "Lissieu",
+   "lat": 45.85818,
+   "lng": 4.74656
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691170001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-bcdae04b0b",
+  "nom": "EARL MIROGISE",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "16 rue du come",
+   "cp": "69380",
+   "commune": "Les Chères",
+   "lat": 45.889363,
+   "lng": 4.742679
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690550004",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-d35e8599eb",
+  "nom": "EARL PONY GONES",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "chemin de cremière",
+   "cp": "69530",
+   "commune": "Orliénas",
+   "lat": 45.65159,
+   "lng": 4.70155
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691480001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-7257d447e7",
+  "nom": "ECURIE DE GRANGE NEUVE",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Manège",
+   "Carrière de dressage/rond de longe",
+   "Carrière"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "chemin de la grange neuve",
+   "cp": "69280",
+   "commune": "Marcy-l'Étoile",
+   "lat": 45.786989,
+   "lng": 4.695017
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691270003",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-a8b20fd22f",
+  "nom": "ECURIE DU QUINCIEUX",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Manège"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "5 Impasse du Quincieux",
+   "cp": "69280",
+   "commune": "Sainte-Consorce",
+   "lat": 45.766325,
+   "lng": 4.700174
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691900008",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-cde7b0bca7",
+  "nom": "ECURIE ERIC BARBARIN",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "",
+   "cp": "69380",
+   "commune": "Civrieux-d'Azergues",
+   "lat": 45.858435,
+   "lng": 4.717646
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690590003",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-7500c71bd8",
+  "nom": "Ecurie Grillon",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière"
+  ],
+  "organisateur_type": "inconnu",
+  "lieu": {
+   "adresse": "571 Route de Champanel",
+   "cp": "69510",
+   "commune": "Soucieu-en-Jarrest",
+   "lat": 45.683038,
+   "lng": 4.715645
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691760011",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-b93a500909",
+  "nom": "ECURIE GRILLON",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière"
+  ],
+  "organisateur_type": "inconnu",
+  "lieu": {
+   "adresse": "923 Chemin des Vignes du Chéron",
+   "cp": "69530",
+   "commune": "Orliénas",
+   "lat": 45.66941,
+   "lng": 4.738412
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691480008",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-8c8619c4bc",
+  "nom": "Ecurie Massat",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Manège",
+   "Carrière"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "53 rue vallières",
+   "cp": "69390",
+   "commune": "Vourles",
+   "lat": 45.67014,
+   "lng": 4.78243
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692680002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-b856c96a24",
+  "nom": "ecurie nicolas flaquin",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "1 avenue bourgelat",
+   "cp": "69280",
+   "commune": "Marcy-l'Étoile",
+   "lat": 45.790736,
+   "lng": 4.708956
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691270002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-0b7ddd66b8",
+  "nom": "ecuries de la halte",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Piste de course sur le plat"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "chemin de la halte",
+   "cp": "69650",
+   "commune": "Quincieux",
+   "lat": 45.90674,
+   "lng": 4.78267
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691630005",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-d8b3e9b678",
+  "nom": "Ecuries Olivier CHARRET",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière",
+   "Manège"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "791 Chemin de four",
+   "cp": "69270",
+   "commune": "Cailloux-sur-Fontaines",
+   "lat": 45.85805,
+   "lng": 4.87178
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690330001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-5f1d10af69",
+  "nom": "Ferme de la dame blanche",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Manège",
+   "Carrière",
+   "Parcours de cross"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "chemin de combarembert",
+   "cp": "69630",
+   "commune": "Chaponost",
+   "lat": 45.699853,
+   "lng": 4.732226
+  },
+  "url": "www.ferme-dame-blanche.com",
+  "source": "data-es",
+  "source_id": "I690430003",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-95f3f3cb1f",
+  "nom": "GAELY - HAUCHARD",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière",
+   "Manège",
+   "Parcours de cross"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "12 Chemin de la Brochetière",
+   "cp": "69570",
+   "commune": "Dardilly",
+   "lat": 45.81603,
+   "lng": 4.72845
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690720001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-44e173f22b",
+  "nom": "HARAS DE BOIS DIEU",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "chemin neuf",
+   "cp": "69380",
+   "commune": "Lissieu",
+   "lat": 45.849967,
+   "lng": 4.744023
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691170006",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-889b2c2a97",
+  "nom": "Hippodrome de Parilly",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Piste de course sur le plat"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "4/6 avenue Pierre Mendes",
+   "cp": "69500",
+   "commune": "Bron",
+   "lat": 45.72173,
+   "lng": 4.90768
+  },
+  "url": "http://www.hippodrome-parilly.com",
+  "source": "data-es",
+  "source_id": "I690290019",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-0caa2b6e10",
+  "nom": "la clairière du findez",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Manège",
+   "Carrière"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "Chemin du findez",
+   "cp": "69340",
+   "commune": "Francheville",
+   "lat": 45.73373,
+   "lng": 4.73537
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690890002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-bf3e41c40c",
+  "nom": "La Manade",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière",
+   "Manège"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "",
+   "cp": "69380",
+   "commune": "Chasselay",
+   "lat": 45.89716,
+   "lng": 4.78283
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690490010",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-c31965cc9e",
+  "nom": "Les ecuries d'anaphélie",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière de dressage/rond de longe",
+   "Carrière",
+   "Manège"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "1 Route de pusignan",
+   "cp": "69330",
+   "commune": "Jonage",
+   "lat": 45.78536,
+   "lng": 5.05765
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692790007",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-75c09f7a1a",
+  "nom": "les écuries de l'ouest",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Manège",
+   "Carrière"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "Chemin du creux du lac",
+   "cp": "69380",
+   "commune": "Dommartin",
+   "lat": 45.82574,
+   "lng": 4.69403
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690760002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-2715666cc9",
+  "nom": "LES ECURIES DE REINERIE",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "rue de la cote",
+   "cp": "69720",
+   "commune": "Saint-Laurent-de-Mure",
+   "lat": 45.695356,
+   "lng": 5.051183
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692880010",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-cb9eb7c8b7",
+  "nom": "Les ecuries du vallon",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Manège"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "",
+   "cp": "69280",
+   "commune": "Sainte-Consorce",
+   "lat": 45.784527,
+   "lng": 4.682368
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691900009",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-449fd1e881",
+  "nom": "Poney club de la rize",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière",
+   "Manège"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "137 rue claude Monnet",
+   "cp": "69150",
+   "commune": "Décines-Charpieu",
+   "lat": 45.78763,
+   "lng": 4.96642
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692750013",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-9b0b8839b2",
+  "nom": "Poney club de sainte consorce",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Manège",
+   "Carrière",
+   "Parcours de cross"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "20 rue de verdun",
+   "cp": "69280",
+   "commune": "Sainte-Consorce",
+   "lat": 45.77659,
+   "lng": 4.69342
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691900010",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-048e8f905e",
+  "nom": "PONEY CLUB DE VILLEDIEU",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Parcours de cross",
+   "Piste de course sur le plat",
+   "Carrière de dressage/rond de longe",
+   "Carrière",
+   "Manège"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "12  Chemin de la Brochetière",
+   "cp": "69570",
+   "commune": "Dardilly",
+   "lat": 45.815493,
+   "lng": 4.728597
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690720004",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-cf82a8543d",
+  "nom": "Poney club du grand celard",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "150 Route du tâta sénégalais",
+   "cp": "69380",
+   "commune": "Chasselay",
+   "lat": 45.87687,
+   "lng": 4.76327
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690490009",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-2d09f55489",
+  "nom": "poney club du poirier",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Parcours de cross",
+   "Carrière",
+   "Manège"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "le poirier",
+   "cp": "69210",
+   "commune": "Lentilly",
+   "lat": 45.79538,
+   "lng": 4.69241
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691120008",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-04c9526e17",
+  "nom": "Poney club du Val de Saone",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Manège",
+   "Carrière",
+   "Parcours de cross"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "20 rue Faidherbe",
+   "cp": "69580",
+   "commune": "Sathonay-Camp",
+   "lat": 45.831207,
+   "lng": 4.871622
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692920001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-bbf2115634",
+  "nom": "Pony Gones",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "chemin de crémière",
+   "cp": "69530",
+   "commune": "Orliénas",
+   "lat": 45.65359,
+   "lng": 4.70275
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691480007",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-e5b659606a",
+  "nom": "SARL ECURIE DU QUINCIEUX",
+  "categories": [
+   "equitation"
+  ],
+  "types": [
+   "Carrière",
+   "Manège"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "5 IMPASSE DU QUINCIEUX",
+   "cp": "69280",
+   "commune": "Sainte-Consorce",
+   "lat": 45.766193,
+   "lng": 4.70053
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691900002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-c379510b62",
+  "nom": "Complexe Jean Tardy",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "rue du 11 novembre 1918",
+   "cp": "69780",
+   "commune": "Mions",
+   "lat": 45.66114,
+   "lng": 4.95462
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692830006",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-d1471e210f",
+  "nom": "Complexe municipal Moulin Carron",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "chemin moulin carron",
+   "cp": "69570",
+   "commune": "Dardilly",
+   "lat": 45.81283,
+   "lng": 4.7512
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690720009",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-fe02b38f08",
+  "nom": "Complexe René Baillieu",
+  "categories": [
+   "escalade",
+   "skate-roller"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade",
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "53 rue Philippe de Lassalle",
+   "cp": "69004",
+   "commune": "Lyon 4e Arrondissement",
+   "lat": 45.7808896424,
+   "lng": 4.81945363547
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693840013",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-3995c467aa",
+  "nom": "COMPLEXE SPORTIF 3D",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "11 Rue Guillaume Paradin",
+   "cp": "69008",
+   "commune": "Lyon 8e Arrondissement",
+   "lat": 45.73743,
+   "lng": 4.88782
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693880020",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-c490835c08",
+  "nom": "Complexe Sportif Agora",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "23 rue du lavoir",
+   "cp": "69330",
+   "commune": "Jonage",
+   "lat": 45.79174,
+   "lng": 5.05111
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692790002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-1ef890d7a3",
+  "nom": "complexe sportif andre malraux",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "inconnu",
+  "lieu": {
+   "adresse": "",
+   "cp": "69720",
+   "commune": "Saint-Laurent-de-Mure",
+   "lat": 45.68849,
+   "lng": 5.03576
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692880008",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-cdc4000073",
+  "nom": "Complexe sportif du Raquin",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Rond point de Coleshill",
+   "cp": "69680",
+   "commune": "Chassieu",
+   "lat": 45.74014,
+   "lng": 4.98182
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692710011",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-addff70f52",
+  "nom": "Complexe sportif Maria Casarès",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "35 avenue Marcel Ravel",
+   "cp": "69140",
+   "commune": "Rillieux-la-Pape",
+   "lat": 45.81732,
+   "lng": 4.89912
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692860021",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-6b2c47d5b1",
+  "nom": "Complexe sportif parc de l'hippodrome",
+  "categories": [
+   "escalade",
+   "skate-roller"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade",
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "avenue du casino",
+   "cp": "69890",
+   "commune": "La Tour-de-Salvagny",
+   "lat": 45.8056534068,
+   "lng": 4.72147643566
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692500002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-0109ec5c72",
+  "nom": "Ecole Centrale",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "36 Avenue Guy de Collongue",
+   "cp": "69130",
+   "commune": "Écully",
+   "lat": 45.7835822138,
+   "lng": 4.77052867413
+  },
+  "url": "https://www.ec-lyon.fr/campus/campus-lyon-ecully/sport-sur-le-campus",
+  "source": "data-es",
+  "source_id": "I690810021",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-9f86626327",
+  "nom": "ECOLE JEAN ZAY",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "16 RUE RASPAIL",
+   "cp": "69100",
+   "commune": "Villeurbanne",
+   "lat": 45.77257,
+   "lng": 4.88226
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692660003",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-a54bc60c05",
+  "nom": "École Maison des 3 Espaces",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Rue de Bellevue",
+   "cp": "69190",
+   "commune": "Saint-Fons",
+   "lat": 45.6974896827328,
+   "lng": 4.855857916268084
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691990001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-ae7ae1e908",
+  "nom": "ENS - Site MONOD",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "46 Allée de l'italie",
+   "cp": "69007",
+   "commune": "Lyon 7e Arrondissement",
+   "lat": 45.73115,
+   "lng": 4.82647
+  },
+  "url": "http://www.ens-lyon.eu",
+  "source": "data-es",
+  "source_id": "I693870043",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-10bb6e5fbf",
+  "nom": "espace maurice plaisantin",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "chemin de saint laurent",
+   "cp": "69650",
+   "commune": "Quincieux",
+   "lat": 45.91328,
+   "lng": 4.77874
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691630001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-7908b01984",
+  "nom": "Espace sportif des Coquelicots",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "inconnu",
+  "lieu": {
+   "adresse": "impasse des Coquelicots",
+   "cp": "69160",
+   "commune": "Tassin-la-Demi-Lune",
+   "lat": 45.76622,
+   "lng": 4.74807
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692440009",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-aba5008719",
+  "nom": "Eugene Varlin",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "parc de la commune",
+   "cp": "69100",
+   "commune": "Villeurbanne",
+   "lat": 45.7689817869,
+   "lng": 4.90175575018
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692660010",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-8759327ac8",
+  "nom": "GYMNASE ANTOINE BLONDIN",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "1 RUE MAXIMILIEN DE ROBESPIERRE",
+   "cp": "69120",
+   "commune": "Vaulx-en-Velin",
+   "lat": 45.77621,
+   "lng": 4.91698
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692560028",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-3e4898ea2e",
+  "nom": "Gymnase Barnéoud",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "12 rue croix barret",
+   "cp": "69007",
+   "commune": "Lyon 7e Arrondissement",
+   "lat": 45.7366710952,
+   "lng": 4.84092492584
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693870050",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-5214f78a9e",
+  "nom": "GYMNASE BARTHELEMY BONORA",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "rue Jean Philippe Rameau",
+   "cp": "69410",
+   "commune": "Champagne-au-Mont-d'Or",
+   "lat": 45.79272,
+   "lng": 4.78884
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690400005",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-dc7fe1e1d2",
+  "nom": "GYMNASE BELLECOMBE",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "161 Avenue Thiers",
+   "cp": "69006",
+   "commune": "Lyon 6e Arrondissement",
+   "lat": 45.76616,
+   "lng": 4.86216
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693860023",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-5647f3c9ae",
+  "nom": "GYMNASE BRASSENS",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "50 RUE SULLY",
+   "cp": "69150",
+   "commune": "Décines-Charpieu",
+   "lat": 45.7681,
+   "lng": 4.97421
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692750001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-872f1e00e8",
+  "nom": "GYMNASE COLBERT",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "3 RUE CHAPUIS",
+   "cp": "69008",
+   "commune": "Lyon 8e Arrondissement",
+   "lat": 45.74593,
+   "lng": 4.86052
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693880039",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-f4a8120f74",
+  "nom": "Gymnase Colette Besson",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Rue Léo Lagrange",
+   "cp": "69200",
+   "commune": "Vénissieux",
+   "lat": 45.700628,
+   "lng": 4.871965
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692590002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-2560ece9d1",
+  "nom": "Gymnase d'Aubarede",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "81 route de vourles",
+   "cp": "69230",
+   "commune": "Saint-Genis-Laval",
+   "lat": 45.68373,
+   "lng": 4.79111
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692040017",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-13581caea2",
+  "nom": "GYMNASE DE LA QUARANTAINE",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "41 bis RUE DE LA QUARANTAINE",
+   "cp": "69005",
+   "commune": "Lyon 5e Arrondissement",
+   "lat": 45.75236,
+   "lng": 4.82187
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693850036",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-c6ace5a8e1",
+  "nom": "Gymnase de la Sauvagère",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "terrain Edouard mauriquand",
+   "cp": "69009",
+   "commune": "Lyon 9e Arrondissement",
+   "lat": 45.79587,
+   "lng": 4.82404
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693890038",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-d40cdb3042",
+  "nom": "Gymnase des Noirettes",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Rue des fréres Bertrand",
+   "cp": "69120",
+   "commune": "Vaulx-en-Velin",
+   "lat": 45.7849,
+   "lng": 4.91674
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692560024",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-93b67277db",
+  "nom": "GYMNASE DODILLE",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "inconnu",
+  "lieu": {
+   "adresse": "14 rue mère Elizabeth Rivet",
+   "cp": "69005",
+   "commune": "Lyon 5e Arrondissement",
+   "lat": 45.75059,
+   "lng": 4.79141
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693850032",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-a5cb11288f",
+  "nom": "GYMNASE ENGHEIN",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "11 Rue de Conde",
+   "cp": "69002",
+   "commune": "Lyon 2e Arrondissement",
+   "lat": 45.75218,
+   "lng": 4.82621
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693820006",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-6a28202cc2",
+  "nom": "GYMNASE FRANCISQUE ANSELME",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "14 Rue Antoinette",
+   "cp": "69003",
+   "commune": "Lyon 3e Arrondissement",
+   "lat": 45.75292,
+   "lng": 4.88704
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693830023",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-0a568449a6",
+  "nom": "Gymnase Frison Roche",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Salle de blocs artificiels d'escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Rue de la Jachère",
+   "cp": "69190",
+   "commune": "Saint-Fons",
+   "lat": 45.68977460167105,
+   "lng": 4.859400583418648
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691990015",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-280547a2d7",
+  "nom": "Gymnase Giono",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Salle de blocs artificiels d'escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "11 rue Ernest Auboyer",
+   "cp": "69230",
+   "commune": "Saint-Genis-Laval",
+   "lat": 45.69028,
+   "lng": 4.80297
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692040011",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-30c4e70d4d",
+  "nom": "Gymnase Jacques Brel",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "7 avenue d'Oschatz centre",
+   "cp": "69200",
+   "commune": "Vénissieux",
+   "lat": 45.69588,
+   "lng": 4.88012
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692590014",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-11613465a9",
+  "nom": "GYMNASE JEAN BOISTARD",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "3 chemin du temps des cerises",
+   "cp": "69340",
+   "commune": "Francheville",
+   "lat": 45.73984,
+   "lng": 4.77689
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690890001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-c6e44ebb94",
+  "nom": "Gymnase Jean Falcot",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "chemin des romanettes",
+   "cp": "69960",
+   "commune": "Corbas",
+   "lat": 45.65596,
+   "lng": 4.90104
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692730005",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-c941aec5b4",
+  "nom": "Gymnase Jean Rostand",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "rue des terres plates",
+   "cp": "69290",
+   "commune": "Craponne",
+   "lat": 45.74401,
+   "lng": 4.72705
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690690006",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-de49ae0977",
+  "nom": "Gymnase Jean Vilar",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "15 rue des Jardins",
+   "cp": "69100",
+   "commune": "Villeurbanne",
+   "lat": 45.779261,
+   "lng": 4.903773
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692660006",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-80d8a6a32e",
+  "nom": "gymnase Léon Jouhaux",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "23 rue Charles Montaland",
+   "cp": "69100",
+   "commune": "Villeurbanne",
+   "lat": 45.763177,
+   "lng": 4.88196
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692660065",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-12705f4819",
+  "nom": "Gymnase Maurice Herzog",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "54 rue Jacquard",
+   "cp": "69600",
+   "commune": "Oullins-Pierre-Bénite",
+   "lat": 45.70999,
+   "lng": 4.81538
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691490026",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-a910ecfb15",
+  "nom": "gymnase Montlouis",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "23 boulevard général de Gaulle",
+   "cp": "69600",
+   "commune": "Oullins-Pierre-Bénite",
+   "lat": 45.715799,
+   "lng": 4.790028
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691490021",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-737ac83146",
+  "nom": "GYMNASE NELSON PAILLOU",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "23 AVENUE PRESSENSE",
+   "cp": "69008",
+   "commune": "Lyon 8e Arrondissement",
+   "lat": 45.7297,
+   "lng": 4.86092
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693880033",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-5d4c5b2e83",
+  "nom": "Gymnase Ostermeyer",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "13 rue Salvador Allende",
+   "cp": "69200",
+   "commune": "Vénissieux",
+   "lat": 45.69549,
+   "lng": 4.89141
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692590029",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-2b83a0fba7",
+  "nom": "gymnase Raymond Barlet",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "30 avenue du 11 novembre",
+   "cp": "69110",
+   "commune": "Sainte-Foy-lès-Lyon",
+   "lat": 45.73645,
+   "lng": 4.79543
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692020002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-ab5fab9800",
+  "nom": "Gymnase Régine CAVAGNOUD",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "9 rue Genton",
+   "cp": "69008",
+   "commune": "Lyon 8e Arrondissement",
+   "lat": 45.73487,
+   "lng": 4.88517
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693880036",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-c2b5bea2d4",
+  "nom": "GYMNASE ROLAND GUILLAUD",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Chemin de dodin",
+   "cp": "69570",
+   "commune": "Dardilly",
+   "lat": 45.81552,
+   "lng": 4.76218
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690720015",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-50683af35d",
+  "nom": "Gymnase Wallon",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "avenue Jean Moulin",
+   "cp": "69120",
+   "commune": "Vaulx-en-Velin",
+   "lat": 45.78943,
+   "lng": 4.91466
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692560031",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-03509351ee",
+  "nom": "HOLD UP ESCALADE",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Salle de blocs artificiels d'escalade"
+  ],
+  "organisateur_type": "inconnu",
+  "lieu": {
+   "adresse": "73 Rue du Bourbonnais",
+   "cp": "69009",
+   "commune": "Lyon 9e Arrondissement",
+   "lat": 45.77281256754975,
+   "lng": 4.797524831576453
+  },
+  "url": "https://www.holdup-escalade.fr",
+  "source": "data-es",
+  "source_id": "I693890061",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-aa6e05187a",
+  "nom": "Institution Saint-Joseph",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "7 rue du lieutenant Audras",
+   "cp": "69160",
+   "commune": "Tassin-la-Demi-Lune",
+   "lat": 45.76035,
+   "lng": 4.75874
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692440004",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-94ce834412",
+  "nom": "L'espace Adrien Garioud",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Le fort de Saint Priest",
+   "cp": "69800",
+   "commune": "Saint-Priest",
+   "lat": 45.69498,
+   "lng": 4.96388
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692900028",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-7ead1c0570",
+  "nom": "La Canopée",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "30 rue Charles de Gaulle",
+   "cp": "69600",
+   "commune": "Oullins-Pierre-Bénite",
+   "lat": 45.69986350413137,
+   "lng": 4.818347096443403
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691520011",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-85df2ff181",
+  "nom": "mur mur",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "11 rue lortet",
+   "cp": "69007",
+   "commune": "Lyon 7e Arrondissement",
+   "lat": 45.74304,
+   "lng": 4.83553
+  },
+  "url": "http://www.murmur.online.fr",
+  "source": "data-es",
+  "source_id": "I693870049",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-9fd26f44be",
+  "nom": "Palais des sports Jean Capievic",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "3 Rue Ho Chi Minh",
+   "cp": "69120",
+   "commune": "Vaulx-en-Velin",
+   "lat": 45.77897,
+   "lng": 4.9211
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692560017",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-f198167577",
+  "nom": "Parc de loisirs du fort",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "chemin militaire",
+   "cp": "69330",
+   "commune": "Meyzieu",
+   "lat": 45.75534,
+   "lng": 5.01116
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692820017",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-e9848aa732",
+  "nom": "Parc municipal des sports des Servizieres",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Salle de blocs artificiels d'escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "139 rue de la République",
+   "cp": "69330",
+   "commune": "Meyzieu",
+   "lat": 45.767373,
+   "lng": 5.016375
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692820020",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-58f7fc66c0",
+  "nom": "Salle Henri Bastia",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "18 avenue Moulins les Metz",
+   "cp": "69630",
+   "commune": "Chaponost",
+   "lat": 45.7126013518,
+   "lng": 4.745618939
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690430012",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-1dfa9256b5",
+  "nom": "SEGAPAL/PARC DE MIRIBEL-JONAGE",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "inconnu",
+  "lieu": {
+   "adresse": "chemin de la Bletta",
+   "cp": "69120",
+   "commune": "Vaulx-en-Velin",
+   "lat": 45.80123,
+   "lng": 4.93227
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692560051",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-00e7f33946",
+  "nom": "site naturel d'escalade",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Site d'escalade en falaise"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "",
+   "cp": "69250",
+   "commune": "Curis-au-Mont-d'Or",
+   "lat": 45.86815,
+   "lng": 4.81313
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690710002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-48c441ac93",
+  "nom": "Site naturel d'escalade aménagé",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Site d'escalade en falaise"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "la croix du bon",
+   "cp": "69290",
+   "commune": "Grézieu-la-Varenne",
+   "lat": 45.7470039,
+   "lng": 4.69623
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690940008",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-4d6182d580",
+  "nom": "TERRAIN D'AVENTURES",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "chemin de la cadière",
+   "cp": "69350",
+   "commune": "La Mulatière",
+   "lat": 45.72572,
+   "lng": 4.80618
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691420006",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-85ac8222a4",
+  "nom": "Terrain Marc Block",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Terrain de handball",
+   "Piste d'athlétisme isolée"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "68 rue Chevreul",
+   "cp": "69007",
+   "commune": "Lyon 7e Arrondissement",
+   "lat": 45.74637,
+   "lng": 4.84425
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693870025",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-30cd36536a",
+  "nom": "Tour d'escalade",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "1 Rue des Vergers",
+   "cp": "69120",
+   "commune": "Vaulx-en-Velin",
+   "lat": 45.78579,
+   "lng": 4.91038
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692560014",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-de14d7cd43",
+  "nom": "Université Lumière LYON 2",
+  "categories": [
+   "escalade"
+  ],
+  "types": [
+   "Structure Artificielle d'Escalade"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "5 Avenue Pierre Mendès France",
+   "cp": "69500",
+   "commune": "Bron",
+   "lat": 45.720548,
+   "lng": 4.919214
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690290015",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-48ab5a0b6b",
+  "nom": "Golf de la Tour Salvagny",
+  "categories": [
+   "golf"
+  ],
+  "types": [
+   "Practice",
+   "Parcours 18 trous"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "100 rue des Granges",
+   "cp": "69890",
+   "commune": "La Tour-de-Salvagny",
+   "lat": 45.8226992039,
+   "lng": 4.70751821995
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692500001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-ba3a86de81",
+  "nom": "Golf de Lyon Chassieu",
+  "categories": [
+   "golf"
+  ],
+  "types": [
+   "Parcours 9 trous",
+   "Parcours 18 trous"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "route de Lyon",
+   "cp": "69680",
+   "commune": "Chassieu",
+   "lat": 45.73918,
+   "lng": 4.94575
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692710002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-6e921eaf9c",
+  "nom": "GOLF DE LYON VERGER",
+  "categories": [
+   "golf"
+  ],
+  "types": [
+   "Parcours 18 trous",
+   "Parcours 9 trous"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "1350 chemin de l'allemande",
+   "cp": "69360",
+   "commune": "Saint-Symphorien-d'Ozon",
+   "lat": 45.65053,
+   "lng": 4.87541
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692910011",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-901c24b689",
+  "nom": "Golf du Beaujolais",
+  "categories": [
+   "golf"
+  ],
+  "types": [
+   "Parcours 18 trous"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "Chiel",
+   "cp": "69480",
+   "commune": "Lucenay",
+   "lat": 45.91888,
+   "lng": 4.71223
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691220003",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-3a5c2f9c3d",
+  "nom": "GOLF DU PARC DE MIRIBEL JONAGE",
+  "categories": [
+   "golf"
+  ],
+  "types": [
+   "Parcours d'initiation"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "CHEMIN BLETA",
+   "cp": "69120",
+   "commune": "Vaulx-en-Velin",
+   "lat": 45.79913,
+   "lng": 4.94562
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692560037",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-91e0bb11b5",
+  "nom": "Société sportive des acqueducs",
+  "categories": [
+   "golf"
+  ],
+  "types": [
+   "Practice"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "chemin de Montlivet",
+   "cp": "69340",
+   "commune": "Francheville",
+   "lat": 45.72733,
+   "lng": 4.75896
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690890005",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-88d403ddb8",
+  "nom": "Base Canoë-Kayak",
+  "categories": [
+   "nautique"
+  ],
+  "types": [
+   "Stade de canoë-kayak de vitesse"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "rue Antonin Perrin",
+   "cp": "69007",
+   "commune": "Lyon 7e Arrondissement",
+   "lat": 45.7318445801,
+   "lng": 4.82158528818
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693870051",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-507b54d986",
+  "nom": "BASE DE VOILE ASCUL",
+  "categories": [
+   "nautique"
+  ],
+  "types": [
+   "Site d'activités aquatiques et nautiques"
+  ],
+  "organisateur_type": "inconnu",
+  "lieu": {
+   "adresse": "117 avenue du carreau",
+   "cp": "69330",
+   "commune": "Meyzieu",
+   "lat": 45.78574,
+   "lng": 4.99042
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692820023",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-3b970d542f",
+  "nom": "Base de voile CNVV",
+  "categories": [
+   "nautique"
+  ],
+  "types": [
+   "Site d'activités aquatiques et nautiques"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "chemin de Halage angle rue Francisco Ferrer",
+   "cp": "69150",
+   "commune": "Décines-Charpieu",
+   "lat": 45.77796,
+   "lng": 4.97592
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692750017",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-944838a577",
+  "nom": "base de voile du CVL",
+  "categories": [
+   "nautique"
+  ],
+  "types": [
+   "Site d'activités aquatiques et nautiques"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "115 bis avenue du carreau",
+   "cp": "69330",
+   "commune": "Meyzieu",
+   "lat": 45.78333,
+   "lng": 4.98965
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692820024",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-98aa12fc5f",
+  "nom": "base de voile du sivom",
+  "categories": [
+   "nautique"
+  ],
+  "types": [
+   "Site d'activités aquatiques et nautiques"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "121 avenue du carreau",
+   "cp": "69330",
+   "commune": "Meyzieu",
+   "lat": 45.78729,
+   "lng": 4.98922
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692820022",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-e73d5e3e19",
+  "nom": "Base de voile SAL YACHTING",
+  "categories": [
+   "nautique"
+  ],
+  "types": [
+   "Site d'activités aquatiques et nautiques"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "chemin de  contre Halage",
+   "cp": "69150",
+   "commune": "Décines-Charpieu",
+   "lat": 45.77857,
+   "lng": 4.96778
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692750016",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-3b4fd98d79",
+  "nom": "Patinoire Baraban",
+  "categories": [
+   "patinoire"
+  ],
+  "types": [
+   "Aire de sports de glace sportive",
+   "Salle de danse",
+   "Salle de musculation/cardiotraining"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "52 rue Baraban",
+   "cp": "69003",
+   "commune": "Lyon 3e Arrondissement",
+   "lat": 45.761678,
+   "lng": 4.868235
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693830031",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-1ee0db350b",
+  "nom": "Patinoire Charlemagne",
+  "categories": [
+   "patinoire"
+  ],
+  "types": [
+   "Salle de musculation/cardiotraining",
+   "Aire de sports de glace sportive",
+   "Salle de danse"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "100 cours Charlemagne",
+   "cp": "69002",
+   "commune": "Lyon 2e Arrondissement",
+   "lat": 45.741875,
+   "lng": 4.820206
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693820001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-09e55fb8ad",
+  "nom": "7 Fitness",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin mixte de natation"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "7 rue Salvador Allende",
+   "cp": "69500",
+   "commune": "Bron",
+   "lat": 45.743478,
+   "lng": 4.931818
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690290004",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-e627485c6f",
+  "nom": "ALL IN ACADEMY",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "13 Rue Marceau",
+   "cp": "69150",
+   "commune": "Décines-Charpieu",
+   "lat": 45.762568,
+   "lng": 4.977021
+  },
+  "url": "https://www.allin-countryclub.com/les-infrastructures/",
+  "source": "data-es",
+  "source_id": "I692750021",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-d426073036",
+  "nom": "AQUAZERGUES",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation",
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "inconnu",
+  "lieu": {
+   "adresse": "856  route de Lucenay",
+   "cp": "69480",
+   "commune": "Anse",
+   "lat": 45.9269636745,
+   "lng": 4.711638
+  },
+  "url": "www.aquazergues.fr",
+  "source": "data-es",
+  "source_id": "I690090006",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-1b6759c235",
+  "nom": "Bassin de joutes",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Stade mixte"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "2 place Général Leclerc",
+   "cp": "69350",
+   "commune": "La Mulatière",
+   "lat": 45.72641,
+   "lng": 4.81714
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691420004",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-17245c274a",
+  "nom": "Bassin Minerve",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Terrain de football",
+   "Terrain mixte"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "65 Rue du Dauphiné",
+   "cp": "69800",
+   "commune": "Saint-Priest",
+   "lat": 45.714405,
+   "lng": 4.917412
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692900010",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-1ecaa4ad3e",
+  "nom": "centre aquatique calicéo",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin d'exercices aquatiques",
+   "Bassin ludique de natation"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "Rue sainte barbe Le plan du loup",
+   "cp": "69110",
+   "commune": "Sainte-Foy-lès-Lyon",
+   "lat": 45.731303,
+   "lng": 4.786692
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692020016",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-a3bbb795b6",
+  "nom": "Centre Aquatique Camille Muffat",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin mixte de natation",
+   "Bassin sportif de natation",
+   "Bassin ludique de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "110 Rue Emile Zola",
+   "cp": "69150",
+   "commune": "Décines-Charpieu",
+   "lat": 45.763305,
+   "lng": 4.953166
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692750003",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-e70c37fc40",
+  "nom": "Centre aquatique l'aquagaron",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin sportif de natation",
+   "Bassin ludique de natation",
+   "Bassin mixte de natation"
+  ],
+  "organisateur_type": "inconnu",
+  "lieu": {
+   "adresse": "46 chemin de la Lande",
+   "cp": "69530",
+   "commune": "Brignais",
+   "lat": 45.6861676017,
+   "lng": 4.76256643933
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690270017",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-a5e35657c1",
+  "nom": "Centre aquatique Les Vagues",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation",
+   "Bassin sportif de natation",
+   "Fosse à plongée"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "10D Rue Jean Jaures",
+   "cp": "69330",
+   "commune": "Meyzieu",
+   "lat": 45.76936531627081,
+   "lng": 5.01371550926379
+  },
+  "url": "http://www.lesvagues.com",
+  "source": "data-es",
+  "source_id": "I692820003",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-8435545d0b",
+  "nom": "centre nautique",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation",
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "rue des sports",
+   "cp": "69680",
+   "commune": "Chassieu",
+   "lat": 45.74249,
+   "lng": 4.96912
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692710012",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-9c414453ec",
+  "nom": "Centre Nautique",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation",
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Place Gaillard Romanet",
+   "cp": "69500",
+   "commune": "Bron",
+   "lat": 45.74109,
+   "lng": 4.908286
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690290012",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-c24d4a8a40",
+  "nom": "CENTRE NAUTIQUE E.GAGNAIRE",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation",
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "59 avenue Marcel CERDAN",
+   "cp": "69100",
+   "commune": "Villeurbanne",
+   "lat": 45.76656,
+   "lng": 4.90959
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692660048",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-543ae3cd65",
+  "nom": "CENTRE NAUTIQUE INTERCOMMUNAL",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin sportif de natation",
+   "Bassin ludique de natation"
+  ],
+  "organisateur_type": "inconnu",
+  "lieu": {
+   "adresse": "16 avenue Georges Lévy",
+   "cp": "69200",
+   "commune": "Vénissieux",
+   "lat": 45.71863583186078,
+   "lng": 4.857552504424092
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692590007",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-704a221567",
+  "nom": "Chavril tennis club",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "12 rue Claude Jusseaud",
+   "cp": "69110",
+   "commune": "Sainte-Foy-lès-Lyon",
+   "lat": 45.74918,
+   "lng": 4.80688
+  },
+  "url": "http://club.fft.fr/chavril/tc",
+  "source": "data-es",
+  "source_id": "I692020017",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-5c437be2dc",
+  "nom": "Club Equilibre",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation",
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "rue du Stade",
+   "cp": "69450",
+   "commune": "Saint-Cyr-au-Mont-d'Or",
+   "lat": 45.81234,
+   "lng": 4.82742
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691910001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-d22ae0809a",
+  "nom": "COMPLEXE SPORTIF ANTOINE CHARRIAL",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin sportif de natation",
+   "Bassin mixte de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "102 rue Antoine Charrial",
+   "cp": "69003",
+   "commune": "Lyon 3e Arrondissement",
+   "lat": 45.75739,
+   "lng": 4.87123
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693830030",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-cda3a2e80b",
+  "nom": "COMPLEXE SPORTIF BENJAMIN DELESSERT",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "40 RUE DE GERLAND",
+   "cp": "69007",
+   "commune": "Lyon 7e Arrondissement",
+   "lat": 45.74016,
+   "lng": 4.84042
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693870003",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-bb7ab78d68",
+  "nom": "COMPLEXE SPORTIF DELAUNE",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation",
+   "Bassin sportif de natation",
+   "Bassin mixte de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "1 avenue du 8 mai 1945",
+   "cp": "69200",
+   "commune": "Vénissieux",
+   "lat": 45.694445,
+   "lng": 4.873269
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692590028",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-38113155c9",
+  "nom": "Complexe sportif Jean BOUIN",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation",
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Rue Jean Bouin",
+   "cp": "69320",
+   "commune": "Feyzin",
+   "lat": 45.66582,
+   "lng": 4.84536
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692760006",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-04b164b61e",
+  "nom": "Complexe sportif Pierre Mendès France",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation",
+   "Bassin mixte de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "avenue Pierre Mendès France",
+   "cp": "69800",
+   "commune": "Saint-Priest",
+   "lat": 45.693081,
+   "lng": 4.95794
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692900024",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-241ac19f4f",
+  "nom": "Domaine de Charrière Blanche",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "24 Chemin de la Charrière Blanche",
+   "cp": "69130",
+   "commune": "Écully",
+   "lat": 45.78033,
+   "lng": 4.77287
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690810020",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-b4a14166d7",
+  "nom": "Elixia-Centre Odyssée",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "100 Cours Gambetta",
+   "cp": "69007",
+   "commune": "Lyon 7e Arrondissement",
+   "lat": 45.752,
+   "lng": 4.82255
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693870010",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-f0dcff9936",
+  "nom": "ENTPE",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin mixte de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "3 rue Maurice Audin",
+   "cp": "69120",
+   "commune": "Vaulx-en-Velin",
+   "lat": 45.77835,
+   "lng": 4.92438
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692560056",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-8976a6aa9f",
+  "nom": "Espace aquatique Aquavert",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation",
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "inconnu",
+  "lieu": {
+   "adresse": "1 Chemin des Cytises",
+   "cp": "69340",
+   "commune": "Francheville",
+   "lat": 45.749603,
+   "lng": 4.770298
+  },
+  "url": "https://www.aquavert.fr",
+  "source": "data-es",
+  "source_id": "I690890004",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-62f346d2f3",
+  "nom": "Le jean Jaurès",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "74 avenue Jean Jaurès",
+   "cp": "69007",
+   "commune": "Lyon 7e Arrondissement",
+   "lat": 45.74775,
+   "lng": 4.84308
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693870008",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-97e4090187",
+  "nom": "LE KUBDO",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin sportif de natation",
+   "Bassin ludique de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "26 avenue du 11 novembre",
+   "cp": "69110",
+   "commune": "Sainte-Foy-lès-Lyon",
+   "lat": 45.736893,
+   "lng": 4.795388
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692020011",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-3df9fce69c",
+  "nom": "LOU Piscine - UCPA Aqua Stadium de Lyon",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "347 Avenue Jean Jaurès",
+   "cp": "69007",
+   "commune": "Lyon 7e Arrondissement",
+   "lat": 45.72503,
+   "lng": 4.83082
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693870006",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-bfe1b72944",
+  "nom": "LYON PLAGE",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "85 Quai Joseph Gillet",
+   "cp": "69004",
+   "commune": "Lyon 4e Arrondissement",
+   "lat": 45.78827,
+   "lng": 4.82065
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693840030",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-f693459415",
+  "nom": "PISCINE ANDRE BOULLOCHE",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin mixte de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "96 RUE FRANCIS DE PRESSENCE",
+   "cp": "69100",
+   "commune": "Villeurbanne",
+   "lat": 45.771594,
+   "lng": 4.876149
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692660049",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-3354374539",
+  "nom": "PISCINE CEM",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin mixte de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "379 Rue Jean Marie Arnion",
+   "cp": "69380",
+   "commune": "Dommartin",
+   "lat": 45.836595,
+   "lng": 4.710723
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690760001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-c4cb5d0106",
+  "nom": "PISCINE D'ETE DE LA DUCHERE",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Fosse à plongeon",
+   "Bassin ludique de natation",
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "270 AVENUE ANDREI SAKHARA",
+   "cp": "69009",
+   "commune": "Lyon 9e Arrondissement",
+   "lat": 45.78877,
+   "lng": 4.7981
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693890012",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-74a0670fda",
+  "nom": "PISCINE D'ETE MERMOZ",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin mixte de natation",
+   "Bassin ludique de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "12 PLACE LATARJET",
+   "cp": "69008",
+   "commune": "Lyon 8e Arrondissement",
+   "lat": 45.73045,
+   "lng": 4.88613
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693880046",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-d8135a5ff2",
+  "nom": "PISCINE D'HIVER DE VAISE",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin mixte de natation",
+   "Bassin ludique de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "50 AVENUE SIDOINE APOLLINAIRE",
+   "cp": "69009",
+   "commune": "Lyon 9e Arrondissement",
+   "lat": 45.77026,
+   "lng": 4.79657
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693890011",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-b1804fa198",
+  "nom": "Piscine de Saint Exupery",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "11 rue Petrus Sambardier",
+   "cp": "69004",
+   "commune": "Lyon 4e Arrondissement",
+   "lat": 45.78128,
+   "lng": 4.82177
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693840029",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-30077fb9d2",
+  "nom": "PISCINE DES GRATTE-CIEL",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin mixte de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "8 PLACE LAZARE GOUJON",
+   "cp": "69100",
+   "commune": "Villeurbanne",
+   "lat": 45.76567,
+   "lng": 4.87917
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692660005",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-1ad34ed840",
+  "nom": "Piscine du Rhône",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin sportif de natation",
+   "Bassin ludique de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Quai Claude Bernard",
+   "cp": "69007",
+   "commune": "Lyon 7e Arrondissement",
+   "lat": 45.75291,
+   "lng": 4.8372
+  },
+  "url": "http://www.lyon.fr/vdl/sections/fr/entite?entiteId=1477",
+  "source": "data-es",
+  "source_id": "I693870002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-d9359d637e",
+  "nom": "Piscine GARIBALDI",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin mixte de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "221 RUE GARIBALDI",
+   "cp": "69003",
+   "commune": "Lyon 3e Arrondissement",
+   "lat": 45.755622,
+   "lng": 4.85321
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693830034",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-78b15ad301",
+  "nom": "PISCINE INTERCOMMUNALE",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin mixte de natation",
+   "Bassin sportif de natation",
+   "Fosse à plongée"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "20 Chemin du Stade",
+   "cp": "69670",
+   "commune": "Vaugneray",
+   "lat": 45.738702,
+   "lng": 4.683051
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692550005",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-34cb39c497",
+  "nom": "Piscine intercommunale de Charbonnières les Bains",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin mixte de natation"
+  ],
+  "organisateur_type": "inconnu",
+  "lieu": {
+   "adresse": "Chemin du Bois de la Lune",
+   "cp": "69570",
+   "commune": "Dardilly",
+   "lat": 45.789536,
+   "lng": 4.733862
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690720005",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-825721eb13",
+  "nom": "piscine intercommunale muroise",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin sportif de natation",
+   "Bassin mixte de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "9 Rue André Malraux",
+   "cp": "69720",
+   "commune": "Saint-Laurent-de-Mure",
+   "lat": 45.688629,
+   "lng": 5.037027
+  },
+  "url": "https://simurois.fr/piscine/",
+  "source": "data-es",
+  "source_id": "I692880006",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-95b0612517",
+  "nom": "PISCINE ISABELLE JOUFFROY",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation",
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "AVENUE  ELIE VIGNAL quartier de MONTESSUY",
+   "cp": "69300",
+   "commune": "Caluire-et-Cuire",
+   "lat": 45.79228,
+   "lng": 4.85072
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690340013",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-0453e47994",
+  "nom": "PISCINE JEAN GELET",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin mixte de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Avenue Maurice Thorez",
+   "cp": "69120",
+   "commune": "Vaulx-en-Velin",
+   "lat": 45.78061,
+   "lng": 4.91448
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692560026",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-eff4403b5a",
+  "nom": "Piscine municipale",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation",
+   "Bassin mixte de natation",
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "44 grande rue",
+   "cp": "69600",
+   "commune": "Oullins-Pierre-Bénite",
+   "lat": 45.71816,
+   "lng": 4.80945
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691490025",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-51d9fdb0cc",
+  "nom": "Piscine Municipale",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Chemin de Champvillard",
+   "cp": "69540",
+   "commune": "Irigny",
+   "lat": 45.6703283038,
+   "lng": 4.81189101934
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691000011",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-24af83ac34",
+  "nom": "PISCINE MUNICIPALE",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "rue jean Rigaud",
+   "cp": "69130",
+   "commune": "Écully",
+   "lat": 45.7834224109,
+   "lng": 4.78589251825
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690810012",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-836f9609c3",
+  "nom": "Piscine Municipale L'ammonite",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "25 Rue de Verdun",
+   "cp": "69350",
+   "commune": "La Mulatière",
+   "lat": 45.72618,
+   "lng": 4.807066
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691420009",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-3e9600875d",
+  "nom": "PISCINE ORIGAMI",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin sportif de natation",
+   "Bassin mixte de natation",
+   "Bassin ludique de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "196 avenue de l'hypodrome",
+   "cp": "69140",
+   "commune": "Rillieux-la-Pape",
+   "lat": 45.816463,
+   "lng": 4.887328
+  },
+  "url": "https://piscine-origami.fr/",
+  "source": "data-es",
+  "source_id": "I692860027",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-1c55cc56f6",
+  "nom": "PISCINE TRONCHET",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "125 RUE TRONCHET",
+   "cp": "69006",
+   "commune": "Lyon 6e Arrondissement",
+   "lat": 45.77094,
+   "lng": 4.85838
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693860027",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-0cc2d5693f",
+  "nom": "Piscine Universitaire de la Doua",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin sportif de natation"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "7 Rue des Sports",
+   "cp": "69100",
+   "commune": "Villeurbanne",
+   "lat": 45.783851,
+   "lng": 4.877758
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692660092",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-eeb536a02c",
+  "nom": "The Litlle Gym",
+  "categories": [
+   "piscine"
+  ],
+  "types": [
+   "Bassin ludique de natation"
+  ],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "69 rue Gorge de Loup",
+   "cp": "69009",
+   "commune": "Lyon 9e Arrondissement",
+   "lat": 45.76929,
+   "lng": 4.80057
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693890013",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-83c1d27b0b",
+  "nom": "Champvillard",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "rue de boutan",
+   "cp": "69540",
+   "commune": "Irigny",
+   "lat": 45.6714641118,
+   "lng": 4.81062501669
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691000004",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-6e154f45fb",
+  "nom": "Complexe Marius Bourrat",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Avenue Maréchal Foch",
+   "cp": "69110",
+   "commune": "Sainte-Foy-lès-Lyon",
+   "lat": 45.74132,
+   "lng": 4.804233
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692020001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-0c3e53f81c",
+  "nom": "Complexe sportif",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "route du col de la luère",
+   "cp": "69290",
+   "commune": "Grézieu-la-Varenne",
+   "lat": 45.7481467916,
+   "lng": 4.69872851875
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690940005",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-f4008851b1",
+  "nom": "COMPLEXE SPORTIF",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Pumptrack",
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "70 Avenue Jean COLLOMB",
+   "cp": "69280",
+   "commune": "Marcy-l'Étoile",
+   "lat": 45.784659,
+   "lng": 4.709895
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691270005",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-667d4b159c",
+  "nom": "COMPLEXE SPORTIF DE MALIGNY",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Pumptrack"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "150 RUE DU COMPLEXE DE MALIGNY",
+   "cp": "69380",
+   "commune": "Dommartin",
+   "lat": 45.833599,
+   "lng": 4.718328
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690760004",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-dcba834613",
+  "nom": "Complexe sportif des Lônes",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "quai du bassin des joutes",
+   "cp": "69390",
+   "commune": "Vernaison",
+   "lat": 45.816188,
+   "lng": 4.816188
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692600002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-fcea59d132",
+  "nom": "Complexe sportif des Taillis",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "avenue des Taillis",
+   "cp": "69960",
+   "commune": "Corbas",
+   "lat": 45.66325,
+   "lng": 4.91165
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692730004",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-3472f898a2",
+  "nom": "COMPLEXE SPORTIF DUPLAT GENETY",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "8 RUE MARIE-ANNE LEROUDIER",
+   "cp": "69001",
+   "commune": "Lyon 1er Arrondissement",
+   "lat": 45.7717169616,
+   "lng": 4.82105119401
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693810020",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-9d3b1277e6",
+  "nom": "Complexe sportif HENRI FILLOT",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "80 route de Vourles",
+   "cp": "69230",
+   "commune": "Saint-Genis-Laval",
+   "lat": 45.68354,
+   "lng": 4.78708
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692040015",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-1939d45a5f",
+  "nom": "Complexe sportif l'Equinoxe",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Pumptrack"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "130 route Nationale",
+   "cp": "69330",
+   "commune": "Pusignan",
+   "lat": 45.7569003022,
+   "lng": 5.07175362712
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692850006",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-68d1fa555f",
+  "nom": "COMPLEXE SPORTIF PIERRE MINSSIEUX",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "14 boulevard des sports",
+   "cp": "69530",
+   "commune": "Brignais",
+   "lat": 45.679777,
+   "lng": 4.751179
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690270009",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-81fed58153",
+  "nom": "Complexe sportif Raphaël de Barros",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "251 cours Emile Zola",
+   "cp": "69100",
+   "commune": "Villeurbanne",
+   "lat": 45.76924,
+   "lng": 4.88828
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692660054",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-c92dd099bf",
+  "nom": "COSEC Léo Lagrange",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Espace de vélo-freestyle"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Rue de Falaise",
+   "cp": "69190",
+   "commune": "Saint-Fons",
+   "lat": 45.69534551864268,
+   "lng": 4.853562217640899
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691990007",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-4598cec929",
+  "nom": "Espace jeune des Hermières",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "rue des Hermières",
+   "cp": "69340",
+   "commune": "Francheville",
+   "lat": 45.7407982236,
+   "lng": 4.76806640625
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690890013",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-a97f69bd73",
+  "nom": "GYMNASE  - ESA",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Pumptrack"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Rue de l'Ancienne gare",
+   "cp": "69440",
+   "commune": "Saint-Laurent-d'Agny",
+   "lat": 45.642228,
+   "lng": 4.693134
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692190002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-34fab1677e",
+  "nom": "GYMNASE MARCEL CHATELET",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "26 rue Pasteur",
+   "cp": "69410",
+   "commune": "Champagne-au-Mont-d'Or",
+   "lat": 45.796,
+   "lng": 4.7853
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690400007",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-9d7f0135ca",
+  "nom": "Parc de loisirs",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "370 Rue Nungesser et Coli",
+   "cp": "69960",
+   "commune": "Corbas",
+   "lat": 45.654788,
+   "lng": 4.905353
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692730010",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-007fb48910",
+  "nom": "Parc Victor BASH",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Rue des Deux Fermes",
+   "cp": "69190",
+   "commune": "Saint-Fons",
+   "lat": 45.69363759371342,
+   "lng": 4.853370564699219
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691990016",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-60f7554440",
+  "nom": "Piste de BMX",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Piste de bicross"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Allée du Pipora",
+   "cp": "69280",
+   "commune": "Sainte-Consorce",
+   "lat": 45.78049,
+   "lng": 4.68003
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691900006",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-9c17df64a2",
+  "nom": "Plateaux sportifs du bottet",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "rue du bottet",
+   "cp": "69140",
+   "commune": "Rillieux-la-Pape",
+   "lat": 45.819612,
+   "lng": 4.90245
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692860004",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-c2c9ceb8c0",
+  "nom": "Pumptrack pédagogique",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Pumptrack"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Chemin de Contre-Halage",
+   "cp": "69150",
+   "commune": "Décines-Charpieu",
+   "lat": 45.77554862050857,
+   "lng": 4.9565953179483415
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692750025",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-64c48d28c2",
+  "nom": "SALLE Jean Mermoz",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "3 Rue pierre de coubertin",
+   "cp": "69380",
+   "commune": "Chazay-d'Azergues",
+   "lat": 45.87127,
+   "lng": 4.71092
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690520005",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-4b2f5f2580",
+  "nom": "Site de la Brocardiere",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "chemin de la Brocadière",
+   "cp": "69570",
+   "commune": "Dardilly",
+   "lat": 45.81003,
+   "lng": 4.76647
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690720008",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-32f53daeac",
+  "nom": "skate parc",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Rue de l'Egalité",
+   "cp": "69800",
+   "commune": "Saint-Priest",
+   "lat": 45.691792,
+   "lng": 4.946594
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692900035",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-f1ff7afe19",
+  "nom": "SKATE PARC",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "rue jean Rigaud",
+   "cp": "69130",
+   "commune": "Écully",
+   "lat": 45.78471,
+   "lng": 4.78674
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690810013",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-7f8ae8be2e",
+  "nom": "Skate parc de Gerland",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "24 allée Pierre de Courbertin",
+   "cp": "69007",
+   "commune": "Lyon 7e Arrondissement",
+   "lat": 45.7243,
+   "lng": 4.82483
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693870039",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-2a9ab2898d",
+  "nom": "skate park",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "avenue du 23 août 1945",
+   "cp": "69780",
+   "commune": "Mions",
+   "lat": 45.67463,
+   "lng": 4.94972
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692830002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-f896ef1c88",
+  "nom": "skate park",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "clos de la foire",
+   "cp": "69720",
+   "commune": "Saint-Laurent-de-Mure",
+   "lat": 45.68437,
+   "lng": 5.04592
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692880004",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-bdc46d931e",
+  "nom": "Skate park",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "rue de tourneyrard",
+   "cp": "69250",
+   "commune": "Fleurieu-sur-Saône",
+   "lat": 45.85956,
+   "lng": 4.84477
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690850001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-525a51dbdd",
+  "nom": "Skate park",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "chemin de la Cadière",
+   "cp": "69350",
+   "commune": "La Mulatière",
+   "lat": 45.72531,
+   "lng": 4.80433
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691420008",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-2662f468a2",
+  "nom": "Skate Park",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Rue du Brotillon",
+   "cp": "69600",
+   "commune": "Oullins-Pierre-Bénite",
+   "lat": 45.704141,
+   "lng": 4.828401
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691520001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-f8c3415bd1",
+  "nom": "SKATE PARK",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "PARC DE LA BRESSONIERE",
+   "cp": "69260",
+   "commune": "Charbonnières-les-Bains",
+   "lat": 45.77765,
+   "lng": 4.74188
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690440002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-4df27cab54",
+  "nom": "SKATE PARK de DARDILLY",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Chemin de la Brocardière",
+   "cp": "69570",
+   "commune": "Dardilly",
+   "lat": 45.81081,
+   "lng": 4.7633
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690720003",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-eec5a5057d",
+  "nom": "Skate park Sarrail",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "quai Général Sarrial",
+   "cp": "69006",
+   "commune": "Lyon 6e Arrondissement",
+   "lat": 45.76839,
+   "lng": 4.84087
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693860022",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-68c93a454b",
+  "nom": "Skatepark",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Berges du Rhône",
+   "cp": "69007",
+   "commune": "Lyon 7e Arrondissement",
+   "lat": 45.755961725,
+   "lng": 4.83962977251
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693870055",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-6b12c5a6e5",
+  "nom": "Skatepark Mouton Duvernet",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "4 rue du général Mouton Duvernet",
+   "cp": "69003",
+   "commune": "Lyon 3e Arrondissement",
+   "lat": 45.751402536,
+   "lng": 4.86086727951
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693830045",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-8290b63b0c",
+  "nom": "Skatepark Nelson Mandela",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "118 rue maurice flandrin",
+   "cp": "69003",
+   "commune": "Lyon 3e Arrondissement",
+   "lat": 45.7553081033,
+   "lng": 4.8620854966
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693830043",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-4896459b0f",
+  "nom": "Stade",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "route du coteau du lyonnais",
+   "cp": "69530",
+   "commune": "Orliénas",
+   "lat": 45.65271,
+   "lng": 4.705874
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691480005",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-28a03929be",
+  "nom": "STADE ARMAND HAOUR",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "ROUTE DE BORDEAUX / rue des droits de l'homme",
+   "cp": "69670",
+   "commune": "Vaugneray",
+   "lat": 45.7382005506,
+   "lng": 4.68294382095
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692550003",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-f09b3a5665",
+  "nom": "Stade Claude PERRET",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "364 Rue des écoles",
+   "cp": "69730",
+   "commune": "Genay",
+   "lat": 45.89647,
+   "lng": 4.83656
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692780003",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-2f51e9ec77",
+  "nom": "Stade Duboeuf",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "1 rue Jean Bouin",
+   "cp": "69500",
+   "commune": "Bron",
+   "lat": 45.74011,
+   "lng": 4.90558
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690290009",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-7f416bcdbb",
+  "nom": "Stade Dubot",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "13 avenue Mathieu Misery",
+   "cp": "69160",
+   "commune": "Tassin-la-Demi-Lune",
+   "lat": 45.75712,
+   "lng": 4.76758
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692440012",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-dcd31d8509",
+  "nom": "STADE EDMOND LOCARD",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "67 rue Doc Edmond Locard",
+   "cp": "69005",
+   "commune": "Lyon 5e Arrondissement",
+   "lat": 45.76007,
+   "lng": 4.79897
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693850029",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-2a335b4bdb",
+  "nom": "Stade Gilbert Vignes",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "36 avenue Sidoine Appolinaire",
+   "cp": "69009",
+   "commune": "Lyon 9e Arrondissement",
+   "lat": 45.7714167256,
+   "lng": 4.79620621778
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693890018",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-71684dc0e1",
+  "nom": "Stade Jacques Joly",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "13 avenue Jean Jaurès",
+   "cp": "69800",
+   "commune": "Saint-Priest",
+   "lat": 45.69619,
+   "lng": 4.93794
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692900019",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-799da5b8d9",
+  "nom": "Stade Jean Lacaze",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "avenue Jacques Brel",
+   "cp": "69650",
+   "commune": "Saint-Germain-au-Mont-d'Or",
+   "lat": 45.8831,
+   "lng": 4.81105
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692070009",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-5ee4d7215e",
+  "nom": "STADE LOUISON BOBET",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Rue de Méginand",
+   "cp": "69290",
+   "commune": "Saint-Genis-les-Ollières",
+   "lat": 45.768047,
+   "lng": 4.732168
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692050004",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-fcfc8ed22d",
+  "nom": "stade Ludovic Giuly",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "chemin communal n°12",
+   "cp": "69380",
+   "commune": "Chasselay",
+   "lat": 45.8817172578,
+   "lng": 4.77138331591
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690490003",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-a883afb762",
+  "nom": "Terrain de proximité",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "37 rue du repos",
+   "cp": "69007",
+   "commune": "Lyon 7e Arrondissement",
+   "lat": 45.7439745339,
+   "lng": 4.85619914463
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693870054",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-03b24520d8",
+  "nom": "Terrain multisports",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "11 rue des monts",
+   "cp": "69280",
+   "commune": "Sainte-Consorce",
+   "lat": 45.774602,
+   "lng": 4.693403
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691900001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-8fa1d47db0",
+  "nom": "Terrain TRION",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "avenue barthélemy buyer",
+   "cp": "69005",
+   "commune": "Lyon 5e Arrondissement",
+   "lat": 45.75913,
+   "lng": 4.81214
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I693850025",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-9f2ae6b787",
+  "nom": "TERRAINS DE LOISIRS",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "",
+   "cp": "69720",
+   "commune": "Saint-Bonnet-de-Mure",
+   "lat": 45.69716,
+   "lng": 5.03151
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692870004",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-5306a80ffe",
+  "nom": "TERRAINS DE SPORT",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "QUAI PIERRE DUPONT",
+   "cp": "69270",
+   "commune": "Rochetaillée-sur-Saône",
+   "lat": 45.84119,
+   "lng": 4.83451
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I691680003",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-a2aa055a51",
+  "nom": "Terrains de sports et loisirs",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark",
+   "Pumptrack"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "rue de la Liberté",
+   "cp": "69740",
+   "commune": "Genas",
+   "lat": 45.7269881345,
+   "lng": 5.0037201815
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692770018",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-2434b49fdb",
+  "nom": "ZONE DE LOISIRS",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "1 Avenue henri Barbusse",
+   "cp": "69250",
+   "commune": "Albigny-sur-Saône",
+   "lat": 45.86565,
+   "lng": 4.8347
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690030001",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-65968420df",
+  "nom": "Zone sportive",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "1 RUE DE LA MAIRIE",
+   "cp": "69380",
+   "commune": "Les Chères",
+   "lat": 45.890577,
+   "lng": 4.741452
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I690550002",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-0efd5b2d16",
+  "nom": "Zone sportive de l'Etang",
+  "categories": [
+   "skate-roller"
+  ],
+  "types": [
+   "Skatepark",
+   "Pumptrack"
+  ],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "rue de l'ancienne gare",
+   "cp": "69440",
+   "commune": "Saint-Laurent-d'Agny",
+   "lat": 45.641421,
+   "lng": 4.692043
+  },
+  "url": "",
+  "source": "data-es",
+  "source_id": "I692190004",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "Data ES — Ministère des Sports",
+  "statut": "brouillon",
+  "retire": false,
+  "ajoute_le": "2026-12-09"
+ }
+]

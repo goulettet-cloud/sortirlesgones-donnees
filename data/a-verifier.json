@@ -5,10 +5,11 @@
   "source_id": "https://data.datatourisme.fr/13/08e3c557-31e5-384c-859a-b34e84c908b7",
   "source_url": "http://www.montsdulyonnaistourisme.fr/",
   "titre": "Visite audio guidée de l'aqueduc",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "debut": "2026-11-05",
   "fin": "2026-12-31",
   "heure": "",
+  "occurrences": [],
   "lieu": {
    "adresse": "11 route des Pins Office de Tourisme des Monts du Lyonnais - Bureau de Chaponost",
    "commune": "Chaponost",
@@ -35,6 +36,12 @@
   "debut": "2026-12-15",
   "fin": "2026-12-15",
   "heure": "",
+  "occurrences": [
+   {
+    "date": "2026-12-15",
+    "heure": ""
+   }
+  ],
   "lieu": {
    "adresse": "Salle Molière 18 quai de Bondy",
    "commune": "Lyon 5e Arrondissement",
@@ -52,33 +59,6 @@
   "maj_le": "2026-07-21"
  },
  {
-  "id": "oa-66032072",
-  "source": "openagenda",
-  "source_id": "66032072",
-  "source_url": "https://openagenda.com/villeurbanne/events/villeurbasie",
-  "titre": "VILLEURB’ASIE",
-  "date": "2026-12-08",
-  "debut": "2026-12-08",
-  "fin": "2026-12-08",
-  "heure": "09:00",
-  "lieu": {
-   "nom": "Le Rize",
-   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759928,
-   "lng": 4.883507
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-07T10:25:04.000Z"
- },
- {
   "id": "oa-5251909",
   "source": "openagenda",
   "source_id": "5251909",
@@ -88,6 +68,12 @@
   "debut": "2026-12-13",
   "fin": "2026-12-13",
   "heure": "11:00",
+  "occurrences": [
+   {
+    "date": "2026-12-13",
+    "heure": "11:00"
+   }
+  ],
   "lieu": {
    "nom": "Avenue Henri-Barbusse",
    "adresse": "Avenue Henri-Barbusse 69100 Villeurbanne",
@@ -115,6 +101,12 @@
   "debut": "2026-12-16",
   "fin": "2026-12-16",
   "heure": "15:00",
+  "occurrences": [
+   {
+    "date": "2026-12-16",
+    "heure": "15:00"
+   }
+  ],
   "lieu": {
    "nom": "La MIETE - Maison des Initiatives de l'Engagement, du Troc et de l'Echange",
    "adresse": "150 rue du 4 août 1789, 69100, Villeurbanne",
@@ -142,6 +134,12 @@
   "debut": "2026-12-09",
   "fin": "2026-12-09",
   "heure": "19:19",
+  "occurrences": [
+   {
+    "date": "2026-12-09",
+    "heure": "19:19"
+   }
+  ],
   "lieu": {
    "nom": "Théâtre Astrée - Université Lyon 1",
    "adresse": "6 avenue Gaston Berger, Villeurbanne",
@@ -169,6 +167,12 @@
   "debut": "2026-12-10",
   "fin": "2026-12-10",
   "heure": "18:00",
+  "occurrences": [
+   {
+    "date": "2026-12-10",
+    "heure": "18:00"
+   }
+  ],
   "lieu": {
    "nom": "Bibliothèque Marie Curie, Campus de la Doua",
    "adresse": "31 Av. Jean Capelle, 69100 Villeurbanne",
@@ -196,6 +200,60 @@
   "debut": "2026-12-10",
   "fin": "2026-12-10",
   "heure": "19:30",
+  "occurrences": [
+   {
+    "date": "2026-12-10",
+    "heure": "19:30"
+   },
+   {
+    "date": "2026-12-17",
+    "heure": "19:30"
+   },
+   {
+    "date": "2026-12-24",
+    "heure": "19:30"
+   },
+   {
+    "date": "2026-12-31",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-01-07",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-01-14",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-01-21",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-01-28",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-02-04",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-02-11",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-02-18",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-02-25",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-03-04",
+    "heure": "19:30"
+   }
+  ],
   "lieu": {
    "nom": "Maison Berty-Albrecht, la maison des loisirs et des cultures",
    "adresse": "14 place Grandclément, 69100, Villeurbanne",
@@ -223,6 +281,12 @@
   "debut": "2026-12-15",
   "fin": "2026-12-15",
   "heure": "17:30",
+  "occurrences": [
+   {
+    "date": "2026-12-15",
+    "heure": "17:30"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -250,6 +314,12 @@
   "debut": "2026-12-17",
   "fin": "2026-12-17",
   "heure": "18:30",
+  "occurrences": [
+   {
+    "date": "2026-12-17",
+    "heure": "18:30"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -277,6 +347,12 @@
   "debut": "2026-12-31",
   "fin": "2026-12-31",
   "heure": "17:00",
+  "occurrences": [
+   {
+    "date": "2026-12-31",
+    "heure": "17:00"
+   }
+  ],
   "lieu": {
    "nom": "Théâtre de l'Iris",
    "adresse": "331 rue Francis de Pressensé",
@@ -304,6 +380,84 @@
   "debut": "2027-01-05",
   "fin": "2027-01-05",
   "heure": "00:00",
+  "occurrences": [
+   {
+    "date": "2027-01-05",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-06",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-07",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-08",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-09",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-10",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-11",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-12",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-13",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-14",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-15",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-16",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-17",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-18",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-19",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-20",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-21",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-22",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-23",
+    "heure": "00:00"
+   }
+  ],
   "lieu": {
    "nom": "Arrêts de bibliobus",
    "adresse": "Villeurbanne",
@@ -331,6 +485,60 @@
   "debut": "2027-01-09",
   "fin": "2027-01-09",
   "heure": "00:00",
+  "occurrences": [
+   {
+    "date": "2027-01-09",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-11",
+    "heure": "14:00"
+   },
+   {
+    "date": "2027-01-12",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-13",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-14",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-15",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-16",
+    "heure": "10:00"
+   },
+   {
+    "date": "2027-01-18",
+    "heure": "14:00"
+   },
+   {
+    "date": "2027-01-19",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-20",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-21",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-22",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-23",
+    "heure": "10:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -358,6 +566,12 @@
   "debut": "2027-01-09",
   "fin": "2027-01-09",
   "heure": "09:00",
+  "occurrences": [
+   {
+    "date": "2027-01-09",
+    "heure": "09:00"
+   }
+  ],
   "lieu": {
    "nom": "Demathieu-Bard Bâtiment Sud-Est",
    "adresse": "16 rue du 8 Mai 1945, 69100, Villeurbanne",
@@ -385,6 +599,108 @@
   "debut": "2027-01-09",
   "fin": "2027-01-09",
   "heure": "10:00",
+  "occurrences": [
+   {
+    "date": "2027-01-09",
+    "heure": "10:00"
+   },
+   {
+    "date": "2027-01-11",
+    "heure": "14:00"
+   },
+   {
+    "date": "2027-01-12",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-13",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-14",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-15",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-16",
+    "heure": "10:00"
+   },
+   {
+    "date": "2027-01-18",
+    "heure": "14:00"
+   },
+   {
+    "date": "2027-01-19",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-20",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-21",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-22",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-23",
+    "heure": "10:00"
+   },
+   {
+    "date": "2027-01-25",
+    "heure": "14:00"
+   },
+   {
+    "date": "2027-01-26",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-27",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-28",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-29",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-30",
+    "heure": "10:00"
+   },
+   {
+    "date": "2027-02-01",
+    "heure": "14:00"
+   },
+   {
+    "date": "2027-02-02",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-02-03",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-02-04",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-02-05",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-02-06",
+    "heure": "10:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -412,6 +728,20 @@
   "debut": "2027-01-09",
   "fin": "2027-01-09",
   "heure": "14:15",
+  "occurrences": [
+   {
+    "date": "2027-01-09",
+    "heure": "14:15"
+   },
+   {
+    "date": "2027-01-16",
+    "heure": "14:15"
+   },
+   {
+    "date": "2027-02-13",
+    "heure": "14:15"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Tonkin",
    "adresse": "2 bis promenade du lys orangé, Villeurbanne",
@@ -439,6 +769,20 @@
   "debut": "2027-01-09",
   "fin": "2027-01-09",
   "heure": "14:30",
+  "occurrences": [
+   {
+    "date": "2027-01-09",
+    "heure": "14:30"
+   },
+   {
+    "date": "2027-02-06",
+    "heure": "14:30"
+   },
+   {
+    "date": "2027-03-06",
+    "heure": "14:30"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -466,6 +810,12 @@
   "debut": "2027-01-10",
   "fin": "2027-01-10",
   "heure": "16:00",
+  "occurrences": [
+   {
+    "date": "2027-01-10",
+    "heure": "16:00"
+   }
+  ],
   "lieu": {
    "nom": "Théâtre de l'Iris",
    "adresse": "331 rue Francis de Pressensé",
@@ -493,6 +843,20 @@
   "debut": "2027-01-14",
   "fin": "2027-01-14",
   "heure": "19:30",
+  "occurrences": [
+   {
+    "date": "2027-01-14",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-01-15",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-01-16",
+    "heure": "18:00"
+   }
+  ],
   "lieu": {
    "nom": "Théâtre de l'Iris",
    "adresse": "331 rue Francis de Pressensé",
@@ -520,6 +884,68 @@
   "debut": "2027-01-14",
   "fin": "2027-01-14",
   "heure": "20:00",
+  "occurrences": [
+   {
+    "date": "2027-01-14",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-15",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-16",
+    "heure": "18:30"
+   },
+   {
+    "date": "2027-01-17",
+    "heure": "16:00"
+   },
+   {
+    "date": "2027-01-19",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-20",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-21",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-22",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-23",
+    "heure": "18:30"
+   },
+   {
+    "date": "2027-01-24",
+    "heure": "16:00"
+   },
+   {
+    "date": "2027-01-26",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-27",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-28",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-29",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-30",
+    "heure": "16:00"
+   }
+  ],
   "lieu": {
    "nom": "Théâtre National Populaire",
    "adresse": "8 place Lazare Goujon 69100 Villeurbanne",
@@ -547,6 +973,12 @@
   "debut": "2027-01-16",
   "fin": "2027-01-16",
   "heure": "10:00",
+  "occurrences": [
+   {
+    "date": "2027-01-16",
+    "heure": "10:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -574,6 +1006,12 @@
   "debut": "2027-01-16",
   "fin": "2027-01-16",
   "heure": "18:00",
+  "occurrences": [
+   {
+    "date": "2027-01-16",
+    "heure": "18:00"
+   }
+  ],
   "lieu": {
    "nom": "CCVA - Centre Culturel et de la Vie Associative",
    "adresse": "234, cours Emile Zola, 69100, Villeurbanne",
@@ -601,6 +1039,16 @@
   "debut": "2027-01-19",
   "fin": "2027-01-19",
   "heure": "17:30",
+  "occurrences": [
+   {
+    "date": "2027-01-19",
+    "heure": "17:30"
+   },
+   {
+    "date": "2027-02-09",
+    "heure": "18:00"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -628,6 +1076,12 @@
   "debut": "2027-01-19",
   "fin": "2027-01-19",
   "heure": "19:19",
+  "occurrences": [
+   {
+    "date": "2027-01-19",
+    "heure": "19:19"
+   }
+  ],
   "lieu": {
    "nom": "Théâtre Astrée - Université Lyon 1",
    "adresse": "6 avenue Gaston Berger, Villeurbanne",
@@ -655,6 +1109,12 @@
   "debut": "2027-01-21",
   "fin": "2027-01-21",
   "heure": "18:00",
+  "occurrences": [
+   {
+    "date": "2027-01-21",
+    "heure": "18:00"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -682,6 +1142,12 @@
   "debut": "2027-01-22",
   "fin": "2027-01-22",
   "heure": "18:00",
+  "occurrences": [
+   {
+    "date": "2027-01-22",
+    "heure": "18:00"
+   }
+  ],
   "lieu": {
    "nom": "Espace jeunes",
    "adresse": "48 rue Paul Verlaine, 69100 Villeurbanne",
@@ -709,6 +1175,12 @@
   "debut": "2027-01-23",
   "fin": "2027-01-23",
   "heure": "10:00",
+  "occurrences": [
+   {
+    "date": "2027-01-23",
+    "heure": "10:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -736,6 +1208,12 @@
   "debut": "2027-01-23",
   "fin": "2027-01-23",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-01-23",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -763,6 +1241,12 @@
   "debut": "2027-01-23",
   "fin": "2027-01-23",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-01-23",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -790,6 +1274,12 @@
   "debut": "2027-01-23",
   "fin": "2027-01-23",
   "heure": "16:00",
+  "occurrences": [
+   {
+    "date": "2027-01-23",
+    "heure": "16:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -817,6 +1307,12 @@
   "debut": "2027-01-23",
   "fin": "2027-01-23",
   "heure": "17:00",
+  "occurrences": [
+   {
+    "date": "2027-01-23",
+    "heure": "17:00"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -844,6 +1340,12 @@
   "debut": "2027-01-23",
   "fin": "2027-01-23",
   "heure": "18:15",
+  "occurrences": [
+   {
+    "date": "2027-01-23",
+    "heure": "18:15"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -871,6 +1373,12 @@
   "debut": "2027-01-26",
   "fin": "2027-01-26",
   "heure": "19:19",
+  "occurrences": [
+   {
+    "date": "2027-01-26",
+    "heure": "19:19"
+   }
+  ],
   "lieu": {
    "nom": "Théâtre Astrée - Université Lyon 1",
    "adresse": "6 avenue Gaston Berger, Villeurbanne",
@@ -898,6 +1406,16 @@
   "debut": "2027-01-26",
   "fin": "2027-01-26",
   "heure": "20:00",
+  "occurrences": [
+   {
+    "date": "2027-01-26",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-27",
+    "heure": "20:00"
+   }
+  ],
   "lieu": {
    "nom": "ENM de Villeurbanne",
    "adresse": "46 cours de la République 69100 Villeurbanne",
@@ -925,6 +1443,16 @@
   "debut": "2027-01-29",
   "fin": "2027-01-29",
   "heure": "17:30",
+  "occurrences": [
+   {
+    "date": "2027-01-29",
+    "heure": "17:30"
+   },
+   {
+    "date": "2027-02-26",
+    "heure": "17:30"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Tonkin",
    "adresse": "2 bis promenade du lys orangé, Villeurbanne",
@@ -952,6 +1480,12 @@
   "debut": "2027-01-30",
   "fin": "2027-01-30",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-01-30",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -979,6 +1513,12 @@
   "debut": "2027-02-02",
   "fin": "2027-02-02",
   "heure": "17:00",
+  "occurrences": [
+   {
+    "date": "2027-02-02",
+    "heure": "17:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1006,6 +1546,12 @@
   "debut": "2027-02-03",
   "fin": "2027-02-03",
   "heure": "10:00",
+  "occurrences": [
+   {
+    "date": "2027-02-03",
+    "heure": "10:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1033,6 +1579,12 @@
   "debut": "2027-02-03",
   "fin": "2027-02-03",
   "heure": "14:00",
+  "occurrences": [
+   {
+    "date": "2027-02-03",
+    "heure": "14:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1060,6 +1612,12 @@
   "debut": "2027-02-03",
   "fin": "2027-02-03",
   "heure": "14:00",
+  "occurrences": [
+   {
+    "date": "2027-02-03",
+    "heure": "14:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1078,6 +1636,72 @@
   "maj_le": "2026-12-01T09:15:16.000Z"
  },
  {
+  "id": "oa-850410",
+  "source": "openagenda",
+  "source_id": "850410",
+  "source_url": "https://openagenda.com/villeurbanne/events/cinandsciences-44-primer-de-shane-carruth-2004",
+  "titre": "CIN&SCIENCES 4/4 Primer de Shane Carruth (2004)",
+  "date": "2027-02-03",
+  "debut": "2027-02-03",
+  "fin": "2027-02-03",
+  "heure": "19:19",
+  "occurrences": [
+   {
+    "date": "2027-02-03",
+    "heure": "19:19"
+   }
+  ],
+  "lieu": {
+   "nom": "Théâtre Astrée - Université Lyon 1",
+   "adresse": "6 avenue Gaston Berger, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.783357,
+   "lng": 4.870438
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "Gratuit",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-08T08:30:36.000Z"
+ },
+ {
+  "id": "oa-72459699",
+  "source": "openagenda",
+  "source_id": "72459699",
+  "source_url": "https://openagenda.com/villeurbanne/events/danse-contemporaine-partition",
+  "titre": "[danse contemporaine] PARTITION",
+  "date": "2027-02-04",
+  "debut": "2027-02-04",
+  "fin": "2027-02-04",
+  "heure": "19:19",
+  "occurrences": [
+   {
+    "date": "2027-02-04",
+    "heure": "19:19"
+   }
+  ],
+  "lieu": {
+   "nom": "Théâtre Astrée - Université Lyon 1",
+   "adresse": "6 avenue Gaston Berger, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.783357,
+   "lng": 4.870438
+  },
+  "age_min": 10,
+  "age_max": 99,
+  "prix": "Gratuit",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-08T08:30:29.000Z"
+ },
+ {
   "id": "oa-66901552",
   "source": "openagenda",
   "source_id": "66901552",
@@ -1087,6 +1711,12 @@
   "debut": "2027-02-06",
   "fin": "2027-02-06",
   "heure": "10:00",
+  "occurrences": [
+   {
+    "date": "2027-02-06",
+    "heure": "10:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1114,6 +1744,12 @@
   "debut": "2027-02-06",
   "fin": "2027-02-06",
   "heure": "15:00",
+  "occurrences": [
+   {
+    "date": "2027-02-06",
+    "heure": "15:00"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Tonkin",
    "adresse": "2 bis promenade du lys orangé, Villeurbanne",
@@ -1132,6 +1768,72 @@
   "maj_le": "2026-11-24T09:15:03.000Z"
  },
  {
+  "id": "oa-21281343",
+  "source": "openagenda",
+  "source_id": "21281343",
+  "source_url": "https://openagenda.com/villeurbanne/events/conference-pitch-ta-these",
+  "titre": "[conférence] PITCH TA THÈSE",
+  "date": "2027-02-10",
+  "debut": "2027-02-10",
+  "fin": "2027-02-10",
+  "heure": "12:12",
+  "occurrences": [
+   {
+    "date": "2027-02-10",
+    "heure": "12:12"
+   }
+  ],
+  "lieu": {
+   "nom": "Théâtre Astrée - Université Lyon 1",
+   "adresse": "6 avenue Gaston Berger, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.783357,
+   "lng": 4.870438
+  },
+  "age_min": 10,
+  "age_max": 99,
+  "prix": "Gratuit",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-08T07:30:26.000Z"
+ },
+ {
+  "id": "oa-31381056",
+  "source": "openagenda",
+  "source_id": "31381056",
+  "source_url": "https://openagenda.com/villeurbanne/events/theatre-documentaire-comme-une-image",
+  "titre": "[théâtre documentaire] COMME UNE IMAGE",
+  "date": "2027-02-11",
+  "debut": "2027-02-11",
+  "fin": "2027-02-11",
+  "heure": "19:19",
+  "occurrences": [
+   {
+    "date": "2027-02-11",
+    "heure": "19:19"
+   }
+  ],
+  "lieu": {
+   "nom": "Théâtre Astrée - Université Lyon 1",
+   "adresse": "6 avenue Gaston Berger, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.783357,
+   "lng": 4.870438
+  },
+  "age_min": 12,
+  "age_max": 99,
+  "prix": "Gratuit",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-08T07:30:21.000Z"
+ },
+ {
   "id": "oa-99335540",
   "source": "openagenda",
   "source_id": "99335540",
@@ -1141,6 +1843,12 @@
   "debut": "2027-02-13",
   "fin": "2027-02-13",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-02-13",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -1168,6 +1876,12 @@
   "debut": "2027-02-13",
   "fin": "2027-02-13",
   "heure": "14:00",
+  "occurrences": [
+   {
+    "date": "2027-02-13",
+    "heure": "14:00"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -1195,6 +1909,12 @@
   "debut": "2027-02-13",
   "fin": "2027-02-13",
   "heure": "16:00",
+  "occurrences": [
+   {
+    "date": "2027-02-13",
+    "heure": "16:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1222,6 +1942,20 @@
   "debut": "2027-02-16",
   "fin": "2027-02-16",
   "heure": "10:00",
+  "occurrences": [
+   {
+    "date": "2027-02-16",
+    "heure": "10:00"
+   },
+   {
+    "date": "2027-02-17",
+    "heure": "10:00"
+   },
+   {
+    "date": "2027-02-18",
+    "heure": "10:00"
+   }
+  ],
   "lieu": {
    "nom": "Théâtre de l'Iris",
    "adresse": "331 rue Francis de Pressensé",
@@ -1249,6 +1983,12 @@
   "debut": "2027-02-17",
   "fin": "2027-02-17",
   "heure": "15:00",
+  "occurrences": [
+   {
+    "date": "2027-02-17",
+    "heure": "15:00"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -1267,6 +2007,39 @@
   "maj_le": "2026-12-06T09:15:04.000Z"
  },
  {
+  "id": "oa-34328969",
+  "source": "openagenda",
+  "source_id": "34328969",
+  "source_url": "https://openagenda.com/villeurbanne/events/sortie-de-residence-latency",
+  "titre": "[sortie de résidence] Latency",
+  "date": "2027-02-18",
+  "debut": "2027-02-18",
+  "fin": "2027-02-18",
+  "heure": "14:14",
+  "occurrences": [
+   {
+    "date": "2027-02-18",
+    "heure": "14:14"
+   }
+  ],
+  "lieu": {
+   "nom": "Théâtre Astrée - Université Lyon 1",
+   "adresse": "6 avenue Gaston Berger, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.783357,
+   "lng": 4.870438
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "Gratuit",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-08T07:30:18.000Z"
+ },
+ {
   "id": "oa-69691765",
   "source": "openagenda",
   "source_id": "69691765",
@@ -1276,6 +2049,12 @@
   "debut": "2027-02-20",
   "fin": "2027-02-20",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-02-20",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -1303,6 +2082,12 @@
   "debut": "2027-02-20",
   "fin": "2027-02-20",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-02-20",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -1330,6 +2115,12 @@
   "debut": "2027-02-26",
   "fin": "2027-02-26",
   "heure": "18:00",
+  "occurrences": [
+   {
+    "date": "2027-02-26",
+    "heure": "18:00"
+   }
+  ],
   "lieu": {
    "nom": "Espace jeunes",
    "adresse": "48 rue Paul Verlaine, 69100 Villeurbanne",
@@ -1357,6 +2148,12 @@
   "debut": "2027-03-06",
   "fin": "2027-03-06",
   "heure": "09:00",
+  "occurrences": [
+   {
+    "date": "2027-03-06",
+    "heure": "09:00"
+   }
+  ],
   "lieu": {
    "nom": "Demathieu-Bard Bâtiment Sud-Est",
    "adresse": "16 rue du 8 Mai 1945, 69100, Villeurbanne",
@@ -1384,6 +2181,12 @@
   "debut": "2027-03-06",
   "fin": "2027-03-06",
   "heure": "14:15",
+  "occurrences": [
+   {
+    "date": "2027-03-06",
+    "heure": "14:15"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Tonkin",
    "adresse": "2 bis promenade du lys orangé, Villeurbanne",
@@ -1411,6 +2214,12 @@
   "debut": "2026-12-15",
   "fin": "2026-12-15",
   "heure": "17:30",
+  "occurrences": [
+   {
+    "date": "2026-12-15",
+    "heure": "17:30"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -1438,6 +2247,84 @@
   "debut": "2027-01-05",
   "fin": "2027-01-05",
   "heure": "00:00",
+  "occurrences": [
+   {
+    "date": "2027-01-05",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-06",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-07",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-08",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-09",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-10",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-11",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-12",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-13",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-14",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-15",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-16",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-17",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-18",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-19",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-20",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-21",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-22",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-23",
+    "heure": "00:00"
+   }
+  ],
   "lieu": {
    "nom": "Arrêts de bibliobus",
    "adresse": "Villeurbanne",
@@ -1465,6 +2352,60 @@
   "debut": "2027-01-09",
   "fin": "2027-01-09",
   "heure": "00:00",
+  "occurrences": [
+   {
+    "date": "2027-01-09",
+    "heure": "00:00"
+   },
+   {
+    "date": "2027-01-11",
+    "heure": "14:00"
+   },
+   {
+    "date": "2027-01-12",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-13",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-14",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-15",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-16",
+    "heure": "10:00"
+   },
+   {
+    "date": "2027-01-18",
+    "heure": "14:00"
+   },
+   {
+    "date": "2027-01-19",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-20",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-21",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-22",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-23",
+    "heure": "10:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1492,6 +2433,108 @@
   "debut": "2027-01-09",
   "fin": "2027-01-09",
   "heure": "10:00",
+  "occurrences": [
+   {
+    "date": "2027-01-09",
+    "heure": "10:00"
+   },
+   {
+    "date": "2027-01-11",
+    "heure": "14:00"
+   },
+   {
+    "date": "2027-01-12",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-13",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-14",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-15",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-16",
+    "heure": "10:00"
+   },
+   {
+    "date": "2027-01-18",
+    "heure": "14:00"
+   },
+   {
+    "date": "2027-01-19",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-20",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-21",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-22",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-23",
+    "heure": "10:00"
+   },
+   {
+    "date": "2027-01-25",
+    "heure": "14:00"
+   },
+   {
+    "date": "2027-01-26",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-27",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-28",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-29",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-01-30",
+    "heure": "10:00"
+   },
+   {
+    "date": "2027-02-01",
+    "heure": "14:00"
+   },
+   {
+    "date": "2027-02-02",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-02-03",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-02-04",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-02-05",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-02-06",
+    "heure": "10:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1519,6 +2562,20 @@
   "debut": "2027-01-09",
   "fin": "2027-01-09",
   "heure": "14:15",
+  "occurrences": [
+   {
+    "date": "2027-01-09",
+    "heure": "14:15"
+   },
+   {
+    "date": "2027-01-16",
+    "heure": "14:15"
+   },
+   {
+    "date": "2027-02-13",
+    "heure": "14:15"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Tonkin",
    "adresse": "2 bis promenade du lys orangé, Villeurbanne",
@@ -1546,6 +2603,20 @@
   "debut": "2027-01-09",
   "fin": "2027-01-09",
   "heure": "14:30",
+  "occurrences": [
+   {
+    "date": "2027-01-09",
+    "heure": "14:30"
+   },
+   {
+    "date": "2027-02-06",
+    "heure": "14:30"
+   },
+   {
+    "date": "2027-03-06",
+    "heure": "14:30"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1573,6 +2644,12 @@
   "debut": "2027-01-16",
   "fin": "2027-01-16",
   "heure": "10:00",
+  "occurrences": [
+   {
+    "date": "2027-01-16",
+    "heure": "10:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1600,6 +2677,16 @@
   "debut": "2027-01-19",
   "fin": "2027-01-19",
   "heure": "17:30",
+  "occurrences": [
+   {
+    "date": "2027-01-19",
+    "heure": "17:30"
+   },
+   {
+    "date": "2027-02-09",
+    "heure": "18:00"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -1627,6 +2714,12 @@
   "debut": "2027-01-21",
   "fin": "2027-01-21",
   "heure": "18:00",
+  "occurrences": [
+   {
+    "date": "2027-01-21",
+    "heure": "18:00"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -1654,6 +2747,12 @@
   "debut": "2027-01-23",
   "fin": "2027-01-23",
   "heure": "10:00",
+  "occurrences": [
+   {
+    "date": "2027-01-23",
+    "heure": "10:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1681,6 +2780,12 @@
   "debut": "2027-01-23",
   "fin": "2027-01-23",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-01-23",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1708,6 +2813,12 @@
   "debut": "2027-01-23",
   "fin": "2027-01-23",
   "heure": "16:00",
+  "occurrences": [
+   {
+    "date": "2027-01-23",
+    "heure": "16:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1735,6 +2846,12 @@
   "debut": "2027-01-23",
   "fin": "2027-01-23",
   "heure": "17:00",
+  "occurrences": [
+   {
+    "date": "2027-01-23",
+    "heure": "17:00"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -1762,6 +2879,12 @@
   "debut": "2027-01-23",
   "fin": "2027-01-23",
   "heure": "18:15",
+  "occurrences": [
+   {
+    "date": "2027-01-23",
+    "heure": "18:15"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1789,6 +2912,16 @@
   "debut": "2027-01-29",
   "fin": "2027-01-29",
   "heure": "17:30",
+  "occurrences": [
+   {
+    "date": "2027-01-29",
+    "heure": "17:30"
+   },
+   {
+    "date": "2027-02-26",
+    "heure": "17:30"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Tonkin",
    "adresse": "2 bis promenade du lys orangé, Villeurbanne",
@@ -1816,6 +2949,12 @@
   "debut": "2027-01-30",
   "fin": "2027-01-30",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-01-30",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -1843,6 +2982,12 @@
   "debut": "2027-02-02",
   "fin": "2027-02-02",
   "heure": "17:00",
+  "occurrences": [
+   {
+    "date": "2027-02-02",
+    "heure": "17:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1870,6 +3015,12 @@
   "debut": "2027-02-03",
   "fin": "2027-02-03",
   "heure": "10:00",
+  "occurrences": [
+   {
+    "date": "2027-02-03",
+    "heure": "10:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1897,6 +3048,12 @@
   "debut": "2027-02-03",
   "fin": "2027-02-03",
   "heure": "14:00",
+  "occurrences": [
+   {
+    "date": "2027-02-03",
+    "heure": "14:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1924,6 +3081,12 @@
   "debut": "2027-02-03",
   "fin": "2027-02-03",
   "heure": "14:00",
+  "occurrences": [
+   {
+    "date": "2027-02-03",
+    "heure": "14:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1951,6 +3114,12 @@
   "debut": "2027-02-06",
   "fin": "2027-02-06",
   "heure": "10:00",
+  "occurrences": [
+   {
+    "date": "2027-02-06",
+    "heure": "10:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -1978,6 +3147,12 @@
   "debut": "2027-02-06",
   "fin": "2027-02-06",
   "heure": "15:00",
+  "occurrences": [
+   {
+    "date": "2027-02-06",
+    "heure": "15:00"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Tonkin",
    "adresse": "2 bis promenade du lys orangé, Villeurbanne",
@@ -2005,6 +3180,12 @@
   "debut": "2027-02-13",
   "fin": "2027-02-13",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-02-13",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -2032,6 +3213,12 @@
   "debut": "2027-02-13",
   "fin": "2027-02-13",
   "heure": "14:00",
+  "occurrences": [
+   {
+    "date": "2027-02-13",
+    "heure": "14:00"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -2059,6 +3246,12 @@
   "debut": "2027-02-13",
   "fin": "2027-02-13",
   "heure": "16:00",
+  "occurrences": [
+   {
+    "date": "2027-02-13",
+    "heure": "16:00"
+   }
+  ],
   "lieu": {
    "nom": "Maison du livre, de l'image et du son",
    "adresse": "247 cours émile Zola, Villeurbanne",
@@ -2086,6 +3279,12 @@
   "debut": "2027-02-17",
   "fin": "2027-02-17",
   "heure": "15:00",
+  "occurrences": [
+   {
+    "date": "2027-02-17",
+    "heure": "15:00"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -2113,6 +3312,12 @@
   "debut": "2027-02-20",
   "fin": "2027-02-20",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-02-20",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -2140,6 +3345,12 @@
   "debut": "2027-02-20",
   "fin": "2027-02-20",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-02-20",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Rize",
    "adresse": "23 Rue Valentin Hauy, Villeurbanne",
@@ -2167,6 +3378,12 @@
   "debut": "2027-03-06",
   "fin": "2027-03-06",
   "heure": "14:15",
+  "occurrences": [
+   {
+    "date": "2027-03-06",
+    "heure": "14:15"
+   }
+  ],
   "lieu": {
    "nom": "Médiathèque du Tonkin",
    "adresse": "2 bis promenade du lys orangé, Villeurbanne",
@@ -2185,33 +3402,6 @@
   "maj_le": "2026-11-19T15:15:03.000Z"
  },
  {
-  "id": "oa-66032072",
-  "source": "openagenda",
-  "source_id": "66032072",
-  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/villeurbasie",
-  "titre": "VILLEURB’ASIE",
-  "date": "2026-12-08",
-  "debut": "2026-12-08",
-  "fin": "2026-12-08",
-  "heure": "09:00",
-  "lieu": {
-   "nom": "Le Rize",
-   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759928,
-   "lng": 4.883507
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-10-26T09:31:45.000Z"
- },
- {
   "id": "oa-36489592",
   "source": "openagenda",
   "source_id": "36489592",
@@ -2221,6 +3411,12 @@
   "debut": "2026-12-12",
   "fin": "2026-12-12",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2026-12-12",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -2236,7 +3432,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-10-26T09:32:00.000Z"
+  "maj_le": "2026-12-08T18:30:03.000Z"
  },
  {
   "id": "oa-66090203",
@@ -2248,6 +3444,12 @@
   "debut": "2026-12-12",
   "fin": "2026-12-12",
   "heure": "15:00",
+  "occurrences": [
+   {
+    "date": "2026-12-12",
+    "heure": "15:00"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -2275,6 +3477,12 @@
   "debut": "2026-12-17",
   "fin": "2026-12-17",
   "heure": "18:30",
+  "occurrences": [
+   {
+    "date": "2026-12-17",
+    "heure": "18:30"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -2302,6 +3510,12 @@
   "debut": "2027-01-09",
   "fin": "2027-01-09",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-01-09",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -2329,6 +3543,12 @@
   "debut": "2027-01-16",
   "fin": "2027-01-16",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-01-16",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -2356,6 +3576,12 @@
   "debut": "2027-01-16",
   "fin": "2027-01-16",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-01-16",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -2383,6 +3609,12 @@
   "debut": "2027-01-16",
   "fin": "2027-01-16",
   "heure": "15:00",
+  "occurrences": [
+   {
+    "date": "2027-01-16",
+    "heure": "15:00"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -2410,6 +3642,12 @@
   "debut": "2027-01-21",
   "fin": "2027-01-21",
   "heure": "18:00",
+  "occurrences": [
+   {
+    "date": "2027-01-21",
+    "heure": "18:00"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -2437,6 +3675,12 @@
   "debut": "2027-01-22",
   "fin": "2027-01-22",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-01-22",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -2464,6 +3708,12 @@
   "debut": "2027-01-23",
   "fin": "2027-01-23",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-01-23",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -2491,6 +3741,12 @@
   "debut": "2027-01-23",
   "fin": "2027-01-23",
   "heure": "15:00",
+  "occurrences": [
+   {
+    "date": "2027-01-23",
+    "heure": "15:00"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -2518,6 +3774,12 @@
   "debut": "2027-01-23",
   "fin": "2027-01-23",
   "heure": "17:00",
+  "occurrences": [
+   {
+    "date": "2027-01-23",
+    "heure": "17:00"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -2545,6 +3807,12 @@
   "debut": "2027-01-30",
   "fin": "2027-01-30",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-01-30",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -2572,6 +3840,12 @@
   "debut": "2027-01-30",
   "fin": "2027-01-30",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-01-30",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -2599,6 +3873,12 @@
   "debut": "2027-02-17",
   "fin": "2027-02-17",
   "heure": "15:00",
+  "occurrences": [
+   {
+    "date": "2027-02-17",
+    "heure": "15:00"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -2626,6 +3906,12 @@
   "debut": "2027-02-20",
   "fin": "2027-02-20",
   "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-02-20",
+    "heure": "10:30"
+   }
+  ],
   "lieu": {
    "nom": "Le Rize",
    "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
@@ -2653,6 +3939,12 @@
   "debut": "2026-12-10",
   "fin": "2026-12-10",
   "heure": "18:00",
+  "occurrences": [
+   {
+    "date": "2026-12-10",
+    "heure": "18:00"
+   }
+  ],
   "lieu": {
    "nom": "Bibliothèque Marie Curie, Campus de la Doua",
    "adresse": "31 Av. Jean Capelle, 69100 Villeurbanne",
@@ -2680,6 +3972,68 @@
   "debut": "2027-01-14",
   "fin": "2027-01-14",
   "heure": "20:00",
+  "occurrences": [
+   {
+    "date": "2027-01-14",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-15",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-16",
+    "heure": "18:30"
+   },
+   {
+    "date": "2027-01-17",
+    "heure": "16:00"
+   },
+   {
+    "date": "2027-01-19",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-20",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-21",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-22",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-23",
+    "heure": "18:30"
+   },
+   {
+    "date": "2027-01-24",
+    "heure": "16:00"
+   },
+   {
+    "date": "2027-01-26",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-27",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-28",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-29",
+    "heure": "20:00"
+   },
+   {
+    "date": "2027-01-30",
+    "heure": "16:00"
+   }
+  ],
   "lieu": {
    "nom": "Théâtre National Populaire",
    "adresse": "8 place Lazare Goujon 69100 Villeurbanne",
@@ -2696,5 +4050,170 @@
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne - Agenda culturel",
   "maj_le": "2026-09-01T08:55:07.000Z"
+ },
+ {
+  "id": "oa-850410",
+  "source": "openagenda",
+  "source_id": "850410",
+  "source_url": "https://openagenda.com/villeurbanne2022/events/cinandsciences-44-primer-de-shane-carruth-2004",
+  "titre": "CIN&SCIENCES 4/4 Primer de Shane Carruth (2004)",
+  "date": "2027-02-03",
+  "debut": "2027-02-03",
+  "fin": "2027-02-03",
+  "heure": "19:19",
+  "occurrences": [
+   {
+    "date": "2027-02-03",
+    "heure": "19:19"
+   }
+  ],
+  "lieu": {
+   "nom": "Théâtre Astrée - Université Lyon 1",
+   "adresse": "6 avenue Gaston Berger, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.783357,
+   "lng": 4.870438
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "Gratuit",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Villeurbanne - Agenda culturel",
+  "maj_le": "2026-12-08T08:30:34.000Z"
+ },
+ {
+  "id": "oa-72459699",
+  "source": "openagenda",
+  "source_id": "72459699",
+  "source_url": "https://openagenda.com/villeurbanne2022/events/danse-contemporaine-partition",
+  "titre": "[danse contemporaine] PARTITION",
+  "date": "2027-02-04",
+  "debut": "2027-02-04",
+  "fin": "2027-02-04",
+  "heure": "19:19",
+  "occurrences": [
+   {
+    "date": "2027-02-04",
+    "heure": "19:19"
+   }
+  ],
+  "lieu": {
+   "nom": "Théâtre Astrée - Université Lyon 1",
+   "adresse": "6 avenue Gaston Berger, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.783357,
+   "lng": 4.870438
+  },
+  "age_min": 10,
+  "age_max": 99,
+  "prix": "Gratuit",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Villeurbanne - Agenda culturel",
+  "maj_le": "2026-12-08T08:30:29.000Z"
+ },
+ {
+  "id": "oa-21281343",
+  "source": "openagenda",
+  "source_id": "21281343",
+  "source_url": "https://openagenda.com/villeurbanne2022/events/conference-pitch-ta-these",
+  "titre": "[conférence] PITCH TA THÈSE",
+  "date": "2027-02-10",
+  "debut": "2027-02-10",
+  "fin": "2027-02-10",
+  "heure": "12:12",
+  "occurrences": [
+   {
+    "date": "2027-02-10",
+    "heure": "12:12"
+   }
+  ],
+  "lieu": {
+   "nom": "Théâtre Astrée - Université Lyon 1",
+   "adresse": "6 avenue Gaston Berger, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.783357,
+   "lng": 4.870438
+  },
+  "age_min": 10,
+  "age_max": 99,
+  "prix": "Gratuit",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Villeurbanne - Agenda culturel",
+  "maj_le": "2026-12-08T07:30:25.000Z"
+ },
+ {
+  "id": "oa-31381056",
+  "source": "openagenda",
+  "source_id": "31381056",
+  "source_url": "https://openagenda.com/villeurbanne2022/events/theatre-documentaire-comme-une-image",
+  "titre": "[théâtre documentaire] COMME UNE IMAGE",
+  "date": "2027-02-11",
+  "debut": "2027-02-11",
+  "fin": "2027-02-11",
+  "heure": "19:19",
+  "occurrences": [
+   {
+    "date": "2027-02-11",
+    "heure": "19:19"
+   }
+  ],
+  "lieu": {
+   "nom": "Théâtre Astrée - Université Lyon 1",
+   "adresse": "6 avenue Gaston Berger, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.783357,
+   "lng": 4.870438
+  },
+  "age_min": 12,
+  "age_max": 99,
+  "prix": "Gratuit",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Villeurbanne - Agenda culturel",
+  "maj_le": "2026-12-08T07:30:20.000Z"
+ },
+ {
+  "id": "oa-34328969",
+  "source": "openagenda",
+  "source_id": "34328969",
+  "source_url": "https://openagenda.com/villeurbanne2022/events/sortie-de-residence-latency",
+  "titre": "[sortie de résidence] Latency",
+  "date": "2027-02-18",
+  "debut": "2027-02-18",
+  "fin": "2027-02-18",
+  "heure": "14:14",
+  "occurrences": [
+   {
+    "date": "2027-02-18",
+    "heure": "14:14"
+   }
+  ],
+  "lieu": {
+   "nom": "Théâtre Astrée - Université Lyon 1",
+   "adresse": "6 avenue Gaston Berger, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.783357,
+   "lng": 4.870438
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "Gratuit",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Villeurbanne - Agenda culturel",
+  "maj_le": "2026-12-08T07:30:17.000Z"
  }
 ]

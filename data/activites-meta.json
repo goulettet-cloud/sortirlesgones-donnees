@@ -1,0 +1,32 @@
+{
+ "maj": "2026-12-09T05:26:43.855Z",
+ "total": 226,
+ "retirees": 0,
+ "sources": [
+  {
+   "source": "data-es",
+   "nom": "Data ES — Ministère des Sports",
+   "lus": 3927,
+   "cartes": 226,
+   "ignores": 3578,
+   "colonnes": {
+    "geo": "equip_coordonnees",
+    "id": "inst_numero",
+    "nom": "inst_nom",
+    "type": "equip_type_name",
+    "famille": "equip_type_famille",
+    "adresse": "inst_adresse",
+    "cp": "inst_cp",
+    "commune": "new_name",
+    "proprietaire": "equip_prop_type",
+    "url": "equip_url"
+   }
+  },
+  {
+   "source": "basilic",
+   "nom": "Basilic — Base des lieux et équipements culturels, Ministère de la Culture",
+   "erreur": "Unexpected token '<', \"<!doctype \"... is not valid JSON",
+   "cartes_conservees": 0
+  }
+ ]
+}
