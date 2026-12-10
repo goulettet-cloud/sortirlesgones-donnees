@@ -1,32 +1,5 @@
 [
  {
-  "id": "dt-08e3c557-31e5-384c-859a-b34e84c908b7",
-  "source": "datatourisme",
-  "source_id": "https://data.datatourisme.fr/13/08e3c557-31e5-384c-859a-b34e84c908b7",
-  "source_url": "http://www.montsdulyonnaistourisme.fr/",
-  "titre": "Visite audio guidée de l'aqueduc",
-  "date": "2026-12-09",
-  "debut": "2026-11-05",
-  "fin": "2026-12-31",
-  "heure": "",
-  "occurrences": [],
-  "lieu": {
-   "adresse": "11 route des Pins Office de Tourisme des Monts du Lyonnais - Bureau de Chaponost",
-   "commune": "Chaponost",
-   "cp": "69630",
-   "lat": 45.722237,
-   "lng": 4.760288
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "Event",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte 2.0",
-  "attribution": "DATAtourisme / Destination Monts du Lyonnais",
-  "maj_le": "2026-11-05"
- },
- {
   "id": "dt-116c2d21-7ff4-3116-a5f9-0be4ba576684",
   "source": "datatourisme",
   "source_id": "https://data.datatourisme.fr/13/116c2d21-7ff4-3116-a5f9-0be4ba576684",
@@ -57,6 +30,33 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "DATAtourisme / Lyon Tourisme et Congrès / ONLYLYON Tourisme",
   "maj_le": "2026-07-21"
+ },
+ {
+  "id": "dt-08e3c557-31e5-384c-859a-b34e84c908b7",
+  "source": "datatourisme",
+  "source_id": "https://data.datatourisme.fr/13/08e3c557-31e5-384c-859a-b34e84c908b7",
+  "source_url": "http://www.montsdulyonnaistourisme.fr/",
+  "titre": "Visite audio guidée de l'aqueduc",
+  "date": "2026-12-10",
+  "debut": "2026-11-05",
+  "fin": "2026-12-31",
+  "heure": "",
+  "occurrences": [],
+  "lieu": {
+   "adresse": "11 route des Pins Office de Tourisme des Monts du Lyonnais - Bureau de Chaponost",
+   "commune": "Chaponost",
+   "cp": "69630",
+   "lat": 45.722237,
+   "lng": 4.760288
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "Event",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "DATAtourisme / Destination Monts du Lyonnais",
+  "maj_le": "2026-11-05"
  },
  {
   "id": "oa-5251909",
@@ -123,39 +123,6 @@
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
   "maj_le": "2026-12-07T10:25:26.000Z"
- },
- {
-  "id": "oa-17692109",
-  "source": "openagenda",
-  "source_id": "17692109",
-  "source_url": "https://openagenda.com/villeurbanne/events/hepatik-girl-une-epopee-auto-immune-507821",
-  "titre": "HÉPATIK GIRL – UNE ÉPOPÉE AUTO-IMMUNE",
-  "date": "2026-12-09",
-  "debut": "2026-12-09",
-  "fin": "2026-12-09",
-  "heure": "19:19",
-  "occurrences": [
-   {
-    "date": "2026-12-09",
-    "heure": "19:19"
-   }
-  ],
-  "lieu": {
-   "nom": "Théâtre Astrée - Université Lyon 1",
-   "adresse": "6 avenue Gaston Berger, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.783357,
-   "lng": 4.870438
-  },
-  "age_min": 12,
-  "age_max": 99,
-  "prix": "Payant",
-  "categorie": "",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-09-25T08:13:51.000Z"
  },
  {
   "id": "oa-76184504",
@@ -280,11 +247,11 @@
   "date": "2026-12-15",
   "debut": "2026-12-15",
   "fin": "2026-12-15",
-  "heure": "17:30",
+  "heure": "18:00",
   "occurrences": [
    {
     "date": "2026-12-15",
-    "heure": "17:30"
+    "heure": "18:00"
    }
   ],
   "lieu": {
@@ -302,7 +269,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:05.000Z"
  },
  {
   "id": "oa-54353204",
@@ -1038,11 +1005,11 @@
   "date": "2027-01-19",
   "debut": "2027-01-19",
   "fin": "2027-01-19",
-  "heure": "17:30",
+  "heure": "18:00",
   "occurrences": [
    {
     "date": "2027-01-19",
-    "heure": "17:30"
+    "heure": "18:00"
    },
    {
     "date": "2027-02-09",
@@ -1064,7 +1031,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:06.000Z"
  },
  {
   "id": "oa-33746326",
@@ -1130,7 +1097,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:03.000Z"
  },
  {
   "id": "oa-5229083",
@@ -1328,7 +1295,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:03.000Z"
  },
  {
   "id": "oa-82958624",
@@ -1501,7 +1468,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:03.000Z"
  },
  {
   "id": "oa-71951150",
@@ -1864,7 +1831,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:03.000Z"
  },
  {
   "id": "oa-5532462",
@@ -1897,7 +1864,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:03.000Z"
  },
  {
   "id": "oa-1022175",
@@ -2004,7 +1971,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:03.000Z"
  },
  {
   "id": "oa-34328969",
@@ -2070,7 +2037,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:03.000Z"
  },
  {
   "id": "oa-76236865",
@@ -2103,7 +2070,40 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-06T09:15:06.000Z"
+  "maj_le": "2026-12-09T16:15:03.000Z"
+ },
+ {
+  "id": "oa-37683938",
+  "source": "openagenda",
+  "source_id": "37683938",
+  "source_url": "https://openagenda.com/villeurbanne/events/on-joue-8774983",
+  "titre": "On joue !",
+  "date": "2027-02-24",
+  "debut": "2027-02-24",
+  "fin": "2027-02-24",
+  "heure": "15:00",
+  "occurrences": [
+   {
+    "date": "2027-02-24",
+    "heure": "15:00"
+   }
+  ],
+  "lieu": {
+   "nom": "Médiathèque du Tonkin",
+   "adresse": "2 bis promenade du lys orangé, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.768033,
+   "lng": 4.887698
+  },
+  "age_min": 4,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-09T15:15:04.000Z"
  },
  {
   "id": "oa-87478181",
@@ -2137,6 +2137,39 @@
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
   "maj_le": "2026-10-07T14:34:19.000Z"
+ },
+ {
+  "id": "oa-65994648",
+  "source": "openagenda",
+  "source_id": "65994648",
+  "source_url": "https://openagenda.com/villeurbanne/events/doleances-la-fable-de-lecoute-9864798",
+  "titre": "Doléances, la fable de l’écoute",
+  "date": "2027-03-05",
+  "debut": "2027-03-05",
+  "fin": "2027-03-05",
+  "heure": "19:30",
+  "occurrences": [
+   {
+    "date": "2027-03-05",
+    "heure": "19:30"
+   }
+  ],
+  "lieu": {
+   "nom": "Le Rize",
+   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.759928,
+   "lng": 4.883507
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-09T12:30:04.000Z"
  },
  {
   "id": "oa-48238686",
@@ -2205,6 +2238,39 @@
   "maj_le": "2026-11-19T15:15:03.000Z"
  },
  {
+  "id": "oa-10865449",
+  "source": "openagenda",
+  "source_id": "10865449",
+  "source_url": "https://openagenda.com/villeurbanne/events/seasons-of-love",
+  "titre": "SEASONS OF LOVE",
+  "date": "2027-03-10",
+  "debut": "2027-03-10",
+  "fin": "2027-03-10",
+  "heure": "19:30",
+  "occurrences": [
+   {
+    "date": "2027-03-10",
+    "heure": "19:30"
+   }
+  ],
+  "lieu": {
+   "nom": "ENM de Villeurbanne",
+   "adresse": "46 cours de la République 69100 Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.766993,
+   "lng": 4.873806
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "Gratuit",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-10-07T13:57:02.000Z"
+ },
+ {
   "id": "oa-44075470",
   "source": "openagenda",
   "source_id": "44075470",
@@ -2213,11 +2279,11 @@
   "date": "2026-12-15",
   "debut": "2026-12-15",
   "fin": "2026-12-15",
-  "heure": "17:30",
+  "heure": "18:00",
   "occurrences": [
    {
     "date": "2026-12-15",
-    "heure": "17:30"
+    "heure": "18:00"
    }
   ],
   "lieu": {
@@ -2235,7 +2301,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:05.000Z"
  },
  {
   "id": "oa-50472004",
@@ -2676,11 +2742,11 @@
   "date": "2027-01-19",
   "debut": "2027-01-19",
   "fin": "2027-01-19",
-  "heure": "17:30",
+  "heure": "18:00",
   "occurrences": [
    {
     "date": "2027-01-19",
-    "heure": "17:30"
+    "heure": "18:00"
    },
    {
     "date": "2027-02-09",
@@ -2702,7 +2768,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:07.000Z"
  },
  {
   "id": "oa-7613100",
@@ -2735,7 +2801,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:03.000Z"
  },
  {
   "id": "oa-31130649",
@@ -2867,7 +2933,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:03.000Z"
  },
  {
   "id": "oa-82958624",
@@ -2970,7 +3036,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:03.000Z"
  },
  {
   "id": "oa-71951150",
@@ -3201,7 +3267,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:03.000Z"
  },
  {
   "id": "oa-5532462",
@@ -3234,7 +3300,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:03.000Z"
  },
  {
   "id": "oa-1022175",
@@ -3300,7 +3366,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:03.000Z"
  },
  {
   "id": "oa-69691765",
@@ -3333,7 +3399,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:03.000Z"
  },
  {
   "id": "oa-76236865",
@@ -3366,7 +3432,40 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-06T09:15:04.000Z"
+  "maj_le": "2026-12-09T16:15:03.000Z"
+ },
+ {
+  "id": "oa-37683938",
+  "source": "openagenda",
+  "source_id": "37683938",
+  "source_url": "https://openagenda.com/villeurbanne-mediatheques/events/on-joue-8774983",
+  "titre": "On joue !",
+  "date": "2027-02-24",
+  "debut": "2027-02-24",
+  "fin": "2027-02-24",
+  "heure": "15:00",
+  "occurrences": [
+   {
+    "date": "2027-02-24",
+    "heure": "15:00"
+   }
+  ],
+  "lieu": {
+   "nom": "Médiathèque du Tonkin",
+   "adresse": "2 bis promenade du lys orangé, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.768033,
+   "lng": 4.887698
+  },
+  "age_min": 4,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Villeurbanne Médiathèques",
+  "maj_le": "2026-12-09T15:15:03.000Z"
  },
  {
   "id": "oa-39777641",
@@ -3928,6 +4027,39 @@
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Le Rize - Villeurbanne",
   "maj_le": "2026-11-12T18:30:44.000Z"
+ },
+ {
+  "id": "oa-65994648",
+  "source": "openagenda",
+  "source_id": "65994648",
+  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/doleances-la-fable-de-lecoute-9864798",
+  "titre": "Doléances, la fable de l’écoute",
+  "date": "2027-03-05",
+  "debut": "2027-03-05",
+  "fin": "2027-03-05",
+  "heure": "19:30",
+  "occurrences": [
+   {
+    "date": "2027-03-05",
+    "heure": "19:30"
+   }
+  ],
+  "lieu": {
+   "nom": "Le Rize",
+   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.759928,
+   "lng": 4.883507
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
+  "maj_le": "2026-12-09T12:30:02.000Z"
  },
  {
   "id": "oa-76184504",
