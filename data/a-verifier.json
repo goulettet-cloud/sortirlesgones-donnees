@@ -1,5 +1,32 @@
 [
  {
+  "id": "dt-08e3c557-31e5-384c-859a-b34e84c908b7",
+  "source": "datatourisme",
+  "source_id": "https://data.datatourisme.fr/13/08e3c557-31e5-384c-859a-b34e84c908b7",
+  "source_url": "http://www.montsdulyonnaistourisme.fr/",
+  "titre": "Visite audio guidée de l'aqueduc",
+  "date": "2026-12-11",
+  "debut": "2026-11-05",
+  "fin": "2026-12-31",
+  "heure": "",
+  "occurrences": [],
+  "lieu": {
+   "adresse": "11 route des Pins Office de Tourisme des Monts du Lyonnais - Bureau de Chaponost",
+   "commune": "Chaponost",
+   "cp": "69630",
+   "lat": 45.722237,
+   "lng": 4.760288
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "Event",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "DATAtourisme / Destination Monts du Lyonnais",
+  "maj_le": "2026-11-05"
+ },
+ {
   "id": "dt-116c2d21-7ff4-3116-a5f9-0be4ba576684",
   "source": "datatourisme",
   "source_id": "https://data.datatourisme.fr/13/116c2d21-7ff4-3116-a5f9-0be4ba576684",
@@ -30,33 +57,6 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "DATAtourisme / Lyon Tourisme et Congrès / ONLYLYON Tourisme",
   "maj_le": "2026-07-21"
- },
- {
-  "id": "dt-08e3c557-31e5-384c-859a-b34e84c908b7",
-  "source": "datatourisme",
-  "source_id": "https://data.datatourisme.fr/13/08e3c557-31e5-384c-859a-b34e84c908b7",
-  "source_url": "http://www.montsdulyonnaistourisme.fr/",
-  "titre": "Visite audio guidée de l'aqueduc",
-  "date": "2026-12-10",
-  "debut": "2026-11-05",
-  "fin": "2026-12-31",
-  "heure": "",
-  "occurrences": [],
-  "lieu": {
-   "adresse": "11 route des Pins Office de Tourisme des Monts du Lyonnais - Bureau de Chaponost",
-   "commune": "Chaponost",
-   "cp": "69630",
-   "lat": 45.722237,
-   "lng": 4.760288
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "Event",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte 2.0",
-  "attribution": "DATAtourisme / Destination Monts du Lyonnais",
-  "maj_le": "2026-11-05"
  },
  {
   "id": "oa-5251909",
@@ -125,120 +125,6 @@
   "maj_le": "2026-12-07T10:25:26.000Z"
  },
  {
-  "id": "oa-76184504",
-  "source": "openagenda",
-  "source_id": "76184504",
-  "source_url": "https://openagenda.com/villeurbanne/events/fassil-exposition-memoires-des-paysages",
-  "titre": "FASSIL - Exposition - Mémoires des Paysages",
-  "date": "2026-12-10",
-  "debut": "2026-12-10",
-  "fin": "2026-12-10",
-  "heure": "18:00",
-  "occurrences": [
-   {
-    "date": "2026-12-10",
-    "heure": "18:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Bibliothèque Marie Curie, Campus de la Doua",
-   "adresse": "31 Av. Jean Capelle, 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.782888,
-   "lng": 4.878494
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "Gratuit",
-  "categorie": "",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-10-23T11:07:49.000Z"
- },
- {
-  "id": "oa-24083808",
-  "source": "openagenda",
-  "source_id": "24083808",
-  "source_url": "https://openagenda.com/villeurbanne/events/atelier-theatre-3666989",
-  "titre": "Atelier théâtre",
-  "date": "2026-12-10",
-  "debut": "2026-12-10",
-  "fin": "2026-12-10",
-  "heure": "19:30",
-  "occurrences": [
-   {
-    "date": "2026-12-10",
-    "heure": "19:30"
-   },
-   {
-    "date": "2026-12-17",
-    "heure": "19:30"
-   },
-   {
-    "date": "2026-12-24",
-    "heure": "19:30"
-   },
-   {
-    "date": "2026-12-31",
-    "heure": "19:30"
-   },
-   {
-    "date": "2027-01-07",
-    "heure": "19:30"
-   },
-   {
-    "date": "2027-01-14",
-    "heure": "19:30"
-   },
-   {
-    "date": "2027-01-21",
-    "heure": "19:30"
-   },
-   {
-    "date": "2027-01-28",
-    "heure": "19:30"
-   },
-   {
-    "date": "2027-02-04",
-    "heure": "19:30"
-   },
-   {
-    "date": "2027-02-11",
-    "heure": "19:30"
-   },
-   {
-    "date": "2027-02-18",
-    "heure": "19:30"
-   },
-   {
-    "date": "2027-02-25",
-    "heure": "19:30"
-   },
-   {
-    "date": "2027-03-04",
-    "heure": "19:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison Berty-Albrecht, la maison des loisirs et des cultures",
-   "adresse": "14 place Grandclément, 69100, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.758412,
-   "lng": 4.886199
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-07T10:21:15.000Z"
- },
- {
   "id": "oa-44075470",
   "source": "openagenda",
   "source_id": "44075470",
@@ -303,6 +189,87 @@
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
   "maj_le": "2026-12-06T00:30:02.000Z"
+ },
+ {
+  "id": "oa-24083808",
+  "source": "openagenda",
+  "source_id": "24083808",
+  "source_url": "https://openagenda.com/villeurbanne/events/atelier-theatre-3666989",
+  "titre": "Atelier théâtre",
+  "date": "2026-12-17",
+  "debut": "2026-12-17",
+  "fin": "2026-12-17",
+  "heure": "19:30",
+  "occurrences": [
+   {
+    "date": "2026-12-17",
+    "heure": "19:30"
+   },
+   {
+    "date": "2026-12-24",
+    "heure": "19:30"
+   },
+   {
+    "date": "2026-12-31",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-01-07",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-01-14",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-01-21",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-01-28",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-02-04",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-02-11",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-02-18",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-02-25",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-03-04",
+    "heure": "19:30"
+   },
+   {
+    "date": "2027-03-11",
+    "heure": "19:30"
+   }
+  ],
+  "lieu": {
+   "nom": "Maison Berty-Albrecht, la maison des loisirs et des cultures",
+   "adresse": "14 place Grandclément, 69100, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.758412,
+   "lng": 4.886199
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-07T10:21:15.000Z"
  },
  {
   "id": "oa-1479090",
@@ -961,7 +928,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-02T15:15:03.000Z"
+  "maj_le": "2026-12-10T09:15:10.000Z"
  },
  {
   "id": "oa-84183435",
@@ -2251,6 +2218,10 @@
    {
     "date": "2027-03-10",
     "heure": "19:30"
+   },
+   {
+    "date": "2027-03-11",
+    "heure": "19:30"
    }
   ],
   "lieu": {
@@ -2269,6 +2240,39 @@
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
   "maj_le": "2026-10-07T13:57:02.000Z"
+ },
+ {
+  "id": "oa-6256021",
+  "source": "openagenda",
+  "source_id": "6256021",
+  "source_url": "https://openagenda.com/villeurbanne/events/danse-et-musique-traditionnelles-ballet-de-thailande-miscellany-of-khon",
+  "titre": "[danse et musique traditionnelles] BALLET DE THAÏLANDE – MISCELLANY OF KHON",
+  "date": "2027-03-11",
+  "debut": "2027-03-11",
+  "fin": "2027-03-11",
+  "heure": "19:19",
+  "occurrences": [
+   {
+    "date": "2027-03-11",
+    "heure": "19:19"
+   }
+  ],
+  "lieu": {
+   "nom": "Théâtre Astrée - Université Lyon 1",
+   "adresse": "6 avenue Gaston Berger, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.783357,
+   "lng": 4.870438
+  },
+  "age_min": 10,
+  "age_max": 99,
+  "prix": "Gratuit",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-08T07:30:07.000Z"
  },
  {
   "id": "oa-44075470",
@@ -2731,7 +2735,7 @@
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-02T15:15:04.000Z"
+  "maj_le": "2026-12-10T09:15:11.000Z"
  },
  {
   "id": "oa-59851452",
@@ -4062,39 +4066,6 @@
   "maj_le": "2026-12-09T12:30:02.000Z"
  },
  {
-  "id": "oa-76184504",
-  "source": "openagenda",
-  "source_id": "76184504",
-  "source_url": "https://openagenda.com/villeurbanne2022/events/fassil-exposition-memoires-des-paysages",
-  "titre": "FASSIL - Exposition - Mémoires des Paysages",
-  "date": "2026-12-10",
-  "debut": "2026-12-10",
-  "fin": "2026-12-10",
-  "heure": "18:00",
-  "occurrences": [
-   {
-    "date": "2026-12-10",
-    "heure": "18:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Bibliothèque Marie Curie, Campus de la Doua",
-   "adresse": "31 Av. Jean Capelle, 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.782888,
-   "lng": 4.878494
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "Gratuit",
-  "categorie": "",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Villeurbanne - Agenda culturel",
-  "maj_le": "2026-10-23T11:07:48.000Z"
- },
- {
   "id": "oa-22945129",
   "source": "openagenda",
   "source_id": "22945129",
@@ -4347,5 +4318,38 @@
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Villeurbanne - Agenda culturel",
   "maj_le": "2026-12-08T07:30:17.000Z"
+ },
+ {
+  "id": "oa-6256021",
+  "source": "openagenda",
+  "source_id": "6256021",
+  "source_url": "https://openagenda.com/villeurbanne2022/events/danse-et-musique-traditionnelles-ballet-de-thailande-miscellany-of-khon",
+  "titre": "[danse et musique traditionnelles] BALLET DE THAÏLANDE – MISCELLANY OF KHON",
+  "date": "2027-03-11",
+  "debut": "2027-03-11",
+  "fin": "2027-03-11",
+  "heure": "19:19",
+  "occurrences": [
+   {
+    "date": "2027-03-11",
+    "heure": "19:19"
+   }
+  ],
+  "lieu": {
+   "nom": "Théâtre Astrée - Université Lyon 1",
+   "adresse": "6 avenue Gaston Berger, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.783357,
+   "lng": 4.870438
+  },
+  "age_min": 10,
+  "age_max": 99,
+  "prix": "Gratuit",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Villeurbanne - Agenda culturel",
+  "maj_le": "2026-12-08T07:30:06.000Z"
  }
 ]

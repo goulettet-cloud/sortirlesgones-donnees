@@ -5,7 +5,7 @@
   "source_id": "https://data.datatourisme.fr/13/fac76d39-8571-3f15-8a74-cad029b71e65",
   "source_url": "https://www.labiennaledelyon.com/",
   "titre": "Biennale d'Art Contemporain de Lyon",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "debut": "2026-09-19",
   "fin": "2026-12-13",
   "heure": "",
@@ -27,119 +27,16 @@
   "maj_le": "2026-10-12"
  },
  {
-  "id": "oa-16264260",
-  "source": "openagenda",
-  "source_id": "16264260",
-  "source_url": "https://openagenda.com/villeurbanne/events/sweet-books-1-3393363",
-  "titre": "Sweet Books (1)",
-  "date": "2026-12-10",
-  "debut": "2026-12-10",
-  "fin": "2026-12-10",
-  "heure": "09:45",
-  "occurrences": [
-   {
-    "date": "2026-12-10",
-    "heure": "09:45"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
- },
- {
-  "id": "oa-84174633",
-  "source": "openagenda",
-  "source_id": "84174633",
-  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/sweet-books-8267973",
-  "titre": "sweet books",
-  "date": "2026-12-10",
-  "debut": "2026-12-10",
-  "fin": "2026-12-10",
-  "heure": "09:45",
-  "occurrences": [
-   {
-    "date": "2026-12-10",
-    "heure": "09:45"
-   }
-  ],
-  "lieu": {
-   "nom": "Le Rize",
-   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759928,
-   "lng": 4.883507
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-12-02T18:30:05.000Z"
- },
- {
-  "id": "oa-88754291",
-  "source": "openagenda",
-  "source_id": "88754291",
-  "source_url": "https://openagenda.com/villeurbanne/events/sweet-books-2-2282871",
-  "titre": "Sweet Books (2)",
-  "date": "2026-12-10",
-  "debut": "2026-12-10",
-  "fin": "2026-12-10",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2026-12-10",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
- },
- {
   "id": "oa-89400639",
   "source": "openagenda",
   "source_id": "89400639",
   "source_url": "https://openagenda.com/villeurbanne/events/grand-concours-dhistoires-courtes-grains-de-sel-fete-du-livre-jeunesse-4665690",
   "titre": "Grand concours d'histoires courtes Grains de Sel [Fête du livre jeunesse]",
-  "date": "2026-12-10",
-  "debut": "2026-12-10",
-  "fin": "2026-12-10",
+  "date": "2026-12-11",
+  "debut": "2026-12-11",
+  "fin": "2026-12-11",
   "heure": "11:00",
   "occurrences": [
-   {
-    "date": "2026-12-10",
-    "heure": "11:00"
-   },
    {
     "date": "2026-12-11",
     "heure": "11:00"
@@ -375,6 +272,10 @@
    {
     "date": "2027-02-17",
     "heure": "11:00"
+   },
+   {
+    "date": "2027-02-18",
+    "heure": "11:00"
    }
   ],
   "lieu": {
@@ -400,15 +301,11 @@
   "source_id": "23461352",
   "source_url": "https://openagenda.com/villeurbanne/events/rocknroll-guerilla-fanxoa-berurier-noir-5230150",
   "titre": "Rock'n'roll Guérilla. FanXoa (Bérurier Noir)",
-  "date": "2026-12-10",
-  "debut": "2026-12-10",
-  "fin": "2026-12-10",
+  "date": "2026-12-11",
+  "debut": "2026-12-11",
+  "fin": "2026-12-11",
   "heure": "11:00",
   "occurrences": [
-   {
-    "date": "2026-12-10",
-    "heure": "11:00"
-   },
    {
     "date": "2026-12-11",
     "heure": "11:00"
@@ -441,15 +338,11 @@
   "source_id": "96767915",
   "source_url": "https://openagenda.com/villeurbanne/events/boutique-de-noel-a-latelier-tolstoi",
   "titre": "Boutique de Noël à l'Atelier Tolstoï",
-  "date": "2026-12-10",
-  "debut": "2026-12-10",
-  "fin": "2026-12-10",
+  "date": "2026-12-11",
+  "debut": "2026-12-11",
+  "fin": "2026-12-11",
   "heure": "11:00",
   "occurrences": [
-   {
-    "date": "2026-12-10",
-    "heure": "11:00"
-   },
    {
     "date": "2026-12-11",
     "heure": "11:00"
@@ -510,15 +403,11 @@
   "source_id": "62345326",
   "source_url": "https://openagenda.com/villeurbanne/events/jeune-creation-internationale-18e-biennale-de-lyon-art-contemporain",
   "titre": "Jeune création internationale - 18e Biennale de Lyon art contemporain",
-  "date": "2026-12-10",
-  "debut": "2026-12-10",
-  "fin": "2026-12-10",
+  "date": "2026-12-11",
+  "debut": "2026-12-11",
+  "fin": "2026-12-11",
   "heure": "14:00",
   "occurrences": [
-   {
-    "date": "2026-12-10",
-    "heure": "14:00"
-   },
    {
     "date": "2026-12-11",
     "heure": "14:00"
@@ -554,7 +443,7 @@
   "source": "openagenda",
   "source_id": "93607584",
   "source_url": "https://openagenda.com/villeurbanne/events/play-time-la-soiree-jeux-des-12-17-ans-soiree-loup-garou-1011814",
-  "titre": "Play Time, la soirée jeux des 12-17 ans : Soirée Loup-Garou",
+  "titre": "[ANNULÉ] Play Time, la soirée jeux des 12-17 ans : Soirée Loup-Garou",
   "date": "2026-12-11",
   "debut": "2026-12-11",
   "fin": "2026-12-11",
@@ -575,12 +464,12 @@
   },
   "age_min": 12,
   "age_max": 17,
-  "prix": "Gratuit",
+  "prix": "",
   "categorie": "",
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-10-07T14:31:53.000Z"
+  "maj_le": "2026-12-10T16:19:59.463Z"
  },
  {
   "id": "oa-22781250",
@@ -1068,10 +957,10 @@
   "maj_le": "2026-09-25T08:23:32.000Z"
  },
  {
-  "id": "oa-76233922",
+  "id": "oa-26164195",
   "source": "openagenda",
-  "source_id": "76233922",
-  "source_url": "https://openagenda.com/villeurbanne/events/bouquins-calins-2422424",
+  "source_id": "26164195",
+  "source_url": "https://openagenda.com/villeurbanne/events/bouquins-calins-5264850",
   "titre": "Bouquins câlins",
   "date": "2026-12-16",
   "debut": "2026-12-16",
@@ -1098,7 +987,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-26T09:15:07.000Z"
+  "maj_le": "2026-12-10T09:15:05.000Z"
  },
  {
   "id": "oa-31209881",
@@ -3431,6 +3320,10 @@
    },
    {
     "date": "2027-03-10",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-03-11",
     "heure": "11:00"
    }
   ],
