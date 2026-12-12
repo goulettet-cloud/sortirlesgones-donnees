@@ -5,7 +5,7 @@
   "source_id": "https://data.datatourisme.fr/13/fac76d39-8571-3f15-8a74-cad029b71e65",
   "source_url": "https://www.labiennaledelyon.com/",
   "titre": "Biennale d'Art Contemporain de Lyon",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "debut": "2026-09-19",
   "fin": "2026-12-13",
   "heure": "",
@@ -32,15 +32,11 @@
   "source_id": "89400639",
   "source_url": "https://openagenda.com/villeurbanne/events/grand-concours-dhistoires-courtes-grains-de-sel-fete-du-livre-jeunesse-4665690",
   "titre": "Grand concours d'histoires courtes Grains de Sel [Fête du livre jeunesse]",
-  "date": "2026-12-11",
-  "debut": "2026-12-11",
-  "fin": "2026-12-11",
-  "heure": "11:00",
+  "date": "2026-12-12",
+  "debut": "2026-12-12",
+  "fin": "2026-12-12",
+  "heure": "10:00",
   "occurrences": [
-   {
-    "date": "2026-12-11",
-    "heure": "11:00"
-   },
    {
     "date": "2026-12-12",
     "heure": "10:00"
@@ -276,6 +272,10 @@
    {
     "date": "2027-02-18",
     "heure": "11:00"
+   },
+   {
+    "date": "2027-02-19",
+    "heure": "11:00"
    }
   ],
   "lieu": {
@@ -301,15 +301,11 @@
   "source_id": "23461352",
   "source_url": "https://openagenda.com/villeurbanne/events/rocknroll-guerilla-fanxoa-berurier-noir-5230150",
   "titre": "Rock'n'roll Guérilla. FanXoa (Bérurier Noir)",
-  "date": "2026-12-11",
-  "debut": "2026-12-11",
-  "fin": "2026-12-11",
-  "heure": "11:00",
+  "date": "2026-12-12",
+  "debut": "2026-12-12",
+  "fin": "2026-12-12",
+  "heure": "10:00",
   "occurrences": [
-   {
-    "date": "2026-12-11",
-    "heure": "11:00"
-   },
    {
     "date": "2026-12-12",
     "heure": "10:00"
@@ -331,145 +327,6 @@
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
   "maj_le": "2026-11-19T14:15:02.000Z"
- },
- {
-  "id": "oa-96767915",
-  "source": "openagenda",
-  "source_id": "96767915",
-  "source_url": "https://openagenda.com/villeurbanne/events/boutique-de-noel-a-latelier-tolstoi",
-  "titre": "Boutique de Noël à l'Atelier Tolstoï",
-  "date": "2026-12-11",
-  "debut": "2026-12-11",
-  "fin": "2026-12-11",
-  "heure": "11:00",
-  "occurrences": [
-   {
-    "date": "2026-12-11",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-12",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-13",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-16",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-17",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-18",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-19",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-20",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-23",
-    "heure": "11:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Atelier Tolstoï",
-   "adresse": "137 cours tolstoï",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.760918,
-   "lng": 4.885099
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-24T08:06:29.000Z"
- },
- {
-  "id": "oa-62345326",
-  "source": "openagenda",
-  "source_id": "62345326",
-  "source_url": "https://openagenda.com/villeurbanne/events/jeune-creation-internationale-18e-biennale-de-lyon-art-contemporain",
-  "titre": "Jeune création internationale - 18e Biennale de Lyon art contemporain",
-  "date": "2026-12-11",
-  "debut": "2026-12-11",
-  "fin": "2026-12-11",
-  "heure": "14:00",
-  "occurrences": [
-   {
-    "date": "2026-12-11",
-    "heure": "14:00"
-   },
-   {
-    "date": "2026-12-12",
-    "heure": "13:00"
-   },
-   {
-    "date": "2026-12-13",
-    "heure": "13:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Institut d'art contemporain (IAC)",
-   "adresse": "11, rue Docteur-Dolard à Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.762473,
-   "lng": 4.872415
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-09-16T08:19:54.000Z"
- },
- {
-  "id": "oa-93607584",
-  "source": "openagenda",
-  "source_id": "93607584",
-  "source_url": "https://openagenda.com/villeurbanne/events/play-time-la-soiree-jeux-des-12-17-ans-soiree-loup-garou-1011814",
-  "titre": "[ANNULÉ] Play Time, la soirée jeux des 12-17 ans : Soirée Loup-Garou",
-  "date": "2026-12-11",
-  "debut": "2026-12-11",
-  "fin": "2026-12-11",
-  "heure": "18:00",
-  "occurrences": [
-   {
-    "date": "2026-12-11",
-    "heure": "18:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Espace jeunes",
-   "adresse": "48 rue Paul Verlaine, 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.764036,
-   "lng": 4.880398
-  },
-  "age_min": 12,
-  "age_max": 17,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-10T16:19:59.463Z"
  },
  {
   "id": "oa-22781250",
@@ -805,6 +662,67 @@
   "maj_le": "2026-12-09T16:15:03.000Z"
  },
  {
+  "id": "oa-96767915",
+  "source": "openagenda",
+  "source_id": "96767915",
+  "source_url": "https://openagenda.com/villeurbanne/events/boutique-de-noel-a-latelier-tolstoi",
+  "titre": "Boutique de Noël à l'Atelier Tolstoï",
+  "date": "2026-12-12",
+  "debut": "2026-12-12",
+  "fin": "2026-12-12",
+  "heure": "11:00",
+  "occurrences": [
+   {
+    "date": "2026-12-12",
+    "heure": "11:00"
+   },
+   {
+    "date": "2026-12-13",
+    "heure": "11:00"
+   },
+   {
+    "date": "2026-12-16",
+    "heure": "11:00"
+   },
+   {
+    "date": "2026-12-17",
+    "heure": "11:00"
+   },
+   {
+    "date": "2026-12-18",
+    "heure": "11:00"
+   },
+   {
+    "date": "2026-12-19",
+    "heure": "11:00"
+   },
+   {
+    "date": "2026-12-20",
+    "heure": "11:00"
+   },
+   {
+    "date": "2026-12-23",
+    "heure": "11:00"
+   }
+  ],
+  "lieu": {
+   "nom": "Atelier Tolstoï",
+   "adresse": "137 cours tolstoï",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.760918,
+   "lng": 4.885099
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "publie",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-11-24T08:06:29.000Z"
+ },
+ {
   "id": "oa-1198076",
   "source": "openagenda",
   "source_id": "1198076",
@@ -840,6 +758,43 @@
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
   "maj_le": "2026-12-09T16:15:03.000Z"
+ },
+ {
+  "id": "oa-62345326",
+  "source": "openagenda",
+  "source_id": "62345326",
+  "source_url": "https://openagenda.com/villeurbanne/events/jeune-creation-internationale-18e-biennale-de-lyon-art-contemporain",
+  "titre": "Jeune création internationale - 18e Biennale de Lyon art contemporain",
+  "date": "2026-12-12",
+  "debut": "2026-12-12",
+  "fin": "2026-12-12",
+  "heure": "13:00",
+  "occurrences": [
+   {
+    "date": "2026-12-12",
+    "heure": "13:00"
+   },
+   {
+    "date": "2026-12-13",
+    "heure": "13:00"
+   }
+  ],
+  "lieu": {
+   "nom": "Institut d'art contemporain (IAC)",
+   "adresse": "11, rue Docteur-Dolard à Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.762473,
+   "lng": 4.872415
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "publie",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-09-16T08:19:54.000Z"
  },
  {
   "id": "oa-57061594",
@@ -1603,6 +1558,10 @@
    },
    {
     "date": "2027-02-12",
+    "heure": "17:00"
+   },
+   {
+    "date": "2027-03-12",
     "heure": "17:00"
    }
   ],
@@ -2615,7 +2574,7 @@
   "statut": "publie",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-19T14:15:02.000Z"
+  "maj_le": "2026-12-11T16:15:04.000Z"
  },
  {
   "id": "oa-11520943",
@@ -3324,6 +3283,10 @@
    },
    {
     "date": "2027-03-11",
+    "heure": "11:00"
+   },
+   {
+    "date": "2027-03-12",
     "heure": "11:00"
    }
   ],
