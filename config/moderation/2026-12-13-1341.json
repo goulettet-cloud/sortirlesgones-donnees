@@ -1,0 +1,36 @@
+{
+ "_note": "Atelier de curation, 13/12/2026 13:41:31",
+ "agenda": [
+  {
+   "id": "cur-au-lit-noel",
+   "creneau": "2026-W52-mer",
+   "tranches": [
+    "0-3",
+    "4-6"
+   ]
+  },
+  {
+   "id": "cur-completement-fondus",
+   "creneau": "2026-W52-mer",
+   "tranches": [
+    "4-6"
+   ]
+  },
+  {
+   "id": "cur-guignol-lutins",
+   "creneau": "2026-W52-mer",
+   "tranches": [
+    "0-3"
+   ]
+  },
+  {
+   "id": "cur-animal-culte",
+   "creneau": "2026-W52-mer",
+   "tranches": [
+    "0-3",
+    "4-6",
+    "7-9"
+   ]
+  }
+ ]
+}
