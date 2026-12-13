@@ -7,7 +7,7 @@
    "titre": "Djogo — ateliers cuisine, fabrication et art",
    "categorie": "arts",
    "discipline": "ateliers créatifs",
-   "description_courte": "Ateliers manuels de 1h30, sans écran : cuisine, fabrication (bois, cuir, béton…) et art. L'enfant repart avec sa création. Thèmes renouvelés tous les deux mois.",
+   "description_courte": "Ateliers manuels de 1h30, sans écran : cuisine (cookie géant, chocolat), fabrication (bois, cuir, béton, bijoux) et art (dorure). L'enfant repart avec sa création ; programme renouvelé tous les deux mois.",
    "organisateur": {
     "nom": "Djogo",
     "type": "prive",
@@ -30,7 +30,7 @@
     "age_min_mois": 36,
     "age_max_mois": 168,
     "parent_present": true,
-    "note": "Adulte obligatoire jusqu'à 6 ans (6 ou 7 ans selon l'atelier) ; un adulte pour 3 enfants maximum. Coin jeux pour les moins de 3 ans.",
+    "note": "Adulte obligatoire jusqu'à 6 ans inclus ; seul dès 6 ou 7 ans selon l'atelier ; un adulte pour 3 enfants maximum. Les parents peuvent aussi fabriquer (option « parent participant »). Coin jeux pour les moins de 3 ans.",
     "niveau": "decouverte"
    },
    "creneaux": [
@@ -58,7 +58,7 @@
     "montant_min": 29.9,
     "montant_max": 29.9,
     "periodicite": "seance",
-    "note": "Création incluse · adulte accompagnant 10 €"
+    "note": "Enfant 29,90 €, création incluse · adulte accompagnant 10 € · parent participant au tarif atelier · bons cadeaux, abonnements et packs d'ateliers"
    },
    "inscription": {
     "statut": "ouverte",
@@ -71,6 +71,12 @@
      {
       "nom": "Site officiel Djogo",
       "url": "https://www.djogo.fr/",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     },
+     {
+      "nom": "Site officiel Djogo — page Ateliers et FAQ",
+      "url": "https://www.djogo.fr/faq",
       "licence": "Faits relevés",
       "date_recuperation": "2026-12-13"
      },
@@ -88,8 +94,17 @@
      }
     ],
     "derniere_verification": "2026-12-13",
-    "a_verifier": "Coordonnées GPS ; horaires des séances ; ouverture 25 déc. et 1er janv."
-   }
+    "a_verifier": "Heures de début des séances (non publiées, visibles seulement dans l'outil de réservation) ; ouverture les 25 déc. et 1er janv. ; moyens de paiement et aides (chèques vacances, Pass Culture…) ; coordonnées GPS exactes"
+   },
+   "ateliers_en_cours": [
+    "bijouterie",
+    "pâtisserie (cookie géant)",
+    "dorure",
+    "chocolat",
+    "béton",
+    "maroquinerie (porte-monnaie)",
+    "bois (dominos)"
+   ]
   },
   "act-mhapik01": {
    "origine": "saisie",
