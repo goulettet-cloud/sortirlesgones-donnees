@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atelier de curation</title>
+<meta name="claude:search" content="Atelier de curation de Sortir les gones : trois écrans pour trier les cartes de l'agenda par créneau et tranche d'âge, compléter et vérifier les fiches du catalogue d'activités, et créer des cartes à la main. Outil d'administration noir et jaune, façon back-office éditorial, qui enregistre ses choix dans le dépôt GitHub des données.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#111,#f3f3f3);--mute:light-dark(#555,#b5b5b5);--line:light-dark(#ddd,#333);--card:light-dark(#fafafa,#1b1b1b);--y:#FFD400;--yk:light-dark(#fff4b0,#3a3200);--red:light-dark(#c62828,#ff7b6b);--ok:light-dark(#1b6e3a,#7fd8a0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip;padding-bottom:90px}
+h1,h2,h3{font-family:Fredoka,system-ui,sans-serif;line-height:1.1;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:2px solid var(--ink);background:var(--bg);border-radius:999px;padding:8px 16px;min-height:44px;font-weight:700}
+button.y{background:var(--y);color:#111;border-color:#111}button.k{background:#111;color:var(--y);border-color:#111}
+button:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px;box-shadow:0 0 0 5px #111}
+input,select,textarea{font-size:16px;border:2px solid var(--line);border-radius:10px;padding:9px 11px;background:var(--bg);min-height:44px;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--ink)}
+a{color:inherit}.mute{color:var(--mute)}.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:#111;color:#fff}
+.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-block:14px}
+.logo{display:flex;align-items:center;gap:10px;margin-right:auto}
+.logo b{font:700 22px/1 Fredoka,sans-serif}.logo span{color:var(--y);font:600 22px/1 Fredoka,sans-serif}
+.src{font-size:14px;color:#cfcfcf;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.src button{border-color:#fff;background:#111;color:#fff;min-height:38px;padding:5px 12px;font-size:14px}
+nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:0}
+nav a{flex:none;text-decoration:none;color:#fff;font:600 17px/1 Fredoka,sans-serif;padding:14px 18px 16px;border-radius:14px 14px 0 0}
+nav a[aria-current=page]{background:var(--y);color:#111}
+nav a small{display:inline-block;margin-left:6px;background:#fff2;border-radius:999px;padding:2px 8px;font:700 13px/1.3 "Atkinson Hyperlegible",sans-serif}
+nav a[aria-current=page] small{background:#1112}
+.band{background:var(--y);color:#111;padding:18px 0 20px}
+.band h1{font-size:clamp(28px,5vw,44px);margin-bottom:4px}
+.band p{margin:0;max-width:70ch}
+</style>
+<header>
+ <div class="wrap top">
+  <div class="logo"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#FFD400"/><path d="M8 30V18l6-5 6 5v12M20 30V12l6-4 6 4v18M14 30v-6h0M26 30v-5" stroke="#111" stroke-width="3" fill="none" stroke-linejoin="round"/></svg><b>Sortir les gones</b><span>atelier</span></div>
+  <div class="src"><span id="srcInfo">Chargement des données…</span><button id="btnRefresh" hidden>Actualiser depuis GitHub</button></div>
+ </div>
+ <nav class="wrap" aria-label="Écrans">
+  <a href="#tri" data-v="tri">Trier l'agenda <small id="nTri"></small></a>
+  <a href="#fiches" data-v="fiches">Compléter les fiches <small id="nFiches"></small></a>
+  <a href="#creer" data-v="creer">Créer une carte</a>
+ </nav>
+</header>
+<div class="band"><div class="wrap"><h1 id="vTitle">Trier l'agenda</h1><p id="vSub"></p></div></div>
+
+<style>
+main{padding-top:18px}
+.view[hidden]{display:none}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.seg{display:inline-flex;border:2px solid var(--ink);border-radius:999px;overflow:hidden}
+.seg button{border:0;border-radius:0;min-height:40px}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.weeks{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 12px;margin-bottom:8px}
+.wk{flex:none;scroll-snap-align:start;border:2px solid var(--line);border-radius:18px;padding:10px;width:min(440px,88vw)}
+.wk h3{font-size:16px;margin:0 0 8px 4px}.wk h3 small{font:400 13px "Atkinson Hyperlegible",sans-serif;color:var(--mute)}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.tile{border-radius:14px;padding:8px 9px;text-align:left;font-weight:400;display:flex;flex-direction:column;gap:3px;min-height:96px;border:2px solid var(--ink)}
+.tile b{font:600 16px/1.1 Fredoka,sans-serif}.tile .d{font-size:12px;color:var(--mute);line-height:1.25}
+.tile .n{display:flex;gap:3px;margin-top:auto}.tile .n i{font:700 12px/1 "Atkinson Hyperlegible",sans-serif;font-style:normal;border-radius:6px;padding:3px 4px;background:var(--line)}
+.tile .n i.ok{background:var(--y);color:#111}.tile .n i.over{background:var(--red);color:#fff}
+.tile[aria-pressed=true]{background:#111;color:#fff;border-color:#111}.tile[aria-pressed=true] .n i:not(.ok):not(.over){background:#444;color:#fff}.tile[aria-pressed=true] .d{color:#ddd}
+.meters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:4px 0 18px}
+.meter{border:2px solid var(--ink);border-radius:14px;padding:10px 12px}
+.meter b{font:700 26px/1 Fredoka,sans-serif}.meter span{font-size:14px}
+.meter i{display:block;height:8px;border-radius:4px;background:var(--line);margin-top:8px;overflow:hidden}
+.meter i u{display:block;height:100%;background:var(--y)}
+.meter.over{border-color:var(--red)}.meter.over i u{background:var(--red)}.meter.ok{background:var(--yk)}
+@media(max-width:600px){.meters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.filters input{max-width:280px}.filters select{width:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.ev{border:2px solid var(--line);border-radius:16px;padding:14px;background:var(--card);display:flex;flex-direction:column;gap:8px}
+.ev.kept{border-color:#111;background:var(--yk)}.ev.out{opacity:.55}
+.ev h3{font-size:19px}.ev .meta{font-size:14px;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;font-weight:700;border-radius:999px;padding:2px 9px;background:var(--line)}
+.tag.av{background:#ffe0dc;color:#7a1408}.tag.cur{background:#111;color:var(--y)}.tag.ok{background:#d8f3e2;color:#0d4a25}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:40px;padding:6px 12px;border-width:2px;font-size:15px}
+.chip[aria-pressed=true]{background:#111;color:var(--y);border-color:#111}
+.chip.sug{border-style:dashed}
+.acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:auto}
+.acts button{min-height:40px;padding:6px 14px;font-size:15px}
+.empty{padding:30px;border:2px dashed var(--line);border-radius:16px;text-align:center;color:var(--mute)}
+</style>
+<main class="wrap">
+<section class="view" id="v-tri">
+ <div class="weeks scroll" id="weeks" role="group" aria-label="Semaines et créneaux"></div>
+ <div class="bar"><h2 id="wLabel" style="font-size:24px"></h2><span class="mute" id="wDates"></span></div>
+ <div class="meters" id="meters"></div>
+ <div class="filters">
+  <input id="tQ" type="search" placeholder="Chercher un titre, un lieu…" aria-label="Chercher">
+  <select id="tSrc" aria-label="Origine"><option value="">Toutes les cartes</option><option value="sel">Déjà dans l'agenda</option><option value="pub">Publiées</option><option value="av">À vérifier</option><option value="cur">Saisies à la main</option><option value="out">Écartées</option></select>
+  <select id="tAge" aria-label="Tranche"><option value="">Tous âges</option><option>0-3</option><option>4-6</option><option>7-9</option><option>10-12</option></select>
+ </div>
+ <div class="cards" id="tCards"></div>
+</section>
+
+<style>
+.split{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:900px){.split{grid-template-columns:minmax(0,1fr)}.split.open .list{display:none}.split:not(.open) .ed{display:none}}
+.list{border:2px solid var(--line);border-radius:16px;overflow:hidden}
+.list .filters{padding:12px;margin:0;border-bottom:2px solid var(--line)}.list .filters input{max-width:none}
+.rows{max-height:72vh;overflow:auto}
+.row{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:12px 14px;background:none;font-weight:400}
+.row[aria-current=true]{background:var(--yk);box-shadow:inset 6px 0 0 #111}
+.row b{display:block;font-size:16px}.row .meta{font-size:13px;color:var(--mute);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.prog{display:inline-block;width:60px;height:7px;border-radius:4px;background:var(--line);overflow:hidden;vertical-align:middle}.prog u{display:block;height:100%;background:var(--ink)}
+.ed{border:2px solid var(--ink);border-radius:18px;padding:18px}
+.edHead{display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap;margin-bottom:14px}
+.edHead h2{font-size:26px;margin-right:auto}
+.ticket{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:#111;border:2px solid #111;border-radius:14px;overflow:hidden;margin-bottom:18px}
+.ticket div{background:var(--y);color:#111;padding:9px 11px;font-size:14px}
+.ticket div b{display:block;font:600 13px/1.2 Fredoka,sans-serif;text-transform:none;opacity:.75}
+.ticket div.miss{background:#fff4b0;font-style:italic}
+@media(max-width:600px){.ticket{grid-template-columns:repeat(2,minmax(0,1fr))}}
+fieldset{border:0;border-top:2px solid var(--line);margin:0;padding:14px 0 6px}
+legend{font:600 19px/1 Fredoka,sans-serif;padding-right:10px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:700}
+label.full{grid-column:1/-1}label .h{font-weight:400;color:var(--mute);font-size:13px}
+label.ck{flex-direction:row;align-items:center;gap:10px;font-weight:400;font-size:15px;min-height:44px}
+label.ck input{width:22px;height:22px;min-height:0}
+.req::after{content:" *";color:var(--red)}
+.miss input,.miss select{border-color:var(--red)}
+.slots{display:flex;flex-direction:column;gap:8px}
+.slot{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr) 44px;gap:8px}
+.slot button{padding:0}
+.checks{display:flex;flex-wrap:wrap;gap:4px 18px}
+.edFoot{display:flex;gap:10px;flex-wrap:wrap;align-items:center;border-top:2px solid var(--ink);padding-top:14px;margin-top:10px}
+.note{font-size:14px;color:var(--mute)}
+</style>
+<section class="view" id="v-fiches" hidden>
+ <div class="split" id="fSplit">
+  <div class="list">
+   <div class="filters">
+    <input id="fQ" type="search" placeholder="Chercher un lieu, une commune…" aria-label="Chercher">
+    <select id="fEtat" aria-label="État"><option value="todo">À compléter</option><option value="verifie">Vérifiées</option><option value="">Toutes</option><option value="retire">Retirées</option></select>
+    <select id="fCat" aria-label="Catégorie"><option value="">Toutes catégories</option></select>
+   </div>
+   <div class="rows" id="fRows"></div>
+  </div>
+  <div class="ed" id="fEd"></div>
+ </div>
+</section>
+
+<section class="view" id="v-creer" hidden>
+ <div class="bar"><div class="seg" role="group" aria-label="Type de carte"><button data-k="ev" aria-pressed="true">Un événement (agenda)</button><button data-k="act" aria-pressed="false">Une activité régulière</button></div></div>
+ <div id="cBody"></div>
+</section>
+</main>
+
+<style>
+.pending{position:fixed;left:0;right:0;bottom:0;background:#111;color:#fff;z-index:5;transform:translateY(110%);transition:transform .2s}
+.pending.on{transform:none}
+.pending .wrap{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding-block:12px}
+.pending p{margin:0 auto 0 0}.pending b{color:var(--y)}
+.pending button{border-color:#fff;background:#111;color:#fff}.pending button.y{background:var(--y);color:#111;border-color:var(--y)}
+dialog{border:3px solid #111;border-radius:18px;padding:0;max-width:min(760px,94vw);width:100%;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#000a}
+.dlg{padding:20px;display:flex;flex-direction:column;gap:12px;max-height:86vh;overflow:auto}
+.dlg h2{font-size:24px}
+.file{border:2px solid var(--line);border-radius:12px;padding:10px}
+.file code{font-weight:700}.file textarea{font:13px/1.4 ui-monospace,monospace;height:150px;margin-top:6px}
+.file .acts{margin-top:6px}
+.msg{padding:10px 12px;border-radius:10px;background:var(--yk);font-size:15px}
+.msg.err{background:#ffe0dc;color:#7a1408}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--y);color:#111;font-weight:700;padding:10px 16px;border-radius:999px;border:2px solid #111;z-index:9;display:none}
+</style>
+<div class="pending" id="pending"><div class="wrap"><p id="pText"></p><button id="pUndo">Tout annuler</button><button class="y" id="pSave">Enregistrer…</button></div></div>
+<dialog id="dlg"><div class="dlg" id="dlgBody"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const OWNER='goulettet-cloud',REPO='sortirlesgones-donnees',BR='main',GH='Github',LS='slg-atelier-v1';
+const TR=[['0-3',0,3],['4-6',4,6],['7-9',7,9],['10-12',10,12]];
+const CATS=[['sport','Sport'],['danse','Danse'],['musique','Musique'],['arts','Arts'],['theatre-cirque','Théâtre, cirque'],['sciences-numerique','Sciences, numérique'],['nature','Nature'],['eveil','Éveil'],['langues','Langues'],['autre','Autre']];
+const JOURS=['lundi','mardi','mercredi','jeudi','vendredi','samedi','dimanche'];
+const OBL=['titre','categorie','discipline','organisateur.nom','organisateur.type','lieu.nom','lieu.adresse','lieu.code_postal','lieu.commune','lieu.lat','lieu.lon','public.age_min_mois','public.age_max_mois','creneaux'];
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const href=u=>/^https:\/\//.test(u||'')?esc(u):'';
+const pad=n=>String(n).padStart(2,'0');
+const isoD=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const today=isoD(new Date());
+const get=(o,p)=>p.split('.').reduce((a,k)=>a==null?a:a[k],o);
+const set=(o,p,v)=>{const ks=p.split('.');let a=o;ks.slice(0,-1).forEach(k=>{if(typeof a[k]!=='object'||!a[k])a[k]={};a=a[k]});if(v===''||v==null||(Array.isArray(v)&&!v.length))delete a[ks.at(-1)];else a[ks.at(-1)]=v};
+const clone=o=>JSON.parse(JSON.stringify(o));
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40);
+const rnd=n=>Array.from(crypto.getRandomValues(new Uint8Array(n)),b=>'abcdefghijklmnopqrstuvwxyz0123456789'[b%36]).join('');
+const fdate=s=>s?new Date(s+'T12:00').toLocaleDateString('fr-FR',{weekday:'short',day:'numeric',month:'short'}):'';
+function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',2600)}
+
+/* ---------- état ---------- */
+const D={ev:[],av:[],act:[],man:[],fiches:{},mods:[],excl:[],src:''};
+let B; // état de base calculé (agenda, retires, valides, actRet)
+const blank=()=>({agenda:{},retires:[],valides:[],actRet:[],actRemis:[],fiches:{},nouveaux:[]});
+let W=blank();
+try{const s=JSON.parse(localStorage.getItem(LS));if(s&&s.agenda)W=Object.assign(blank(),s)}catch(e){}
+const persist=()=>{try{localStorage.setItem(LS,JSON.stringify(W))}catch(e){};renderPending()};
+
+function etatBase(){
+ const agenda=new Map(),retires=new Set(),valides=new Set(),actRet=new Set();
+ for(const {contenu:m} of D.mods){
+  (m.valides||[]).forEach(i=>{valides.add(i);retires.delete(i)});
+  (m.retires||[]).forEach(i=>{retires.add(i);valides.delete(i)});
+  for(const a of m.agenda||[]){if(!a||!a.id||!/^\d{4}-W\d{2}-(sem|mer|we)$/.test(a.creneau||''))continue;const k=a.id+'|'+a.creneau;(a.tranches||[]).length?agenda.set(k,a.tranches.map(String)):agenda.delete(k)}
+  (m.activites_retires||[]).forEach(i=>actRet.add(i));(m.activites_remis||[]).forEach(i=>actRet.delete(i));
+ }
+ B={agenda,retires,valides,actRet};
+}
+const hors=c=>{const n=norm(c).replace(/[^a-z]/g,'');return D.excl.some(x=>n.startsWith(x))};
+const trAgenda=(id,c)=>{const k=id+'|'+c;return k in W.agenda?W.agenda[k]:(B.agenda.get(k)||[])};
+const estRetire=id=>W.valides.includes(id)?false:W.retires.includes(id)||B.retires.has(id)&&!B.valides.has(id);
+const actRetiree=a=>W.actRemis.includes(a.id)?false:W.actRet.includes(a.id)||B.actRet.has(a.id)||hors(a.lieu&&a.lieu.commune);
+
+/* ---------- chargement ---------- */
+async function snap(f){const r=await fetch('snap/'+f);if(!r.ok)throw Error(f);return r.json()}
+function absorb(o){
+ D.ev=o.ev||[];D.av=o.av||[];D.act=o.act||[];D.man=(o.man&&o.man.evenements)||[];D.fiches=(o.fiches&&o.fiches.fiches)||{};D.mods=o.mods||[];
+ D.excl=((o.per&&o.per.communes_exclues)||[]).map(c=>norm(c).replace(/[^a-z]/g,''));
+ etatBase();renderAll();
+}
+(async()=>{
+ try{
+  const [ev,av,act,man,fiches,mods,per]=await Promise.all(['evenements','a-verifier','activites','manuels','fiches','moderation','perimetre'].map(f=>snap(f+'.json')));
+  D.src='Instantané du 13 déc. 2026';absorb({ev,av,act,man,fiches,mods,per});
+ }catch(e){$('#srcInfo').textContent='Données intégrées illisibles : actualisez depuis GitHub.'}
+ $('#srcInfo').textContent=D.src;
+})();
+
+/* ---------- connecteur GitHub ---------- */
+let mcp=null;
+(async()=>{try{mcp=await window.claude?.use('mcp')}catch(e){mcp=null}if(mcp)$('#btnRefresh').hidden=false})();
+function ghErr(e){const c=e&&e.code;return c==='server_not_connected'?'Le connecteur GitHub n\'est pas branché : claude.ai › Paramètres › Connecteurs.':c==='needs_reauth'?'Reconnectez GitHub dans claude.ai › Paramètres › Connecteurs.':c==='approval_required'||c==='not_in_manifest'?'Autorisation GitHub refusée pour cette page.':c==='blocked_by_policy'?'Cet outil GitHub n\'est pas disponible ici.':c==='response_too_large'?'Fichier trop gros pour passer par le connecteur.':(e&&e.message)||'Erreur GitHub'}
+function texts(r){const out=[];for(const b of (r&&r.content)||[]){if(b.type==='text')out.push(b.text);if(b.resource&&b.resource.text!=null)out.push(b.resource.text);if(b.type==='resource'&&b.text)out.push(b.text)}return out}
+async function lire(path){
+ let r;try{r=await mcp.callTool(GH,'get_file_contents',{owner:OWNER,repo:REPO,path,ref:'refs/heads/'+BR},{cache:false})}
+ catch(e){if(e&&e.code==='tool_error'&&/not found|404/i.test(e.message||''))return {absent:true};throw e}
+ const t=texts(r);let sha=null,data;
+ for(const s of t){const m=s.match(/SHA:\s*([0-9a-f]{40})/i);if(m)sha=m[1];
+  let x=s.replace(/^\[Resource[^\]]*\]\s*/,'').replace(/successfully downloaded[\s\S]*$/,'').trim();
+  if(data===undefined){try{data=JSON.parse(x)}catch(e){}}}
+ if(data===undefined&&r.payload&&typeof r.payload==='object')data=r.payload;
+ return {data,sha,raw:t.join('\n')};
+}
+async function ecrire(path,obj,sha,message){
+ const input={owner:OWNER,repo:REPO,path,branch:BR,message,content:JSON.stringify(obj,null,1)+'\n'};if(sha)input.sha=sha;
+ return mcp.callTool(GH,'create_or_update_file',input,{cache:false});
+}
+$('#btnRefresh').onclick=async()=>{
+ const b=$('#btnRefresh');b.disabled=true;$('#srcInfo').textContent='Lecture du dépôt GitHub…';
+ try{
+  const P=p=>lire(p).then(x=>x.data);
+  const [ev,av,act,man,fichesR,per,dir]=await Promise.all([P('data/evenements.json'),P('data/a-verifier.json'),P('data/activites.json'),P('config/evenements-manuels.json'),lire('config/fiches-activites.json'),P('config/perimetre.json'),lire('config/moderation')]);
+  const noms=[...new Set((dir.raw.match(/\d{4}-\d{2}-\d{2}-\d{4}[\w-]*\.json/g)||[]))].sort();
+  const mods=[];for(const n of noms){const x=await lire('config/moderation/'+n);if(x.data)mods.push({nom:n,contenu:x.data})}
+  if(!Array.isArray(ev)||!Array.isArray(act))throw Error('Réponse GitHub inattendue');
+  D.src='GitHub · lu le '+new Date().toLocaleString('fr-FR',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+  absorb({ev,av,act,man,fiches:fichesR.absent?{fiches:{}}:fichesR.data,mods,per});toast('Données à jour');
+ }catch(e){toast(ghErr(e))}
+ $('#srcInfo').textContent=D.src;b.disabled=false;
+};
+
+/* ---------- navigation ---------- */
+const VUES={tri:['Trier l\'agenda','Chaque semaine en trois créneaux : en semaine, mercredi, week-end. Gardez 5 à 7 idées par tranche d\'âge et par créneau.'],fiches:['Compléter les fiches','Les lieux gardés dans le catalogue : complétez les champs du modèle de fiche, vérifiez à la source, puis marquez « vérifiée ».'],creer:['Créer une carte','Un événement pour l\'agenda ou une activité régulière pour le catalogue. Faits uniquement, avec le lien officiel.']};
+function route(){const v=VUES[location.hash.slice(1)]?location.hash.slice(1):'tri';
+ for(const k in VUES)$('#v-'+k).hidden=k!==v;document.querySelectorAll('nav a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ $('#vTitle').textContent=VUES[v][0];$('#vSub').textContent=VUES[v][1];}
+addEventListener('hashchange',route);route();
+function renderAll(){renderTri();renderFiches();renderCreer();renderPending()}
+
+/* ---------- 1. Trier l'agenda ---------- */
+function isoWeek(d){const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));const day=(t.getUTCDay()+6)%7;t.setUTCDate(t.getUTCDate()-day+3);const y=t.getUTCFullYear();const j4=new Date(Date.UTC(y,0,4));return `${y}-W${pad(1+Math.round(((t-j4)/864e5-3+((j4.getUTCDay()+6)%7))/7))}`}
+function datesCreneau(c){const [,y,w,s]=c.match(/^(\d{4})-W(\d{2})-(sem|mer|we)$/);const j4=new Date(Date.UTC(+y,0,4));const l=new Date(j4);l.setUTCDate(j4.getUTCDate()-((j4.getUTCDay()+6)%7)+(+w-1)*7);const j=n=>{const d=new Date(l);d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
+ const jours=s==='sem'?[0,1,3,4]:s==='mer'?[2]:[4,5,6];return {debut:j(jours[0]),fin:j(jours.at(-1)),jours:jours.map(j)}}
+const CREN={sem:'En semaine',mer:'Mercredi',we:'Week-end'};
+const T={wk:new Date(Date.now()+14*864e5),c:'mer'};
+const cren=()=>isoWeek(T.wk)+'-'+T.c;
+const jj=s=>new Date(s+'T12:00').toLocaleDateString('fr-FR',{weekday:'short',day:'numeric'});
+function joursTxt(k,dc){return k==='sem'?dc.jours.map(jj).join(', '):k==='mer'?jj(dc.debut):`${jj(dc.jours[0])} soir → ${jj(dc.fin)}`}
+const sugTr=e=>e.age_min==null&&e.age_max==null?[]:TR.filter(([,lo,hi])=>(e.age_min??0)<=hi&&(e.age_max??12)>=lo).map(t=>t[0]);
+function pool(){const m=new Map();
+ D.ev.forEach(e=>m.set(e.id,{e,o:e.source==='curation'?'cur':'pub'}));D.av.forEach(e=>m.has(e.id)||m.set(e.id,{e,o:'av'}));
+ D.man.forEach(e=>m.has(e.id)||m.set(e.id,{e,o:'cur'}));W.nouveaux.forEach(e=>m.set(e.id,{e,o:'cur',nv:1}));
+ return [...m.values()].filter(x=>!hors(x.e.lieu&&x.e.lieu.commune));}
+function dansCreneau(e,{jours}){const oc=(e.occurrences||[]).map(o=>o.date).filter(Boolean);if(oc.length)return oc.some(d=>jours.includes(d));const a=e.debut||e.date,b=e.fin||e.date;return jours.some(d=>d>=a&&d<=b)}
+const compte=(P,c)=>{const cnt=Object.fromEntries(TR.map(t=>[t[0],0]));P.forEach(x=>trAgenda(x.e.id,c).forEach(t=>cnt[t]!=null&&cnt[t]++));return cnt};
+function renderWeeks(P){const w0=new Date();const sel=isoWeek(T.wk);let h='';
+ for(let i=0;i<7;i++){const d=new Date(+w0+i*7*864e5),w=isoWeek(d),dl=datesCreneau(w+'-sem');
+  h+=`<div class="wk"><h3>${i===0?'Cette semaine':i===1?'Semaine prochaine':'Semaine '+w.slice(-2)} <small>du ${jj(dl.debut)} au ${jj(datesCreneau(w+'-we').fin)}</small></h3><div class="tiles">${Object.keys(CREN).map(k=>{const c=w+'-'+k,dc=datesCreneau(c),n=compte(P.filter(x=>dansCreneau(x.e,dc)),c);
+   return `<button class="tile" data-w="${i}" data-c="${k}" aria-pressed="${w===sel&&k===T.c}"><b>${CREN[k]}</b><span class="d">${esc(joursTxt(k,dc))}</span><span class="n" title="Cartes gardées par tranche : 0-3, 4-6, 7-9, 10-12 ans">${TR.map(([t])=>`<i class="${n[t]>7?'over':n[t]>=5?'ok':''}">${n[t]}</i>`).join('')}</span></button>`}).join('')}</div></div>`}
+ const box=$('#weeks'),x=box.scrollLeft;box.innerHTML=h;box.scrollLeft=x;}
+function renderTri(){
+ const c=cren(),dc=datesCreneau(c),P=pool();renderWeeks(P);
+ $('#wLabel').textContent=`${CREN[T.c]} · ${joursTxt(T.c,dc)}`;
+ $('#wDates').textContent=(T.c==='sem'?'lundi, mardi, jeudi, vendredi (journée) · ':T.c==='we'?'du vendredi soir au dimanche soir · ':'')+'créneau '+c;
+ const all=P.filter(x=>dansCreneau(x.e,dc));
+ const cnt=compte(all,c);
+ $('#meters').innerHTML=TR.map(([t])=>{const n=cnt[t];return `<div class="meter ${n>7?'over':n>=5?'ok':''}"><b>${n}</b> <span>/ 5 à 7 · ${t} ans</span><i><u style="width:${Math.min(100,n/7*100)}%"></u></i></div>`}).join('');
+ const q=norm($('#tQ').value),src=$('#tSrc').value,age=$('#tAge').value;
+ let L=all.filter(x=>{const e=x.e,sel=trAgenda(e.id,c).length>0,out=estRetire(e.id);
+  if(src==='out')return out;if(out)return false;if(src==='sel'&&!sel)return false;if(src&&src!=='sel'&&x.o!==src)return false;
+  if(age&&!(trAgenda(e.id,c).includes(age)||sugTr(e).includes(age)))return false;
+  return !q||norm(e.titre+' '+(e.lieu&&(e.lieu.nom||'')+' '+e.lieu.commune)).includes(q)});
+ L.sort((a,b)=>(trAgenda(b.e.id,c).length>0)-(trAgenda(a.e.id,c).length>0)||(b.o==='cur')-(a.o==='cur')||(a.e.date||'').localeCompare(b.e.date||''));
+ $('#nTri').textContent=all.filter(x=>!estRetire(x.e.id)).length;
+ $('#tCards').innerHTML=L.length?L.map(({e,o})=>{const sel=trAgenda(e.id,c),out=estRetire(e.id),sg=sugTr(e);
+  const age=e.age_min!=null||e.age_max!=null?`${e.age_min??0}–${e.age_max??'…'} ans`:'Âge non renseigné';
+  return `<article class="ev ${sel.length?'kept':''} ${out?'out':''}" data-id="${esc(e.id)}">
+   <div class="tags"><span class="tag ${o}">${o==='av'?'À vérifier':o==='cur'?'Saisie':'Publiée'}</span>${sel.length?'<span class="tag ok">Dans l\'agenda</span>':''}${e.categorie?`<span class="tag">${esc(e.categorie)}</span>`:''}${e.revendication?`<span class="tag">${e.revendication.statut==='revendique'?'✓ Revendiqué':'Revendicable'}</span>`:''}</div>
+   <h3>${esc(e.titre)}</h3>
+   <div class="meta">${esc(e.debut&&e.fin&&e.debut!==e.fin?`Du ${fdate(e.debut)} au ${fdate(e.fin)}`:fdate(e.date))}${e.heure?' · '+esc(e.heure):''}${e.horaires?' · '+esc(e.horaires):''}</div>
+   <div class="meta">${esc([e.lieu&&e.lieu.nom,e.lieu&&e.lieu.commune].filter(Boolean).join(', '))} · ${esc(age)} · ${esc(e.prix||'Prix non renseigné')}</div>
+   ${e.a_verifier_note?`<div class="meta">⚑ ${esc(e.a_verifier_note)}</div>`:''}
+   ${out?'':`<div class="chips" role="group" aria-label="Tranches d'âge">${TR.map(([t])=>`<button class="chip ${sg.includes(t)&&!sel.length?'sug':''}" data-tr="${t}" aria-pressed="${sel.includes(t)}">${t} ans</button>`).join('')}</div>`}
+   <div class="acts">${out?'<button data-a="remettre">Remettre</button>':`<button data-a="garder" class="y" ${sg.length?'':'disabled title="Âge inconnu : choisissez les tranches"'}>Garder (âges suggérés)</button><button data-a="ecarter">Écarter</button>`}${href(e.source_url)?`<a href="${href(e.source_url)}" target="_blank" rel="noopener">Source</a>`:''}</div>
+  </article>`}).join(''):'<div class="empty">Aucune carte pour ce créneau avec ces filtres. Les événements saisis à la main apparaissent ici dès leur création.</div>';
+}
+function setTr(id,c,tr){const k=id+'|'+c,base=B.agenda.get(k)||[];const same=tr.length===base.length&&tr.every(t=>base.includes(t));if(same)delete W.agenda[k];else W.agenda[k]=TR.map(t=>t[0]).filter(t=>tr.includes(t));
+ if(tr.length){W.retires=W.retires.filter(x=>x!==id)}persist();renderTri()}
+$('#tCards').onclick=e=>{const b=e.target.closest('button');if(!b)return;const id=b.closest('[data-id]').dataset.id,c=cren();
+ if(b.dataset.tr){const cur=trAgenda(id,c);setTr(id,c,cur.includes(b.dataset.tr)?cur.filter(t=>t!==b.dataset.tr):[...cur,b.dataset.tr]);return}
+ const x=pool().find(p=>p.e.id===id);
+ if(b.dataset.a==='garder')setTr(id,c,sugTr(x.e));
+ if(b.dataset.a==='ecarter'){if(x.nv){W.nouveaux=W.nouveaux.filter(n=>n.id!==id)}else{W.retires=[...new Set([...W.retires,id])];W.valides=W.valides.filter(v=>v!==id)}Object.keys(W.agenda).concat([...B.agenda.keys()]).filter(k=>k.startsWith(id+'|')).forEach(k=>W.agenda[k]=[]);persist();renderTri();toast('Carte écartée')}
+ if(b.dataset.a==='remettre'){W.retires=W.retires.filter(v=>v!==id);if(B.retires.has(id))W.valides=[...new Set([...W.valides,id])];persist();renderTri()}
+};
+$('#weeks').onclick=e=>{const b=e.target.closest('.tile');if(!b)return;T.wk=new Date(Date.now()+b.dataset.w*7*864e5);T.c=b.dataset.c;renderTri()};
+{const b=()=>{const s=$('#weeks .tile[aria-pressed=true]');s&&s.closest('.wk').scrollIntoView({inline:'start',block:'nearest'})};setTimeout(b,400)}
+['#tQ','#tSrc','#tAge'].forEach(s=>$(s).addEventListener('input',renderTri));
+
+/* ---------- 2. Fiches ---------- */
+const CATMAP={escalade:'sport','skate-roller':'sport',piscine:'sport',equitation:'sport',golf:'sport',nautique:'sport',accrobranche:'sport',bowling:'sport',patinoire:'sport'};
+function ficheDe(a){
+ if(W.fiches[a.id])return W.fiches[a.id];if(D.fiches[a.id])return D.fiches[a.id];
+ const l=a.lieu||{};return {id:a.id,titre:a.nom,categorie:CATMAP[(a.categories||[])[0]]||'',discipline:(a.categories||[])[0]||'',
+  organisateur:{nom:a.nom,type:a.organisateur_type==='public'?'municipal':a.organisateur_type==='prive'?'prive':'',site_web:a.url||undefined},
+  lieu:{id_lieu:'lieu-'+a.id.replace(/^act-/,''),id_data_es:a.source==='data-es'?a.source_id:undefined,nom:a.nom,adresse:l.adresse,code_postal:l.cp,commune:l.commune,lat:l.lat,lon:l.lng},
+  provenance:{statut:'brouillon',sources:[{nom:a.attribution||a.source,url:a.url||'',licence:a.licence||'',date_recuperation:a.ajoute_le||''}]},_auto:1};
+}
+const fait=(f,p)=>p==='creneaux'?(f.creneaux||[]).some(s=>s.jour&&s.debut&&s.fin):get(f,p)!==undefined&&get(f,p)!=='';
+const score=f=>OBL.filter(p=>fait(f,p)).length;
+function cartesFiches(){const l=D.act.map(a=>({a,f:ficheDe(a)}));
+ const ids=new Set(D.act.map(a=>a.id));for(const src of [D.fiches,W.fiches])for(const id in src)if(!ids.has(id)){ids.add(id);const f=W.fiches[id]||D.fiches[id];l.push({a:{id,nom:f.titre,categories:[f.discipline||f.categorie],lieu:{commune:get(f,'lieu.commune')},nv:1},f})}
+ return l}
+let FSEL=null;
+function renderFiches(noEd){
+ const L=cartesFiches();const cats=[...new Set(L.flatMap(x=>x.a.categories||[]))].filter(Boolean).sort();
+ const fc=$('#fCat');if(fc.options.length-1!==cats.length)fc.innerHTML='<option value="">Toutes catégories</option>'+cats.map(c=>`<option>${esc(c)}</option>`).join('');
+ const q=norm($('#fQ').value),et=$('#fEtat').value,cat=fc.value;
+ const R=L.filter(({a,f})=>{const r=actRetiree(a),st=get(f,'provenance.statut')||'brouillon';
+  if(et==='retire')return r;if(r)return false;if(et==='todo'&&st!=='brouillon')return false;if(et==='verifie'&&st==='brouillon')return false;
+  if(cat&&!(a.categories||[]).includes(cat))return false;return !q||norm(a.nom+' '+(a.lieu&&a.lieu.commune)).includes(q)});
+ R.sort((x,y)=>(y.a.nv?1:0)-(x.a.nv?1:0)||(W.fiches[y.a.id]?1:0)-(W.fiches[x.a.id]?1:0)||x.a.nom.localeCompare(y.a.nom,'fr'));
+ $('#nFiches').textContent=L.filter(({a,f})=>!actRetiree(a)&&(get(f,'provenance.statut')||'brouillon')==='brouillon').length;
+ $('#fRows').innerHTML=R.length?R.map(({a,f})=>{const s=score(f);return `<button class="row" data-id="${esc(a.id)}" aria-current="${a.id===FSEL}"><b>${esc(f.titre||a.nom)}</b><span class="meta"><span>${esc((a.categories||[])[0]||'')}</span><span>${esc(a.lieu&&a.lieu.commune||'')}</span><span class="prog" title="${s}/${OBL.length} champs obligatoires"><u style="width:${s/OBL.length*100}%"></u></span>${s}/${OBL.length}${W.fiches[a.id]?' · <strong>modifiée</strong>':''}${get(f,'provenance.statut')&&get(f,'provenance.statut')!=='brouillon'?' · ✓ '+esc(get(f,'provenance.statut')):''}</span></button>`}).join(''):'<div class="empty">Rien ici avec ces filtres.</div>';
+ if(FSEL&&!L.some(x=>x.a.id===FSEL))FSEL=null;
+ if(!noEd)renderEditeur($('#fEd'),FSEL?L.find(x=>x.a.id===FSEL):null,'fiche');
+}
+$('#fRows').onclick=e=>{const b=e.target.closest('.row');if(!b)return;FSEL=b.dataset.id;$('#fSplit').classList.add('open');renderFiches();$('#fEd').scrollIntoView({block:'start'})};
+['#fQ','#fEtat','#fCat'].forEach(s=>$(s).addEventListener('input',renderFiches));
+
+/* champs du modèle de fiche */
+const F=(p,l,t,o={})=>({p,l,t,...o});
+const SECTIONS=[
+ ['Identité',[F('titre','Titre','text',{full:1,ph:'Judo éveil 4-6 ans'}),F('categorie','Catégorie','select',{opts:CATS}),F('discipline','Discipline','text',{ph:'judo'}),F('description_courte','Description courte','textarea',{full:1,max:200,h:'200 caractères max, rédigée par nous ou fournie par le club, jamais copiée'})]],
+ ['Organisateur',[F('organisateur.nom','Nom officiel','text'),F('organisateur.type','Type','select',{opts:[['association','Association'],['municipal','Municipal'],['mjc-centre-social','MJC, centre social'],['prive','Privé'],['autre','Autre']]}),F('organisateur.rna','N° RNA','text',{ph:'W123456789'}),F('organisateur.siret','SIRET','text'),F('organisateur.site_web','Site web','url'),F('organisateur.telephone','Téléphone du club','tel',{h:'Numéro professionnel uniquement'}),F('organisateur.email','E-mail générique du club','email',{full:1,h:'Pas l\'adresse d\'un bénévole'})]],
+ ['Lieu',[F('lieu.nom','Nom du lieu','text',{full:1,lieuPick:1}),F('lieu.adresse','Adresse','text',{full:1}),F('lieu.code_postal','Code postal','text'),F('lieu.commune','Commune','text'),F('lieu.lat','Latitude','number',{step:'any'}),F('lieu.lon','Longitude','number',{step:'any'}),F('lieu.accessible_pmr','Accessible PMR','select',{opts:[['oui','Oui'],['non','Non'],['inconnu','Inconnu']]})]],
+ ['Public',[F('public.age_min_mois','Âge minimum','age'),F('public.age_max_mois','Âge maximum','age'),F('public.inclusif','Accueil inclusif','select',{opts:[['oui','Oui'],['sur-demande','Sur demande'],['non','Non']]}),F('public.niveau','Niveau','select',{opts:[['decouverte','Découverte'],['tous-niveaux','Tous niveaux'],['competition','Compétition']]}),F('public.parent_present','Activité parent-enfant','check')]],
+ ['Créneaux et saison',[F('creneaux','Créneaux','slots',{full:1}),F('saison.debut','Début de saison','date'),F('saison.fin','Fin de saison','date'),F('saison.hors_vacances_scolaires','Pas de cours pendant les vacances scolaires','check',{full:1})]],
+ ['Tarif',[F('tarif.montant_min','Prix minimum (€)','number',{step:'0.01',h:'0 si gratuit'}),F('tarif.montant_max','Prix maximum (€)','number',{step:'0.01'}),F('tarif.periodicite','Par','select',{opts:[['annee','an'],['trimestre','trimestre'],['mois','mois'],['seance','séance'],['stage','stage']]}),F('tarif.licence_incluse','Licence incluse','check'),F('tarif.quotient_familial','Tarif selon le quotient familial','check'),F('tarif.aides_acceptees','Aides acceptées','multi',{full:1,opts:[['pass-sport','Pass\'Sport'],['coupons-sport-ancv','Coupons Sport ANCV'],['cheques-vacances','Chèques-vacances'],['aide-ce','Aide CE/CSE'],['autre','Autre']]})]],
+ ['Inscription',[F('inscription.statut','Statut','select',{opts:[['ouverte','Ouverte'],['liste-attente','Liste d\'attente'],['complet','Complet'],['a-venir','À venir'],['inconnu','Inconnu']]}),F('inscription.modalite','Modalité','select',{opts:[['en-ligne','En ligne'],['sur-place','Sur place'],['les-deux','Les deux']]}),F('inscription.periode_debut','Ouverture','date'),F('inscription.periode_fin','Clôture','date'),F('inscription.lien','Lien d\'inscription officiel','url',{full:1}),F('inscription.seance_essai','Séance d\'essai gratuite','check')]],
+ ['Photo (fournie par le club)',[F('photo.url','Lien de la photo','url',{h:'Uniquement une photo fournie et autorisée par le club'}),F('photo.credit','Crédit','text',{h:'Obligatoire si photo'})]],
+ ['Suivi interne',[F('provenance.revendique_par','Revendiquée par (structure)','text'),F('notes_internes','Notes internes','textarea',{full:1,h:'Invisible pour les parents'})]],
+];
+function champ(f,x){const v=get(f,x.p),id='c-'+x.p.replace(/\./g,'-'),req=OBL.includes(x.p),miss=req&&!fait(f,x.p);
+ const lab=`<span class="${req?'req':''}">${esc(x.l)}</span>${x.h?`<span class="h">${esc(x.h)}</span>`:''}`;const cl=`${x.full?'full':''} ${miss?'miss':''}`;
+ if(x.t==='check')return `<label class="ck ${x.full?'full':''}"><input type="checkbox" data-p="${x.p}" data-t="check" ${v?'checked':''}> ${esc(x.l)}</label>`;
+ if(x.t==='select')return `<label class="${cl}">${lab}<select data-p="${x.p}"><option value="">—</option>${x.opts.map(([k,l])=>`<option value="${k}" ${v===k?'selected':''}>${esc(l)}</option>`).join('')}</select></label>`;
+ if(x.t==='multi')return `<div class="full"><label>${lab}</label><div class="checks">${x.opts.map(([k,l])=>`<label class="ck"><input type="checkbox" data-p="${x.p}" data-t="multi" value="${k}" ${(v||[]).includes(k)?'checked':''}> ${esc(l)}</label>`).join('')}</div></div>`;
+ if(x.t==='textarea')return `<label class="${cl}">${lab}<textarea data-p="${x.p}" rows="3" ${x.max?`maxlength="${x.max}"`:''}>${esc(v)}</textarea></label>`;
+ if(x.t==='age')return `<label class="${cl}">${lab}<span class="h">En années ; 0,5 = 6 mois${v!=null?' · '+v+' mois':''}</span><input type="number" step="0.5" min="0" max="18" data-p="${x.p}" data-t="age" value="${v!=null?v/12:''}"></label>`;
+ if(x.t==='slots'){const s=v&&v.length?v:[];return `<div class="full ${miss?'miss':''}"><label><span class="req">Créneaux</span><span class="h">Jour et horaires de chaque séance</span></label><div class="slots">${s.map((c,i)=>`<div class="slot"><select data-slot="${i}" data-k="jour" aria-label="Jour"><option value="">Jour</option>${JOURS.map(j=>`<option ${c.jour===j?'selected':''}>${j}</option>`).join('')}</select><input type="time" data-slot="${i}" data-k="debut" value="${esc(c.debut)}" aria-label="Début"><input type="time" data-slot="${i}" data-k="fin" value="${esc(c.fin)}" aria-label="Fin"><button type="button" data-del="${i}" aria-label="Supprimer ce créneau">✕</button></div>`).join('')}<button type="button" data-add="1">+ Ajouter un créneau</button></div></div>`}
+ return `<label class="${cl}">${lab}<input type="${x.t}" data-p="${x.p}" ${x.step?`step="${x.step}"`:''} ${x.ph?`placeholder="${esc(x.ph)}"`:''} ${x.lieuPick?'list="lieux"':''} value="${esc(v)}"></label>`;
+}
+function bandeau(f){const t=f.tarif||{},i=f.inscription||{},p=f.public||{};
+ const age=p.age_min_mois!=null&&p.age_max_mois!=null?`${fAge(p.age_min_mois)}–${fAge(p.age_max_mois)}`:'';
+ const q=(f.creneaux||[]).filter(s=>s.jour).map(s=>`${s.jour.slice(0,3)}. ${(s.debut||'').replace(':','h')}–${(s.fin||'').replace(':','h')}`).join(' · ');
+ const per={annee:'/an',trimestre:'/trim.',mois:'/mois',seance:'/séance',stage:'/stage'}[t.periodicite]||'';
+ const prix=t.montant_min===0&&!t.montant_max?'Gratuit':t.montant_min!=null?(t.montant_max&&t.montant_max!==t.montant_min?`${t.montant_min}–${t.montant_max} €`:`${t.montant_min} €`)+per+(t.licence_incluse?' · licence incluse':''):'';
+ const ou=[get(f,'lieu.nom'),get(f,'lieu.commune')].filter(Boolean).join(', ');
+ const aides=(t.aides_acceptees||[]).map(a=>({'pass-sport':'Pass\'Sport','coupons-sport-ancv':'Coupons ANCV','cheques-vacances':'Chèques-vacances','aide-ce':'CE','autre':'Autres aides'}[a])).join(', ');
+ const ins=[{ouverte:'Ouverte','liste-attente':'Liste d\'attente',complet:'Complet','a-venir':'À venir'}[i.statut],i.seance_essai?'essai gratuit':''].filter(Boolean).join(' · ');
+ return `<div class="ticket" aria-label="Aperçu du bandeau vu par les parents">${[['Âge',age],['Quand',q],['Prix',prix],['Où',ou],['Aides',aides],['Inscription',ins]].map(([k,v])=>`<div class="${v?'':'miss'}"><b>${k}</b>${esc(v||'à confirmer auprès du club')}</div>`).join('')}</div>`;
+}
+const fAge=m=>m<24?m+' mois':Math.round(m/12*10)/10+' ans';
+function renderEditeur(box,x,mode){
+ if(!x){box.innerHTML='<div class="empty">Choisissez une carte dans la liste pour la compléter.<br>Les champs marqués * sont obligatoires pour publier.</div>';return}
+ const {a,f}=x,s=score(f),st=get(f,'provenance.statut')||'brouillon',dv=get(f,'provenance.derniere_verification');
+ const vieux=dv&&(new Date(today)-new Date(dv))/864e5>365;const src=(get(f,'provenance.sources')||[])[0]||{};
+ box.innerHTML=`${mode==='fiche'?'<button class="back" data-back="1" style="margin-bottom:10px">‹ Retour à la liste</button>':''}
+  <div class="edHead"><h2>${esc(f.titre||'Nouvelle activité')}</h2><span class="tag ${st==='brouillon'?'':'ok'}">${esc(st)}${dv?' · vérifiée le '+esc(new Date(dv+'T12:00').toLocaleDateString('fr-FR')):''}</span>${vieux?'<span class="tag av">À revérifier (plus de 12 mois)</span>':''}</div>
+  ${bandeau(f)}
+  <p class="note"><span>${s}/${OBL.length} champs obligatoires remplis.</span>${href(get(f,'organisateur.site_web'))?` Vérifier sur <a href="${href(get(f,'organisateur.site_web'))}" target="_blank" rel="noopener">le site de la structure</a>.`:''}${src.nom?` Source : ${esc(src.nom)}${src.licence?' ('+esc(src.licence)+')':''}.`:''}</p>
+  <form novalidate>${SECTIONS.map(([t,fs])=>`<fieldset><legend>${t}</legend><div class="grid">${fs.map(c=>champ(f,c)).join('')}</div></fieldset>`).join('')}</form>
+  <div class="edFoot">${mode==='fiche'?`<button class="k" data-verif="1" ${s<OBL.length?'disabled':''}>Marquer vérifiée</button>${st!=='brouillon'?'<button data-brouillon="1">Repasser en brouillon</button>':''}<button data-autre="1">Autre activité dans ce lieu</button>${actRetiree(a)?'<button data-remettre="1">Remettre au catalogue</button>':'<button data-retirer="1">Retirer du catalogue</button>'}${W.fiches[a.id]?'<button data-annuler="1">Annuler mes modifs</button>':''}`:`<button class="y" data-creer="1" ${s<OBL.length?'':''}>Ajouter au catalogue</button><span class="note">${s<OBL.length?'Il manque des champs obligatoires : la fiche restera en brouillon.':'Fiche complète.'}</span>`}</div>`;
+ box._x=x;box._mode=mode;
+}
+function majFiche(box,fn,leger){const x=box._x;const f=clone(x.f);delete f._auto;fn(f);x.f=f;
+ if(leger){if(box._mode==='fiche'){W.fiches[x.a.id]=f;persist();const y=$('#fRows').scrollTop;renderFiches(1);$('#fRows').scrollTop=y}else CR.act=f;
+  box.querySelector('.ticket').outerHTML=bandeau(f);const s=score(f);box.querySelector('.note span').textContent=s+'/'+OBL.length+' champs obligatoires remplis.';
+  box.querySelectorAll('[data-p]').forEach(i=>{const p=i.dataset.p,l=i.closest('label');if(l&&OBL.includes(p))l.classList.toggle('miss',!fait(f,p))});
+  const v=box.querySelector('[data-verif]');if(v)v.disabled=s<OBL.length;const h=box.querySelector('.edHead h2');if(h)h.textContent=f.titre||'Nouvelle activité';return}
+ if(box._mode==='fiche'){W.fiches[x.a.id]=f;persist();const y=$('#fRows').scrollTop;renderFiches();$('#fRows').scrollTop=y}else{CR.act=f;renderEditeur(box,x,'creer')}}
+function brancher(box){
+ box.addEventListener('change',e=>{const t=e.target;if(!box._x)return;const p=t.dataset.p;
+  if(t.dataset.slot!=null){majFiche(box,f=>{f.creneaux=f.creneaux||[];f.creneaux[+t.dataset.slot][t.dataset.k]=t.value},1);box.querySelector('.slots').parentElement.classList.toggle('miss',!fait(box._x.f,'creneaux'));return}
+  if(!p)return;
+  majFiche(box,f=>{let v=t.value;
+   if(t.dataset.t==='check')v=t.checked||'';
+   else if(t.dataset.t==='multi'){v=[...box.querySelectorAll(`input[data-p="${p}"]:checked`)].map(i=>i.value)}
+   else if(t.dataset.t==='age')v=t.value===''?'':Math.round(parseFloat(t.value)*12);
+   else if(t.type==='number')v=t.value===''?'':parseFloat(t.value);
+   set(f,p,v);
+   if(p==='lieu.nom'){const L=LIEUX().get(t.value);if(L){Object.assign(f.lieu,L,{nom:t.value});t._full=1}}
+  },!(p==='lieu.nom'&&LIEUX().has(t.value)))});
+ box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!box._x)return;const x=box._x;
+  if(b.dataset.add){e.preventDefault();majFiche(box,f=>{f.creneaux=[...(f.creneaux||[]),{jour:'mercredi',debut:'',fin:''}]})}
+  if(b.dataset.del!=null){e.preventDefault();majFiche(box,f=>f.creneaux.splice(+b.dataset.del,1))}
+  if(b.dataset.back){$('#fSplit').classList.remove('open')}
+  if(b.dataset.verif)majFiche(box,f=>{set(f,'provenance.statut',get(f,'provenance.statut')==='revendique'?'revendique':'verifie');set(f,'provenance.derniere_verification',today)}),toast('Fiche vérifiée');
+  if(b.dataset.brouillon)majFiche(box,f=>set(f,'provenance.statut','brouillon'));
+  if(b.dataset.retirer){W.actRet=[...new Set([...W.actRet,x.a.id])];W.actRemis=W.actRemis.filter(i=>i!==x.a.id);persist();renderFiches();toast('Retirée du catalogue')}
+  if(b.dataset.remettre){W.actRet=W.actRet.filter(i=>i!==x.a.id);if(B.actRet.has(x.a.id))W.actRemis=[...new Set([...W.actRemis,x.a.id])];persist();renderFiches()}
+  if(b.dataset.annuler){delete W.fiches[x.a.id];persist();renderFiches()}
+  if(b.dataset.autre){CR.k='act';CR.act={lieu:clone(x.f.lieu||{}),organisateur:clone(x.f.organisateur||{}),categorie:x.f.categorie,discipline:x.f.discipline};delete CR.act.lieu.id_lieu;CR.act.lieu.id_lieu=(x.f.lieu||{}).id_lieu;location.hash='creer';renderCreer()}
+  if(b.dataset.creer)creerActivite();
+ });
+}
+brancher($('#fEd'));
+const LIEUX=()=>{const m=new Map();for(const e of [...D.man,...W.nouveaux])if(e.lieu&&e.lieu.nom)m.set(e.lieu.nom,{adresse:e.lieu.adresse,code_postal:e.lieu.cp,commune:e.lieu.commune,lat:e.lieu.lat,lon:e.lieu.lng});
+ for(const a of D.act){const l=a.lieu||{};m.set(a.nom,{id_lieu:'lieu-'+a.id.replace(/^act-/,''),adresse:l.adresse,code_postal:l.cp,commune:l.commune,lat:l.lat,lon:l.lng})}return m};
+function listeLieux(){let d=$('#lieux');if(!d){d=document.createElement('datalist');d.id='lieux';document.body.append(d)}d.innerHTML=[...LIEUX().keys()].sort().map(n=>`<option value="${esc(n)}">`).join('')}
+
+/* ---------- 3. Créer ---------- */
+const CR={k:'ev',act:null,ev:null};
+const EVCATS=['Spectacle','Cinéma','Exposition','Atelier','Concert','Festival','Sport','Visite','Lecture, conte','Marché, fête','Autre'];
+function renderCreer(){listeLieux();
+ document.querySelectorAll('#v-creer .seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===CR.k));
+ const box=$('#cBody');
+ if(CR.k==='act'){if(!CR.act)CR.act={provenance:{statut:'brouillon',sources:[]}};
+  if(!box.querySelector('.ed')){box.innerHTML='<div class="ed" id="cEd"></div>';brancher($('#cEd'))}
+  renderEditeur($('#cEd'),{a:{id:'nouvelle'},f:CR.act},'creer');return}
+ const e=CR.ev||(CR.ev={});const c=cren();
+ box.innerHTML=`<form class="ed" id="evForm" novalidate>
+  <fieldset><legend>L'événement</legend><div class="grid">
+   <label class="full"><span class="req">Titre</span><input name="titre" value="${esc(e.titre)}" required></label>
+   <label><span>Catégorie</span><select name="categorie">${EVCATS.map(k=>`<option ${e.categorie===k?'selected':''}>${k}</option>`).join('')}</select></label>
+   <label><span class="req">Page officielle de l'événement</span><span class="h">Organisateur ou billetterie</span><input name="source_url" type="url" placeholder="https://" value="${esc(e.source_url)}"></label>
+   <label><span class="req">Premier jour</span><input name="debut" type="date" value="${esc(e.debut)}"></label>
+   <label><span>Dernier jour</span><span class="h">Vide si un seul jour</span><input name="fin" type="date" value="${esc(e.fin)}"></label>
+   <label><span>Heure</span><input name="heure" type="time" value="${esc(e.heure)}"></label>
+   <label><span>Horaires (texte)</span><input name="horaires" placeholder="Mer. et sam. 10h30, 15h" value="${esc(e.horaires)}"></label>
+   <label><span class="req">Âge minimum</span><input name="age_min" type="number" min="0" max="18" value="${esc(e.age_min)}"></label>
+   <label><span class="req">Âge maximum</span><input name="age_max" type="number" min="0" max="18" value="${esc(e.age_max)}"></label>
+   <label class="full"><span>Prix</span><input name="prix" placeholder="Gratuit · Dès 8 € · 5 € enfant" value="${esc(e.prix)}"></label>
+  </div></fieldset>
+  <fieldset><legend>Le lieu</legend><div class="grid">
+   <label class="full"><span class="req">Nom du lieu</span><span class="h">Tapez pour reprendre un lieu connu : l'adresse se remplit seule</span><input name="lieu_nom" list="lieux" value="${esc(e.lieu_nom)}"></label>
+   <label class="full"><span class="req">Adresse</span><input name="adresse" value="${esc(e.adresse)}"></label>
+   <label><span class="req">Code postal</span><input name="cp" inputmode="numeric" value="${esc(e.cp)}"></label>
+   <label><span class="req">Commune</span><input name="commune" placeholder="Lyon 7e" value="${esc(e.commune)}"></label>
+   <label class="full"><span>Site du lieu</span><input name="lieu_site" type="url" placeholder="https://" value="${esc(e.lieu_site)}"></label>
+   <label><span>Latitude</span><input name="lat" type="number" step="any" value="${esc(e.lat)}"></label>
+   <label><span>Longitude</span><input name="lng" type="number" step="any" value="${esc(e.lng)}"></label>
+  </div></fieldset>
+  <fieldset><legend>Vérification et agenda</legend><div class="grid">
+   <label class="full"><span>Point à vérifier</span><input name="note" placeholder="Horaires exacts à confirmer sur la billetterie" value="${esc(e.note)}"></label>
+   <div class="full"><label><span>Mettre directement dans l'agenda du créneau ${esc(c)}</span><span class="h">Choisissez le créneau dans « Trier l'agenda » ; laissez vide pour trier plus tard</span></label><div class="chips">${TR.map(([t])=>`<button type="button" class="chip" data-tr="${t}" aria-pressed="${(e.tr||[]).includes(t)}">${t} ans</button>`).join('')}</div></div>
+  </div></fieldset>
+  <fieldset><legend>Revendication par l'organisateur</legend><div class="grid">
+   <label class="ck full"><input type="checkbox" name="claim" ${e.claim!==false?'checked':''}> Afficher le bouton « C'est mon événement » sur la carte</label>
+   <label><span>Statut</span><select name="claim_statut">${[['non-revendique','Pas encore revendiqué'],['en-attente','Demande en cours'],['revendique','Revendiqué']].map(([k,l])=>`<option value="${k}" ${e.claim_statut===k?'selected':''}>${l}</option>`).join('')}</select></label>
+   <label><span>Revendiqué par (structure)</span><span class="h">Nom de la structure, jamais d'une personne</span><input name="claim_par" value="${esc(e.claim_par)}"></label>
+   <div class="full"><span class="note">Aperçu sur la carte :</span> <span class="claimPrev">${e.claim===false?'<em class="note">pas de bouton</em>':e.claim_statut==='revendique'?`<span class="tag ok">✓ Infos confirmées par ${esc(e.claim_par||'l\'organisateur')}</span>`:'<button type="button" class="k" tabindex="-1">C\'est mon événement</button>'}</span></div>
+  </div></fieldset>
+  <div id="evMsg"></div>
+  <div class="edFoot"><button class="y" type="submit">Ajouter l'événement</button><button type="button" data-vider="1">Vider le formulaire</button><span class="note">Faits uniquement : pas de texte ni d'image recopiés.</span></div>
+ </form>`;
+}
+document.querySelectorAll('#v-creer .seg button').forEach(b=>b.onclick=()=>{CR.k=b.dataset.k;$('#cBody').innerHTML='';renderCreer()});
+$('#cBody').addEventListener('input',e=>{const f=e.target.closest('#evForm');if(!f||!e.target.name)return;CR.ev[e.target.name]=e.target.type==='checkbox'?e.target.checked:e.target.value;
+ if(/^claim/.test(e.target.name)){const p=f.querySelector('.claimPrev'),v=CR.ev;p.innerHTML=v.claim===false?'<em class="note">pas de bouton</em>':v.claim_statut==='revendique'?`<span class="tag ok">✓ Infos confirmées par ${esc(v.claim_par||'l\'organisateur')}</span>`:'<button type="button" class="k" tabindex="-1">C\'est mon événement</button>'}
+ if(e.target.name==='lieu_nom'){const L=LIEUX().get(e.target.value);if(L){Object.assign(CR.ev,{adresse:L.adresse||'',cp:L.code_postal||'',commune:L.commune||'',lat:L.lat??'',lng:L.lon??''});['adresse','cp','commune','lat','lng'].forEach(n=>f.elements[n].value=CR.ev[n])}}});
+$('#cBody').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!b.closest('#evForm'))return;
+ if(b.dataset.tr){const t=CR.ev.tr||[];CR.ev.tr=t.includes(b.dataset.tr)?t.filter(x=>x!==b.dataset.tr):[...t,b.dataset.tr];b.setAttribute('aria-pressed',CR.ev.tr.includes(b.dataset.tr))}
+ if(b.dataset.vider){CR.ev={};renderCreer()}});
+$('#cBody').addEventListener('submit',e=>{e.preventDefault();const v=CR.ev,m=$('#evMsg');
+ const manque=[['titre','le titre'],['source_url','le lien officiel'],['debut','le premier jour'],['age_min','l\'âge minimum'],['age_max','l\'âge maximum'],['lieu_nom','le lieu'],['adresse','l\'adresse'],['cp','le code postal'],['commune','la commune']].filter(([k])=>!String(v[k]??'').trim()).map(x=>x[1]);
+ if(manque.length){m.innerHTML=`<p class="msg err">Il manque ${esc(manque.join(', '))}.</p>`;return}
+ if(!/^https:\/\//.test(v.source_url)){m.innerHTML='<p class="msg err">Le lien officiel doit commencer par https://</p>';return}
+ const ids=new Set([...pool().map(x=>x.e.id)]);let id='cur-'+slug(v.titre),i=2;while(ids.has(id))id='cur-'+slug(v.titre)+'-'+i++;
+ const fin=v.fin||v.debut,num=x=>x===''||x==null?undefined:+x;
+ const ev={id,source:'curation',source_id:id,source_url:v.source_url.trim(),titre:v.titre.trim(),date:v.debut<today&&fin>=today?today:v.debut,debut:v.debut,fin,heure:v.heure||'',horaires:v.horaires||'',occurrences:[],
+  lien_evenement:v.source_url.trim(),lieu:{nom:v.lieu_nom.trim(),...(/^https:\/\//.test(v.lieu_site||'')?{site:v.lieu_site.trim()}:{}),adresse:v.adresse.trim(),cp:v.cp.trim(),commune:v.commune.trim(),lat:num(v.lat),lng:num(v.lng)},age_min:+v.age_min,age_max:+v.age_max,prix:v.prix||'',categorie:v.categorie||'Autre',statut:'publie',
+  licence:'Faits relevés par Sortir les gones',attribution:'Sélection Sortir les gones',maj_le:today};
+ if(v.note)ev.a_verifier_note=v.note;
+ if(v.claim!==false)ev.revendication={possible:true,statut:v.claim_statut||'non-revendique',...(v.claim_par?{par:v.claim_par.trim()}:{})};
+ W.nouveaux.push(ev);if((v.tr||[]).length)W.agenda[id+'|'+cren()]=TR.map(t=>t[0]).filter(t=>v.tr.includes(t));
+ persist();CR.ev={};renderCreer();renderTri();$('#evMsg').innerHTML=`<p class="msg">« ${esc(ev.titre)} » est prêt. Il apparaît dans Trier l'agenda ; pensez à enregistrer.</p>`;
+});
+function creerActivite(){const f=clone(CR.act);
+ f.id='act-m'+rnd(7);set(f,'provenance.statut','brouillon');set(f,'provenance.sources',[{nom:'Saisie Sortir les gones',url:get(f,'organisateur.site_web')||'',licence:'Faits relevés par Sortir les gones',date_recuperation:today}]);
+ if(!get(f,'lieu.id_lieu'))set(f,'lieu.id_lieu','lieu-m'+rnd(7));f.origine='saisie';
+ W.fiches[f.id]=f;persist();CR.act=null;FSEL=f.id;renderFiches();toast('Activité ajoutée au catalogue (brouillon)');location.hash='fiches';$('#fSplit').classList.add('open');
+}
+
+/* ---------- enregistrement ---------- */
+function changements(){const ag=Object.entries(W.agenda).map(([k,tr])=>{const [id,c]=k.split('|');return {id,creneau:c,tranches:tr}});
+ const mod={};if(ag.length)mod.agenda=ag;if(W.valides.length)mod.valides=W.valides;if(W.retires.length)mod.retires=W.retires;if(W.actRet.length)mod.activites_retires=W.actRet;if(W.actRemis.length)mod.activites_remis=W.actRemis;
+ return {mod,nMod:ag.length+W.valides.length+W.retires.length+W.actRet.length+W.actRemis.length,nF:Object.keys(W.fiches).length,nE:W.nouveaux.length}}
+function renderPending(){const c=changements(),n=c.nMod+c.nF+c.nE;$('#pending').classList.toggle('on',n>0);
+ $('#pText').innerHTML=`<b>${n} changement${n>1?'s':''}</b> non enregistré${n>1?'s':''} : ${[c.nMod&&c.nMod+' dans l\'agenda ou le tri',c.nF&&c.nF+' fiche'+(c.nF>1?'s':''),c.nE&&c.nE+' événement'+(c.nE>1?'s':'')+' créé'+(c.nE>1?'s':'')].filter(Boolean).join(', ')}. Gardés dans ce navigateur en attendant.`}
+const nomMod=()=>{const d=new Date();return `config/moderation/${isoD(d)}-${pad(d.getHours())}${pad(d.getMinutes())}.json`};
+function fichiers(baseMan,baseFiches){const c=changements(),out=[];
+ if(c.nMod)out.push({path:nomMod(),obj:Object.assign({_note:'Atelier de curation, '+new Date().toLocaleString('fr-FR')},c.mod)});
+ if(c.nE){const m=clone(baseMan||{evenements:D.man});const ids=new Map((m.evenements||[]).map((e,i)=>[e.id,i]));W.nouveaux.forEach(e=>ids.has(e.id)?m.evenements[ids.get(e.id)]=e:m.evenements.push(e));out.push({path:'config/evenements-manuels.json',obj:m})}
+ if(c.nF){const m=clone(baseFiches||{_note:'Fiches activités complétées dans l\'atelier (modèle tech/modele-fiche-activite.md). Clé = id de la carte du catalogue ; act-m… = activité créée à la main.',fiches:D.fiches});m.fiches=Object.assign(m.fiches||{},W.fiches);m.maj=today;out.push({path:'config/fiches-activites.json',obj:m})}
+ return out}
+$('#pUndo').onclick=()=>{dialogue(`<h2>Tout annuler ?</h2><p>Les ${$('#pText b').textContent} seront perdus.</p><div class="acts"><button class="k" data-ok="1">Oui, tout annuler</button><button data-x="1">Garder</button></div>`,b=>{if(b.dataset.ok){W=blank();persist();renderAll()}return true})};
+$('#pSave').onclick=()=>{const F=fichiers();
+ dialogue(`<h2>Enregistrer</h2>
+  ${mcp?`<p>Écrit directement dans le dépôt <code>${OWNER}/${REPO}</code> (branche ${BR}). La collecte de la nuit appliquera les changements.</p><div class="acts"><button class="y" data-gh="1">Enregistrer dans GitHub</button></div>`:'<p class="msg">Le connecteur GitHub n\'est pas disponible ici : copiez ou téléchargez chaque fichier et déposez-le dans le dépôt.</p>'}
+  <div id="ghMsg"></div>
+  <details ${mcp?'':'open'}><summary>Voir les fichiers (${F.length})</summary>${F.map((f,i)=>`<div class="file"><code>${esc(f.path)}</code><textarea readonly id="ft${i}">${esc(JSON.stringify(f.obj,null,1))}</textarea><div class="acts"><button data-copy="${i}">Copier</button><button data-dl="${i}">Télécharger</button></div></div>`).join('')}</details>
+  <div class="acts"><button data-x="1">Fermer</button></div>`,async b=>{
+  if(b.dataset.copy!=null){try{await navigator.clipboard.writeText($('#ft'+b.dataset.copy).value);toast('Copié')}catch(e){$('#ft'+b.dataset.copy).select();toast('Sélectionné : Ctrl+C')}return}
+  if(b.dataset.dl!=null){const f=F[+b.dataset.dl];try{const d=await window.claude?.use('downloads');if(!d)throw 0;await d.save({filename:f.path.split('/').pop(),data:new Blob([JSON.stringify(f.obj,null,1)],{type:'application/json'})})}catch(e){toast('Téléchargement indisponible : utilisez Copier')}return}
+  if(b.dataset.gh){b.disabled=true;const msg=$('#ghMsg');msg.innerHTML='<p class="msg">Lecture des fichiers actuels…</p>';
+   try{const c=changements();let man=null,fi=null;
+    if(c.nE){const r=await lire('config/evenements-manuels.json');man=r;}
+    if(c.nF){const r=await lire('config/fiches-activites.json');fi=r;}
+    const F2=fichiers(man&&man.data,fi&&!fi.absent?fi.data:null),faits=[];
+    for(const f of F2){msg.innerHTML=`<p class="msg">Écriture de ${esc(f.path)}…</p>`;
+     const sha=f.path.endsWith('manuels.json')?man.sha:f.path.endsWith('fiches-activites.json')?(fi&&fi.sha):null;
+     await ecrire(f.path,f.obj,sha,'Atelier : '+(f.path.includes('moderation')?'tri de l\'agenda':f.path.includes('fiches')?'fiches activités':'événements saisis'));faits.push(f);
+     if(f.path.includes('moderation'))D.mods.push({nom:f.path.split('/').pop(),contenu:f.obj});
+     if(f.path.endsWith('manuels.json'))D.man=f.obj.evenements;if(f.path.endsWith('fiches-activites.json'))D.fiches=f.obj.fiches;}
+    W=blank();persist();etatBase();renderAll();msg.innerHTML=`<p class="msg">Enregistré : ${faits.map(f=>esc(f.path)).join(', ')}.</p>`;
+   }catch(e){msg.innerHTML=`<p class="msg err">${esc(ghErr(e))} Rien n'est perdu : vos changements restent dans ce navigateur. Vérifiez le dépôt avant de réessayer.</p>`;b.disabled=false}
+   return}
+  return !!b.dataset.x});
+};
+function dialogue(html,onBtn){const d=$('#dlg');$('#dlgBody').innerHTML=html;d.showModal();
+ $('#dlgBody').onclick=async e=>{const b=e.target.closest('button');if(!b)return;if(await onBtn(b))d.close()}}
+}
+</script>
+</body>
+</html>
