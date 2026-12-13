@@ -180,6 +180,22 @@
    "provenance": {"statut": "brouillon", "sources": [
      {"nom": "CitizenKid", "url": "https://www.citizenkid.com/sortie/mille-clubs-atelier-d-expression-et-de-creation-lyon-a101385", "licence": "Faits relevés", "date_recuperation": "2026-12-13"}],
     "derniere_verification": "2026-12-13", "a_verifier": "Statut de l'organisateur (association ?) ; activité toujours en cours ; tarifs ; horaires ; coordonnées"}
+  },
+  "act-millusion": {
+   "origine": "saisie", "theme": "Exposition",
+   "titre": "Musée de l'Illusion", "categorie": "sciences-numerique", "discipline": "illusions d'optique",
+   "description_courte": "Plus de 70 illusions d'optique à tester au Grand Hôtel-Dieu : hologrammes, miroirs déformants, salles qui trompent le regard, avec des explications sur la perception.",
+   "organisateur": {"nom": "Musée de l'Illusion Lyon", "type": "prive", "site_web": "https://museedelillusion.fr/", "telephone": "04 78 85 91 39"},
+   "lieu": {"id_lieu": "lieu-musee-illusion", "nom": "Musée de l'Illusion (Grand Hôtel-Dieu)", "adresse": "1 rue Bellecordière", "code_postal": "69002", "commune": "Lyon 2e", "lat": 45.759, "lon": 4.8365, "accessible_pmr": "oui", "acces": "Métro A et D Bellecour · métro B Saxe-Gambetta · bus Pont Guillotière", "note": "Coordonnées approximatives, à vérifier"},
+   "public": {"age_min_mois": 48, "age_max_mois": 216, "note": "Moins de 15 ans obligatoirement accompagnés ; gratuit avant 4 ans", "niveau": "decouverte"},
+   "creneaux": [{"jour": "lundi", "debut": "10:00", "fin": "20:00"}, {"jour": "mardi", "debut": "10:00", "fin": "20:00"}, {"jour": "mercredi", "debut": "10:00", "fin": "20:00"}, {"jour": "jeudi", "debut": "10:00", "fin": "22:00"}, {"jour": "vendredi", "debut": "10:00", "fin": "22:00"}, {"jour": "samedi", "debut": "10:00", "fin": "22:00"}, {"jour": "dimanche", "debut": "10:00", "fin": "20:00"}],
+   "creneaux_note": "Tous les jours 10h–20h, nocturnes jusqu'à 22h jeu.–sam. Du 1er déc. au 3 janv. : tous les jours 10h–22h. Créneaux de visite à réserver.",
+   "tarif": {"montant_min": 0, "montant_max": 19, "periodicite": "seance", "note": "Enfant 4–15 ans 13 € · adulte 19 € · famille (2 adultes + 2 enfants) 49 € · gratuit moins de 4 ans"},
+   "inscription": {"statut": "ouverte", "modalite": "en-ligne", "lien": "https://museedelillusion.fr/"},
+   "provenance": {"statut": "brouillon", "sources": [
+     {"nom": "lyon.fr", "url": "https://www.lyon.fr/lieu/musees/musee-de-lillusion", "licence": "Faits relevés", "date_recuperation": "2026-12-13"},
+     {"nom": "Office de tourisme (visiterlyon.com)", "url": "https://www.visiterlyon.com/sortir/l-agenda/expositions/musee-de-l-illusion-la-saison-des-surprises", "licence": "Faits relevés", "date_recuperation": "2026-12-13"}],
+    "derniere_verification": "2026-12-13", "a_verifier": "Tarifs à jour sur le site officiel ; coordonnées"}
   }
  }
 }
