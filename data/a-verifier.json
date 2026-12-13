@@ -1,32 +1,5 @@
 [
  {
-  "id": "dt-08e3c557-31e5-384c-859a-b34e84c908b7",
-  "source": "datatourisme",
-  "source_id": "https://data.datatourisme.fr/13/08e3c557-31e5-384c-859a-b34e84c908b7",
-  "source_url": "http://www.montsdulyonnaistourisme.fr/",
-  "titre": "Visite audio guidée de l'aqueduc",
-  "date": "2026-12-12",
-  "debut": "2026-11-05",
-  "fin": "2026-12-31",
-  "heure": "",
-  "occurrences": [],
-  "lieu": {
-   "adresse": "11 route des Pins Office de Tourisme des Monts du Lyonnais - Bureau de Chaponost",
-   "commune": "Chaponost",
-   "cp": "69630",
-   "lat": 45.722237,
-   "lng": 4.760288
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "Event",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte 2.0",
-  "attribution": "DATAtourisme / Destination Monts du Lyonnais",
-  "maj_le": "2026-11-05"
- },
- {
   "id": "dt-116c2d21-7ff4-3116-a5f9-0be4ba576684",
   "source": "datatourisme",
   "source_id": "https://data.datatourisme.fr/13/116c2d21-7ff4-3116-a5f9-0be4ba576684",
@@ -57,6 +30,33 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "DATAtourisme / Lyon Tourisme et Congrès / ONLYLYON Tourisme",
   "maj_le": "2026-07-21"
+ },
+ {
+  "id": "dt-08e3c557-31e5-384c-859a-b34e84c908b7",
+  "source": "datatourisme",
+  "source_id": "https://data.datatourisme.fr/13/08e3c557-31e5-384c-859a-b34e84c908b7",
+  "source_url": "http://www.montsdulyonnaistourisme.fr/",
+  "titre": "Visite audio guidée de l'aqueduc",
+  "date": "2026-12-13",
+  "debut": "2026-11-05",
+  "fin": "2026-12-31",
+  "heure": "",
+  "occurrences": [],
+  "lieu": {
+   "adresse": "11 route des Pins Office de Tourisme des Monts du Lyonnais - Bureau de Chaponost",
+   "commune": "Chaponost",
+   "cp": "69630",
+   "lat": 45.722237,
+   "lng": 4.760288
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "Event",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "DATAtourisme / Destination Monts du Lyonnais",
+  "maj_le": "2026-11-05"
  },
  {
   "id": "oa-5251909",
@@ -2275,6 +2275,105 @@
   "maj_le": "2026-12-08T07:30:07.000Z"
  },
  {
+  "id": "oa-72902355",
+  "source": "openagenda",
+  "source_id": "72902355",
+  "source_url": "https://openagenda.com/villeurbanne/events/rejoignez-le-krill-7921759",
+  "titre": "REJOIGNEZ LE KRILL !",
+  "date": "2027-03-13",
+  "debut": "2027-03-13",
+  "fin": "2027-03-13",
+  "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-03-13",
+    "heure": "10:30"
+   }
+  ],
+  "lieu": {
+   "nom": "Le Rize",
+   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.759928,
+   "lng": 4.883507
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-01T12:30:08.000Z"
+ },
+ {
+  "id": "oa-17338911",
+  "source": "openagenda",
+  "source_id": "17338911",
+  "source_url": "https://openagenda.com/villeurbanne/events/troc-puzzle-4163132",
+  "titre": "Troc puzzle",
+  "date": "2027-03-13",
+  "debut": "2027-03-13",
+  "fin": "2027-03-13",
+  "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-03-13",
+    "heure": "10:30"
+   }
+  ],
+  "lieu": {
+   "nom": "Maison du livre, de l'image et du son",
+   "adresse": "247 cours émile Zola, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.768033,
+   "lng": 4.887698
+  },
+  "age_min": 12,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-12-08T09:15:04.000Z"
+ },
+ {
+  "id": "oa-5031799",
+  "source": "openagenda",
+  "source_id": "5031799",
+  "source_url": "https://openagenda.com/villeurbanne/events/la-nouvelle-mediatheque-du-tonkin-visite-de-chantier-4560195",
+  "titre": "La nouvelle médiathèque du Tonkin : visite de chantier",
+  "date": "2027-03-13",
+  "debut": "2027-03-13",
+  "fin": "2027-03-13",
+  "heure": "14:15",
+  "occurrences": [
+   {
+    "date": "2027-03-13",
+    "heure": "14:15"
+   }
+  ],
+  "lieu": {
+   "nom": "Médiathèque du Tonkin",
+   "adresse": "2 bis promenade du lys orangé, Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.768033,
+   "lng": 4.887698
+  },
+  "age_min": 12,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Ville de Villeurbanne",
+  "maj_le": "2026-11-19T15:15:03.000Z"
+ },
+ {
   "id": "oa-44075470",
   "source": "openagenda",
   "source_id": "44075470",
@@ -3505,70 +3604,70 @@
   "maj_le": "2026-11-19T15:15:03.000Z"
  },
  {
-  "id": "oa-36489592",
+  "id": "oa-17338911",
   "source": "openagenda",
-  "source_id": "36489592",
-  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/chiffons-et-tarlatane-6509745",
-  "titre": "Chiffons et tarlatane",
-  "date": "2026-12-12",
-  "debut": "2026-12-12",
-  "fin": "2026-12-12",
+  "source_id": "17338911",
+  "source_url": "https://openagenda.com/villeurbanne-mediatheques/events/troc-puzzle-4163132",
+  "titre": "Troc puzzle",
+  "date": "2027-03-13",
+  "debut": "2027-03-13",
+  "fin": "2027-03-13",
   "heure": "10:30",
   "occurrences": [
    {
-    "date": "2026-12-12",
+    "date": "2027-03-13",
     "heure": "10:30"
    }
   ],
   "lieu": {
-   "nom": "Le Rize",
-   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
+   "nom": "Maison du livre, de l'image et du son",
+   "adresse": "247 cours émile Zola, Villeurbanne",
    "commune": "Villeurbanne",
    "cp": "69100",
-   "lat": 45.759928,
-   "lng": 4.883507
+   "lat": 45.768033,
+   "lng": 4.887698
   },
-  "age_min": null,
+  "age_min": 12,
   "age_max": null,
   "prix": "",
   "categorie": "",
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-12-08T18:30:03.000Z"
+  "attribution": "OpenAgenda / Villeurbanne Médiathèques",
+  "maj_le": "2026-12-08T09:15:05.000Z"
  },
  {
-  "id": "oa-66090203",
+  "id": "oa-5031799",
   "source": "openagenda",
-  "source_id": "66090203",
-  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/le-rizefire-club-le-rdv-dedie-au-jeu-de-role-2696147",
-  "titre": "Le RIZEFIRE CLUB",
-  "date": "2026-12-12",
-  "debut": "2026-12-12",
-  "fin": "2026-12-12",
-  "heure": "15:00",
+  "source_id": "5031799",
+  "source_url": "https://openagenda.com/villeurbanne-mediatheques/events/la-nouvelle-mediatheque-du-tonkin-visite-de-chantier-4560195",
+  "titre": "La nouvelle médiathèque du Tonkin : visite de chantier",
+  "date": "2027-03-13",
+  "debut": "2027-03-13",
+  "fin": "2027-03-13",
+  "heure": "14:15",
   "occurrences": [
    {
-    "date": "2026-12-12",
-    "heure": "15:00"
+    "date": "2027-03-13",
+    "heure": "14:15"
    }
   ],
   "lieu": {
-   "nom": "Le Rize",
-   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
+   "nom": "Médiathèque du Tonkin",
+   "adresse": "2 bis promenade du lys orangé, Villeurbanne",
    "commune": "Villeurbanne",
    "cp": "69100",
-   "lat": 45.759928,
-   "lng": 4.883507
+   "lat": 45.768033,
+   "lng": 4.887698
   },
-  "age_min": null,
+  "age_min": 12,
   "age_max": null,
   "prix": "",
   "categorie": "",
   "statut": "a_verifier",
   "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-10-26T09:32:04.000Z"
+  "attribution": "OpenAgenda / Villeurbanne Médiathèques",
+  "maj_le": "2026-11-19T15:15:03.000Z"
  },
  {
   "id": "oa-54353204",
@@ -4097,6 +4196,39 @@
   "licence": "Licence Ouverte (CGU OpenAgenda)",
   "attribution": "OpenAgenda / Le Rize - Villeurbanne",
   "maj_le": "2026-12-09T12:30:02.000Z"
+ },
+ {
+  "id": "oa-72902355",
+  "source": "openagenda",
+  "source_id": "72902355",
+  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/rejoignez-le-krill-7921759",
+  "titre": "REJOIGNEZ LE KRILL !",
+  "date": "2027-03-13",
+  "debut": "2027-03-13",
+  "fin": "2027-03-13",
+  "heure": "10:30",
+  "occurrences": [
+   {
+    "date": "2027-03-13",
+    "heure": "10:30"
+   }
+  ],
+  "lieu": {
+   "nom": "Le Rize",
+   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
+   "commune": "Villeurbanne",
+   "cp": "69100",
+   "lat": 45.759928,
+   "lng": 4.883507
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte (CGU OpenAgenda)",
+  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
+  "maj_le": "2026-12-01T12:30:07.000Z"
  },
  {
   "id": "oa-22945129",
