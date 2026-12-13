@@ -45,3 +45,6 @@ Page « Atelier de curation » (artifact claude.ai) en trois écrans : trier l'a
 - Créneaux de l'agenda : `AAAA-Wss-sem` (lun., mar., jeu., ven.), `AAAA-Wss-mer`, `AAAA-Wss-we` (ven. soir → dim. soir).
 - `config/fiches-activites.json` : fiches complétées (modèle `tech/modele-fiche-activite.md`), jointes chaque nuit aux cartes du catalogue (champ `fiche`, `statut`) par `scripts/fiches.mjs`. Un id `act-m…` = activité créée à la main.
 - Les événements créés à la main vont dans `config/evenements-manuels.json`, avec un bloc facultatif `revendication: {possible, statut, par}`.
+
+## Site (dossier `site/`, 13 déc. 2026)
+Maquette V1 du site : `site/index.html` (Agenda, accueil) et `site/activites.html` (catalogue des lieux + fiche détaillée). Pages statiques, données intégrées pour l'instant. `netlify.toml` publie `site/` sans build. Détails : `site/LISEZMOI.md`.
