@@ -1,0 +1,25 @@
+{
+ "_note": "Atelier de curation, 13/12/2026 13:43:09",
+ "agenda": [
+  {
+   "id": "cur-grande-roue",
+   "creneau": "2026-W52-mer",
+   "tranches": [
+    "0-3",
+    "4-6",
+    "7-9",
+    "10-12"
+   ]
+  },
+  {
+   "id": "cur-patinoire-charlemagne",
+   "creneau": "2026-W52-mer",
+   "tranches": [
+    "0-3",
+    "4-6",
+    "7-9",
+    "10-12"
+   ]
+  }
+ ]
+}
