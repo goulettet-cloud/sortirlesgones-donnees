@@ -145,7 +145,7 @@ function transformer(rows) {
     const uri = g(r, 'id');
     const ev = {
       id: 'dt-' + (uri.split('/').pop() || Buffer.from(titre + quand.debut).toString('base64url').slice(0, 12)),
-      source: 'datatourisme', source_id: uri, source_url: lienSource(g(r, 'contacts')),
+      source: 'datatourisme', source_id: uri, source_url: lienSource(g(r, 'contacts')), lien_evenement: lienSource(g(r, 'contacts')),
       titre, date: quand.jour, debut: quand.debut, fin: quand.fin, heure: quand.heure, occurrences: quand.occurrences,
       lieu: { adresse: g(r, 'adresse'), commune: commune || '', cp: cp || '', lat, lng },
       ...ages(texte), prix: prix(desc), categorie: (types.split(/[|<>#]/).pop() || '').replace(/.*[#/]/, ''),
@@ -218,11 +218,15 @@ async function openAgenda() {
           if (am != null) statut = am <= 8 ? (statut === 'ecarte' && aM == null ? 'a_verifier' : 'publie') : am <= 12 ? 'a_verifier' : 'ecarte';
           if (statut === 'ecarte') continue;
           const reg = (ev.registration || []).find(r => r && r.type === 'link');
+          // lien affiché aux parents : site de l'organisateur (inscription, puis liens de l'événement, puis site du lieu) ; jamais la page OpenAgenda
+          const liens = [].concat(ev.links || []).map(x => (x && (x.link || x.url)) || '').filter(u => /^https?:\/\//.test(u) && !/openagenda\.com/.test(u));
+          const lienEv = (reg && reg.value) || liens[0] || loc.website || '';
           const e = {
             id: 'oa-' + ev.uid, source: 'openagenda', source_id: String(ev.uid),
-            source_url: ev.slug ? `https://openagenda.com/${a.slug}/events/${ev.slug}` : (reg ? reg.value : ''),
+            source_url: lienEv, lien_evenement: lienEv,
+            source_ref: ev.slug ? `https://openagenda.com/${a.slug}/events/${ev.slug}` : '',
             titre, date: quand.jour, debut: quand.debut, fin: quand.fin, heure: quand.heure, occurrences: quand.occurrences,
-            lieu: { nom: loc.name || '', adresse: loc.address || '', commune: loc.city || '', cp: loc.postalCode || '', lat, lng },
+            lieu: { nom: loc.name || '', adresse: loc.address || '', commune: loc.city || '', cp: loc.postalCode || '', lat, lng, site: loc.website || '' },
             age_min: am, age_max: aM, prix: prix(txt(ev.conditions)), categorie: '',
             statut, licence: a.licence, attribution: `OpenAgenda / ${a.nom}`, maj_le: ev.updatedAt || '',
           };
