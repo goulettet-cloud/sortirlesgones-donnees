@@ -1,0 +1,34 @@
+{
+ "_note": "Fiches activités complétées ou créées à la main (atelier de curation). Clé = id de la carte du catalogue ; id act-m… + origine saisie = lieu ajouté au catalogue (scripts/fiches.mjs). Faits uniquement, textes rédigés par nous.",
+ "fiches": {
+  "act-mdjogo01": {
+   "origine": "saisie",
+   "titre": "Djogo — ateliers cuisine, fabrication et art",
+   "categorie": "arts",
+   "discipline": "ateliers créatifs",
+   "description_courte": "Ateliers manuels de 1h30, sans écran : cuisine, fabrication (bois, cuir, béton…) et art. L'enfant repart avec sa création. Thèmes renouvelés tous les deux mois.",
+   "organisateur": {"nom": "Djogo", "type": "prive", "site_web": "https://www.djogo.fr/", "telephone": "04 72 23 07 54"},
+   "lieu": {"id_lieu": "lieu-djogo-lyon9", "nom": "Djogo", "adresse": "4 rue du Four à Chaux", "code_postal": "69009", "commune": "Lyon 9e", "lat": 45.7765, "lon": 4.8045, "accessible_pmr": "oui", "acces": "Métro D Gare de Vaise · bus La Voûte / Laborde · parkings proches", "note": "Coordonnées approximatives, à vérifier"},
+   "public": {"age_min_mois": 36, "age_max_mois": 168, "parent_present": true, "note": "Adulte obligatoire jusqu'à 6 ans (6 ou 7 ans selon l'atelier) ; un adulte pour 3 enfants maximum. Coin jeux pour les moins de 3 ans.", "niveau": "decouverte"},
+   "creneaux": [
+    {"jour": "mercredi", "debut": "", "fin": ""},
+    {"jour": "samedi", "debut": "", "fin": ""},
+    {"jour": "dimanche", "debut": "", "fin": ""}
+   ],
+   "creneaux_note": "Jusqu'à 5 séances de 1h30 par jour le mercredi, le week-end, les jours fériés et tous les jours des vacances scolaires. Horaires sur la page de réservation. Lun., mar., jeu., ven. hors vacances : groupes uniquement.",
+   "saison": {"hors_vacances_scolaires": false},
+   "tarif": {"montant_min": 29.9, "montant_max": 29.9, "periodicite": "seance", "note": "Création incluse · adulte accompagnant 10 €"},
+   "inscription": {"statut": "ouverte", "modalite": "en-ligne", "lien": "https://www.djogo.fr/ateliers"},
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {"nom": "Site officiel Djogo", "url": "https://www.djogo.fr/", "licence": "Faits relevés", "date_recuperation": "2026-12-13"},
+     {"nom": "Office de tourisme (visiterlyon.com)", "url": "https://www.visiterlyon.com/sortir/culture-et-loisirs/activites-loisirs-et-bien-etre/ateliers-et-diy/djogo-lyon", "licence": "Faits relevés", "date_recuperation": "2026-12-13"},
+     {"nom": "CitizenKid", "url": "https://www.citizenkid.com/sortie/djogo-lyon-a1070790", "licence": "Faits relevés", "date_recuperation": "2026-12-13"}
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Coordonnées GPS ; horaires des séances ; ouverture 25 déc. et 1er janv."
+   }
+  }
+ }
+}
