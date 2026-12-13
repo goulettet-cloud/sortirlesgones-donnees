@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sortir les gones · Agenda</title>
+<meta name="claude:search" content="Agenda des sorties pour enfants à Lyon et alentours pendant les vacances de Noël : une courte sélection par jour (mercredi, week-end ou toute la semaine), choisie par âge, avec un tiroir de filtres par thème, par prix et « au chaud » s'il pleut. Chaque sortie mène à la fiche de son lieu. Fiches façon ticket colorées par thème, avec lien vers l'événement, favoris, partage, itinéraire et ajout à l'agenda, plus une page de favoris. Mobile d'abord, avec barre de navigation en bas.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Charte : noir #111 + jaune #FFD400, Fredoka + Atkinson Hyperlegible, fiches ticket. Sélection = toujours fond noir (blanc en mode sombre). */
+:root{color-scheme:light dark;--y:#FFD400;--k:#111;--bg:light-dark(#f4f4f1,#0b0b0b);--card:light-dark(#fff,#1b1b1b);--ink:light-dark(#111,#f3f3f0);--mute:light-dark(#4a4a4a,#b9b9b4);--line:light-dark(#d9d9d4,#333);--soft:light-dark(#efefea,#2a2a2a);--on:light-dark(#111,#f3f3f0);--onTxt:light-dark(#fff,#111)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+h1,h2,h3{font-family:Fredoka,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px;box-shadow:0 0 0 5px var(--k)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.in{max-width:1240px;margin:0 auto}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--k);color:#fff;padding:12px max(4vw,16px) 16px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand b{font:700 20px/1 Fredoka,sans-serif;color:var(--y)}
+.brand span{font-size:14px;color:#ddd;margin-left:auto}
+.hero{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 16px;margin-top:14px}
+.hero div{flex:1 1 280px}
+.hero h1{font-size:clamp(26px,5.5vw,44px);color:#fff}
+.hero p{margin:4px 0 0;color:#e6e6e0;font-size:15px}
+.meteo{display:flex;flex-wrap:wrap;gap:8px}
+.mb{display:inline-flex;align-items:center;gap:6px;border:1px solid #444;border-radius:12px;padding:4px 10px 4px 6px;font:700 17px/1 Fredoka,sans-serif;color:#fff}
+.mb svg{width:28px;height:28px;flex:none}
+.mb small{font:400 13px "Atkinson Hyperlegible",sans-serif;color:#bbb}
+.mb span{font-weight:500;color:#bbb}
+</style>
+<header class="top"><div class="in">
+  <div class="brand">
+    <svg width="28" height="34" viewBox="0 0 30 36" aria-hidden="true"><path d="M15 35C15 35 2 21 2 13a13 13 0 0 1 26 0c0 8-13 22-13 22z" fill="#FFD400"/><path d="M9 17v-5l3-2 3-4 3 4 3 2v5z" fill="#111"/><rect x="14" y="3" width="2" height="4" fill="#111"/></svg>
+    <b>Sortir les gones</b><span>Lyon et alentours</span>
+  </div>
+  <div class="hero">
+    <div><h1 id="h1">L'agenda des vacances de Noël</h1><p id="hp">5 à 7 idées par âge et par jour. On a trié pour vous.</p></div>
+    <section class="meteo" id="meteo" aria-label="Météo à Lyon"></section>
+  </div>
+</div></header>
+
+<style>
+.bar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(4vw,16px) 8px}
+.row{position:relative;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.row+.row{margin-top:8px}
+.chip{flex:none;min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:0 13px;border-radius:99px;border:2px solid var(--ink);background:var(--card);cursor:pointer;font-weight:700;font-size:15px;white-space:nowrap}
+.chip:hover{background:light-dark(#fff6c2,#2e2a12)}
+.chip[aria-pressed=true],.chip[aria-selected=true]{background:var(--on);border-color:var(--on);color:var(--onTxt)}
+.sep{flex:none;align-self:center;font-size:13px;font-weight:700;color:var(--mute);padding:0 2px 0 6px;white-space:nowrap}
+.sep:first-child{padding-left:0}
+.row2{display:flex;gap:6px;margin-top:8px;align-items:center}
+.row2 .row{flex:1 1 auto}
+.fbtn{flex:none}
+@media(max-width:420px){.chip{padding:0 11px;font-size:14px}}
+.badge{min-width:22px;height:22px;border-radius:99px;background:var(--y);color:#111;font-size:13px;display:inline-grid;place-items:center;padding:0 6px}
+.bar .hint{margin:6px 0 0;font-size:13px;color:var(--mute)}
+</style>
+<nav class="bar" id="bar" aria-label="Choisir le jour et l'âge"><div class="in">
+  <div class="row" role="tablist" aria-label="Semaine" id="weeks"></div>
+  <div class="row" role="tablist" aria-label="Créneau" id="days"></div>
+  <div class="row2"><div class="row" id="ages" role="group" aria-label="Âge des enfants, plusieurs possibles"></div><button type="button" class="chip fbtn" id="openF" aria-haspopup="dialog"></button></div>
+</div></nav>
+
+<style>
+.wrap{max-width:1240px;margin:0 auto;padding:16px max(4vw,16px) 30px}
+.lede{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:0 0 12px}
+.lede h2{font-size:24px}
+.lede p{margin:0;color:var(--mute)}
+.list{display:grid;gap:14px}
+@media(min-width:760px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{display:grid;grid-template-columns:84px minmax(0,1fr);background:var(--card);border-radius:18px;border:1px solid var(--line);border-top:4px solid var(--t);overflow:hidden;animation:pop .25s ease both}
+@keyframes pop{from{opacity:0;transform:translateY(6px)}}
+.tick{background:var(--t,var(--k));color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:12px 4px;text-align:center;border-right:3px dashed var(--bg)}
+.tick small{font-size:13px;color:#eee}
+.tick strong{font:700 28px/1 Fredoka,sans-serif;color:#fff;white-space:nowrap}
+.tick .plus{font-size:12px;font-weight:700;margin-top:4px;background:#0004;border-radius:6px;padding:2px 5px;line-height:1.2}
+.tick em{font-style:normal;font-weight:700;font-size:13px;margin-top:6px;color:#fff}
+.body{padding:12px 14px 8px}
+.cat{display:inline-block;font-size:13px;font-weight:700;color:#fff;background:var(--t);border-radius:6px;padding:1px 8px}
+.body h3{font-size:21px;margin:6px 0 8px}
+.keys{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.age{font:700 18px Fredoka,sans-serif;background:var(--y);color:#111;border-radius:10px;padding:3px 10px}
+.k{font-size:14px;font-weight:700;border-radius:8px;padding:3px 8px;background:var(--soft)}
+.k.free{background:#2B8A3E;color:#fff}
+.k.res{background:light-dark(#fff0c2,#3a3000);color:light-dark(#6b4e00,#ffd84d)}
+.k.acc{background:light-dark(#e3eefc,#13243a);color:light-dark(#174ea6,#9cc3ff)}
+.where{font-size:16px;margin:0}
+.lieu{display:inline-block;font-size:14px;font-weight:700;color:var(--ink);text-decoration:underline;text-decoration-color:var(--t);text-decoration-thickness:2px;text-underline-offset:3px;padding:4px 0}
+.card.hl{box-shadow:0 0 0 4px var(--y)}
+.fsec{grid-column:1/-1;font-size:20px;margin:8px 0 -2px}
+.prow{grid-column:1/-1;display:flex;align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--t);border-radius:14px;padding:10px 14px;text-decoration:none;color:var(--ink);min-height:56px}
+.prow b{flex:1}.prow small{color:var(--mute)}
+.when{font-size:15px;margin:4px 0 0}
+.tip{font-size:14px;color:var(--mute);margin:4px 0 0}
+.go{display:flex;align-items:center;justify-content:center;min-height:46px;margin-top:10px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none;background:var(--on);color:var(--onTxt)}
+.go.pl{background:none;border:2px solid var(--ink);color:var(--ink)}
+.acts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;border-top:1px solid var(--line);padding-top:4px;margin-top:10px}
+.acts button,.acts a{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border-radius:10px;border:0;background:none;color:var(--ink);font-weight:700;font-size:13px;cursor:pointer;text-decoration:none;padding:2px}
+.acts button:hover,.acts a:hover{background:var(--soft)}
+.fav[aria-pressed=true] svg{fill:var(--y);stroke:var(--ink)}
+.empty{grid-column:1/-1;background:var(--card);border:2px dashed var(--line);border-radius:18px;padding:22px;text-align:center}
+.empty h3{font-size:22px;margin-bottom:6px}
+.empty p{margin:0 0 12px;color:var(--mute)}
+.empty button{min-height:46px;border:0;border-radius:12px;background:var(--y);color:#111;font-weight:700;padding:0 18px;cursor:pointer}
+</style>
+<main class="wrap">
+  <div class="lede"><h2 id="ttl"></h2><p id="sub"></p></div>
+  <div class="list" id="list" aria-live="polite"></div>
+</main>
+
+<style>
+footer{background:var(--k);color:#ddd;padding:24px max(4vw,16px) 28px}
+footer .in{display:grid;gap:14px}
+footer h2{font-size:20px;color:var(--y)}
+.flinks{display:flex;flex-wrap:wrap;gap:4px 18px}
+.flinks button{min-height:44px;border:0;background:none;color:#fff;text-decoration:underline;cursor:pointer;padding:0;font-size:15px;text-align:left}
+footer p{margin:0;font-size:14px;max-width:72ch;color:#bbb}
+footer p b{color:#fff}
+</style>
+<footer><div class="in">
+  <div class="flinks">
+    <button type="button" data-mock="Proposer un événement">Proposer un événement</button>
+    <button type="button" data-mock="Référencer un lieu ou un cours">Référencer un lieu ou un cours</button>
+    <button type="button" id="claimLink">Vous gérez un lieu ? Revendiquer votre fiche</button>
+    <button type="button" data-mock="Signaler une erreur">Signaler une erreur</button>
+    <button type="button" data-mock="Nous contacter">Nous contacter</button>
+    <button type="button" data-mock="Mentions légales">Mentions légales</button>
+    <button type="button" data-mock="Confidentialité (RGPD)">Confidentialité (RGPD)</button>
+  </div>
+  <p><b>Sélection de la rédaction</b>, mise à jour le 13 décembre 2026. Les horaires changent pendant les fêtes : vérifiez sur le site avant de partir, surtout le 25 décembre et le 1er janvier. Aucun lieu n'a payé pour figurer ici. Météo : Open-Meteo.com<span id="demoNote"></span>.</p>
+</div></footer>
+
+<style>
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--k);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:6px max(4vw,8px) calc(6px + env(safe-area-inset-bottom))}
+.tabbar a,.tabbar button{min-height:56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:0;background:none;color:#bbb;font-weight:700;font-size:13px;cursor:pointer;text-decoration:none;border-radius:12px;max-width:180px;width:100%;justify-self:center;position:relative}
+.tabbar [aria-current=page]{color:var(--y)}
+.tabbar .n{position:absolute;top:4px;left:calc(50% + 8px);min-width:18px;height:18px;border-radius:99px;background:var(--y);color:#111;font-size:12px;display:grid;place-items:center;padding:0 4px}
+</style>
+<nav class="tabbar" aria-label="Navigation principale">
+  <button type="button" id="tAg" aria-current="page"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Agenda</button>
+  <a href="https://claude.ai/artifact/833MUMMctRCsvBVzeakNaK" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Activités</a>
+  <button type="button" id="tFav"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg>Favoris<span class="n" id="favN" hidden></span></button>
+</nav>
+
+<style>
+dialog{border:0;border-radius:22px;padding:0;max-width:480px;width:calc(100% - 32px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#000a}
+dialog.sheet{width:100%;max-width:560px;margin:auto auto 0;border-radius:22px 22px 0 0;max-height:85vh}
+@media(min-width:700px){dialog.sheet{margin:auto;border-radius:22px}}
+.sh{display:flex;align-items:center;justify-content:space-between;padding:16px 20px 4px}
+.sh h2{font-size:24px}
+.sh button{min-height:44px;min-width:44px;border:0;background:none;font-size:26px;cursor:pointer}
+.sb{padding:4px 20px 12px}
+.sb h3{font-size:17px;margin:14px 0 8px}
+.wrapc{display:flex;flex-wrap:wrap;gap:8px}
+.chip i{width:12px;height:12px;border-radius:4px;background:var(--t)}
+.chip:disabled{opacity:.4;cursor:default}
+.chip .c{font-weight:400;font-size:13px;opacity:.8}
+.sf{display:flex;gap:10px;padding:12px 20px 20px;border-top:1px solid var(--line);position:sticky;bottom:0;background:var(--card)}
+.sf button{flex:1;min-height:52px;border-radius:14px;font:700 17px Fredoka,sans-serif;cursor:pointer}
+.ghost{background:none;border:2px solid var(--ink)}.solid{background:var(--y);color:#111;border:0}
+.dh{background:var(--k);color:#fff;padding:18px 20px}
+.dh h2{font-size:24px;color:var(--y)}
+.dh p{margin:4px 0 0;color:#ddd;font-size:15px}
+.tiers{padding:16px 20px;display:grid;gap:10px}
+.tier{border:2px solid var(--line);border-radius:14px;padding:10px 12px}
+.tier h3{font-size:18px;display:flex;justify-content:space-between;gap:8px}
+.tier h3 span{font:700 13px "Atkinson Hyperlegible",sans-serif;background:var(--soft);border-radius:99px;padding:3px 10px;white-space:nowrap}
+.tier.on{border-color:var(--y)}.tier.on h3 span{background:var(--y);color:#111}
+.tier p{margin:4px 0 0;font-size:15px;color:var(--mute)}
+.dacts{display:flex;gap:10px;padding:0 20px 20px}
+.dacts button{flex:1;min-height:52px;border-radius:14px;font:700 17px Fredoka,sans-serif;cursor:pointer}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,0);opacity:0;pointer-events:none;background:var(--k);color:var(--y);padding:12px 18px;border-radius:14px;font-weight:700;transition:opacity .2s;z-index:30;max-width:calc(100% - 32px)}
+.toast.on{opacity:1}
+</style>
+<dialog class="sheet" id="filt" aria-labelledby="filtT">
+  <div class="sh"><h2 id="filtT">Filtres</h2><button type="button" id="filtX" aria-label="Fermer">×</button></div>
+  <div class="sb">
+    <h3>Thème <span style="font-weight:400;font-size:14px;color:var(--mute)">· plusieurs possibles</span></h3>
+    <div class="wrapc" id="themes" role="group" aria-label="Thème"></div>
+    <h3>Prix</h3>
+    <div class="wrapc" id="prix" role="group" aria-label="Prix"></div>
+    <h3>S'il pleut</h3>
+    <div class="wrapc" id="chaud" role="group" aria-label="S'il pleut"></div>
+  </div>
+  <div class="sf"><button class="ghost" type="button" id="filtClear">Effacer</button><button class="solid" type="button" id="filtOk">Voir</button></div>
+</dialog>
+
+<dialog id="dlg" aria-labelledby="dlgT">
+  <div class="dh"><h2 id="dlgT">Vous gérez un lieu ?</h2><p>Votre lieu apparaît dans Sortir les gones ? Prenez la main sur sa fiche.</p></div>
+  <div class="tiers">
+    <div class="tier on"><h3>Revendiquer la fiche <span>Gratuit</span></h3><p>Vous confirmez être le lieu, corrigez les infos de base (horaires, âges, contact).</p></div>
+    <div class="tier"><h3>Fiche enrichie <span>Bientôt</span></h3><p>Photos, description, horaires détaillés, lien de réservation.</p></div>
+    <div class="tier"><h3>Mise en avant <span>Bientôt</span></h3><p>Votre lieu remonte en tête des résultats, signalé « À la une ».</p></div>
+  </div>
+  <div class="dacts"><button class="ghost" id="dlgNo" type="button">Fermer</button><button class="solid" id="dlgOk" type="button">Revendiquer</button></div>
+</dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const WEEKS=[
+  {id:'w52',d0:'2026-12-21',vac:1,lbl:'21 → 27 déc.',subs:{
+    sem:{day:'En semaine',lbl:'lun. 21, mar. 22, jeu. 24, ven. 25 déc.',chip:'En semaine',big:'21–25',top:'LUN.–VEN.',bot:'déc.',plus:'21–25 déc.'},
+    mer:{day:'Mercredi',lbl:'23 déc.',chip:'Mer. 23',big:'23',top:'MER.',bot:'déc.',plus:'mer. 23 déc.'},
+    we:{day:'Week-end',lbl:'25 → 27 déc.',chip:'Week-end 25–27',big:'25–27',top:'VEN.–DIM.',bot:'déc.',plus:'25–27 déc.'}}},
+  {id:'w53',d0:'2026-12-28',vac:1,lbl:'28 déc. → 3 janv.',subs:{
+    sem:{day:'En semaine',lbl:'lun. 28, mar. 29, jeu. 31 déc., ven. 1er janv.',chip:'En semaine',big:'28–1',top:'LUN.–VEN.',bot:'déc.–janv.',plus:'28 déc.–1er janv.'},
+    mer:{day:'Mercredi',lbl:'30 déc.',chip:'Mer. 30',big:'30',top:'MER.',bot:'déc.',plus:'mer. 30 déc.'},
+    we:{day:'Week-end',lbl:'1er → 3 janv.',chip:'Week-end 1er–3',big:'1–3',top:'VEN.–DIM.',bot:'janv.',plus:'1er–3 janv.'}}},
+  {id:'w01',d0:'2027-01-04',lbl:'4 → 10 janv.',subs:{
+    sem:{day:'En semaine',lbl:'lun. 4, mar. 5, jeu. 7, ven. 8 janv.',chip:'En semaine',big:'4–8',top:'LUN.–VEN.',bot:'janv.',plus:'4–8 janv.'},
+    mer:{day:'Mercredi',lbl:'6 janv.',chip:'Mer. 6',big:'6',top:'MER.',bot:'janv.',plus:'mer. 6 janv.'},
+    we:{day:'Week-end',lbl:'8 → 10 janv.',chip:'Week-end 8–10',big:'8–10',top:'VEN.–DIM.',bot:'janv.',plus:'8–10 janv.'}}},
+  {id:'w02',d0:'2027-01-11',lbl:'11 → 17 janv.',subs:{
+    sem:{day:'En semaine',lbl:'lun. 11, mar. 12, jeu. 14, ven. 15 janv.',chip:'En semaine',big:'11–15',top:'LUN.–VEN.',bot:'janv.',plus:'11–15 janv.'},
+    mer:{day:'Mercredi',lbl:'13 janv.',chip:'Mer. 13',big:'13',top:'MER.',bot:'janv.',plus:'mer. 13 janv.'},
+    we:{day:'Week-end',lbl:'15 → 17 janv.',chip:'Week-end 15–17',big:'15–17',top:'VEN.–DIM.',bot:'janv.',plus:'15–17 janv.'}}}];
+const TYPES={'Spectacle':'#C2255C','Sciences':'#1C64F2','Exposition':'#7048E8','Plein air':'#2B8A3E','Sport':'#C2410C','Autres':'#475569'};
+const TORDER=Object.keys(TYPES);
+const AGES=[['0-3','0–3 ans'],['4-6','4–6 ans'],['7-9','7–9 ans'],['10-12','10–12 ans']];
+const ALL=['0-3','4-6','7-9','10-12'];
+const ACT='https://claude.ai/artifact/833MUMMctRCsvBVzeakNaK';
+// Index des lieux du catalogue (page Activités), pour les favoris communs
+const PMIN=[{"id": "act-cur-005", "n": "Musée des Confluences", "t": "Exposition", "v": "Lyon 2e"}, {"id": "act-cur-003", "n": "Théâtre Comédie Odéon", "t": "Spectacle", "v": "Lyon 2e"}, {"id": "act-cur-001", "n": "Théâtre La Maison de Guignol", "t": "Spectacle", "v": "Lyon 5e"}, {"id": "act-cur-002", "n": "Théâtre Le Guignol de Lyon", "t": "Spectacle", "v": "Lyon 5e"}, {"id": "act-cur-006", "n": "Parc zoologique de la Tête d'Or", "t": "Plein air", "v": "Lyon 6e"}, {"id": "act-cur-007", "n": "Mini World Lyon", "t": "Exposition", "v": "Vaulx-en-Velin"}, {"id": "act-cur-004", "n": "Le Planétarium", "t": "Sciences", "v": "Vaulx-en-Velin"}, {"id": "act-1ee0db350b", "n": "Patinoire Charlemagne", "t": "Sport", "v": "Lyon 2e"}, {"id": "act-3b4fd98d79", "n": "Patinoire Baraban", "t": "Sport", "v": "Lyon 3e"}, {"id": "act-d9359d637e", "n": "Piscine Garibaldi", "t": "Sport", "v": "Lyon 3e"}, {"id": "act-1c55cc56f6", "n": "Piscine Tronchet", "t": "Sport", "v": "Lyon 6e"}, {"id": "act-1ad34ed840", "n": "Piscine du Rhône", "t": "Sport", "v": "Lyon 7e"}, {"id": "act-d8135a5ff2", "n": "Piscine d'hiver de Vaise", "t": "Sport", "v": "Lyon 9e"}, {"id": "act-c4cb5d0106", "n": "Piscine d'été de la Duchère", "t": "Sport", "v": "Lyon 9e"}, {"id": "act-bfe1b72944", "n": "Lyon Plage", "t": "Sport", "v": "Lyon 4e"}, {"id": "act-3df9fce69c", "n": "LOU Piscine - UCPA Aqua Stadium de Lyon", "t": "Sport", "v": "Lyon 7e"}, {"id": "act-a3bbb795b6", "n": "Centre aquatique Camille Muffat", "t": "Sport", "v": "Décines-Charpieu"}, {"id": "act-a5e35657c1", "n": "Centre aquatique Les Vagues", "t": "Sport", "v": "Meyzieu"}, {"id": "act-95b0612517", "n": "Piscine Isabelle Jouffroy", "t": "Sport", "v": "Caluire-et-Cuire"}, {"id": "act-1ecaa4ad3e", "n": "Centre aquatique Calicéo", "t": "Sport", "v": "Sainte-Foy-lès-Lyon"}, {"id": "act-d104545d4c", "n": "Fourvière Aventure", "t": "Plein air", "v": "Lyon 5e"}, {"id": "act-9d3ca6dd8c", "n": "City Aventure", "t": "Plein air", "v": "Sainte-Foy-lès-Lyon"}, {"id": "act-90dc031876", "n": "Bowling du 8ème", "t": "Autres", "v": "Lyon 8e"}, {"id": "act-c8b28f506a", "n": "Bowling de l'Ouest lyonnais", "t": "Autres", "v": "Brignais"}, {"id": "act-3a5c2f9c3d", "n": "Golf du Parc de Miribel Jonage", "t": "Sport", "v": "Vaulx-en-Velin"}, {"id": "act-88d403ddb8", "n": "Base Canoë-Kayak", "t": "Sport", "v": "Lyon 7e"}, {"id": "act-cf82a8543d", "n": "Poney club du Grand Celard", "t": "Sport", "v": "Chasselay"}, {"id": "act-74307fc977", "n": "Centre Équestre de Tournebride", "t": "Sport", "v": "Dardilly"}];
+const TCOL={'Spectacle':'#C2255C','Sciences':'#1C64F2','Exposition':'#7048E8','Plein air':'#2B8A3E','Sport':'#C2410C','Autres':'#475569'};
+// res: réservation conseillée · acc: accessibilité connue ('poussette', 'pmr') — seulement quand l'info est vérifiée
+const EV=[
+{id:'cur-marche-noel-carnot',free:1,t:ALL,s:['w52-mer'],c:'Autres',n:'Le marché de Noël de la place Carnot',a:'Tous âges',p:'Entrée libre',l:'Place Carnot',v:'Lyon 2e',ad:'Place Carnot, 69002 Lyon',in:0,prive:0,h:{'w52-mer':'Mer. 23 déc. · 11h–20h (dernier jour le jeu. 24)'},tip:'Une centaine de chalets devant Perrache. Dernière semaine : allez-y avant Noël.',ev:'https://www.marche-noel-lyon.com/',site:'https://www.lyon.fr/lieu/marches-divers/marche-de-noel'},
+{id:'cur-guignol-bebe',res:1,lid:'act-cur-001',t:['0-3'],s:['w53-mer','w53-we'],c:'Spectacle',n:'Mon 1er Guignol – Une aventure de Noël',a:'Dès 1 an',p:'Dès 11,90 €',l:'Théâtre La Maison de Guignol',v:'Lyon 5e',ad:'2 montée du Gourguillon, 69005 Lyon',in:1,prive:1,h:{'w53-mer':'Mer. 30 déc. · horaires sur la billetterie','w53-we':'Sam. 2 janv. (pas le 1er) · horaires sur la billetterie'},tip:'Spectacle d’éveil musical, souvent complet : réservez.',ev:'https://lamaisondeguignol.mapado.com/',site:'https://www.lamaisondeguignol.fr/'},
+{id:'cur-guignol-lutins',res:1,lid:'act-cur-001',t:['0-3','4-6'],s:['w53-mer','w53-we'],c:'Spectacle',n:'Le Noël de Guignol et les lutins farceurs',a:'Dès 3 ans',p:'11 € enfant · 13 €',l:'Théâtre La Maison de Guignol',v:'Lyon 5e',ad:'2 montée du Gourguillon, 69005 Lyon',in:1,prive:1,h:{'w53-mer':'Mer. 30 déc. · 10h30, 14h30, 16h','w53-we':'Sam. 2 janv. · 10h30, 14h30, 16h (fermé le 1er)'},tip:'45 min. Payant dès 18 mois.',ev:'https://lamaisondeguignol.mapado.com/',site:'https://www.lamaisondeguignol.fr/'},
+{id:'cur-completement-fondus',res:1,lid:'act-cur-002',t:['4-6'],s:['w53-mer','w53-we'],c:'Spectacle',n:'Complètement fondus !',a:'Dès 3 ans',p:'13 €',l:'Théâtre Le Guignol de Lyon',v:'Lyon 5e',ad:'2 rue Louis Carrand, 69005 Lyon',in:1,prive:0,h:{'w53-mer':'Mer. 30 déc. · 10h30 et 15h30','w53-we':'Sam. 2 janv. · 15h30'},tip:'Réservation obligatoire.',ev:'https://tgl-billetterie.mapado.com/event/773223-completement-fondus',site:'https://www.theatreleguignoldelyon.fr/'},
+{id:'cur-au-lit-noel',lid:'act-cur-003',t:['4-6'],s:['w53-mer','w53-we'],c:'Spectacle',n:'Au lit ! Demain c’est Noël !',a:'Dès 3 ans',p:'10 € enfant · 14 €',l:'Théâtre Comédie Odéon',v:'Lyon 2e',ad:'6 rue Grôlée, 69002 Lyon',in:1,prive:1,h:{'w53-mer':'Mer. 30 déc. · 15h (50 min)','w53-we':'Sam. 2 janv. · 15h (50 min)'},tip:'',ev:'',site:'https://www.comedieodeon.com/'},
+{id:'cur-planet-altair',res:1,lid:'act-cur-004',t:['4-6'],s:['w53-mer'],c:'Sciences',n:'Vacances sur Altaïr',a:'4–7 ans',p:'Voir billetterie',l:'Le Planétarium',v:'Vaulx-en-Velin',ad:'Place de la Nation, 69120 Vaulx-en-Velin',in:1,prive:0,h:{'w53-mer':'Mer. 30 déc. · 15h30'},tip:'Séance sous le dôme. Réservation indispensable.',ev:'https://billetterie.planetariumvv.com/',site:'https://www.planetariumvv.com/'},
+{id:'cur-planet-terre-lune',res:1,lid:'act-cur-004',t:['7-9','10-12'],s:['w53-mer'],c:'Sciences',n:'Terre, Lune, Soleil au Planétarium',a:'7–12 ans',p:'Voir billetterie',l:'Le Planétarium',v:'Vaulx-en-Velin',ad:'Place de la Nation, 69120 Vaulx-en-Velin',in:1,prive:0,h:{'w53-mer':'Mer. 30 déc. · 11h'},tip:'Réservation indispensable.',ev:'https://billetterie.planetariumvv.com/',site:'https://www.planetariumvv.com/'},
+{id:'cur-planet-poussieres',res:1,lid:'act-cur-004',t:['10-12'],s:['w53-mer'],c:'Sciences',n:'Poussières d’étoiles au Planétarium',a:'Dès 8 ans',p:'Voir billetterie',l:'Le Planétarium',v:'Vaulx-en-Velin',ad:'Place de la Nation, 69120 Vaulx-en-Velin',in:1,prive:0,h:{'w53-mer':'Mer. 30 déc. · 17h'},tip:'Réservation indispensable.',ev:'https://billetterie.planetariumvv.com/',site:'https://www.planetariumvv.com/'},
+{id:'cur-animal-culte',lid:'act-cur-005',t:['7-9','10-12'],s:['w53-mer','w53-we'],c:'Exposition',n:'Animal culte',a:'Dès 8 ans',p:'Gratuit −18 ans',l:'Musée des Confluences',v:'Lyon 2e',ad:'86 quai Perrache, 69002 Lyon',in:1,prive:0,h:{'w53-mer':'Mer. 30 déc. · 10h30–18h30','w53-we':'Sam. et dim. · 10h30–18h30 (1er janv. à vérifier)'},tip:'Adulte jusqu’à 12 €, billet valable pour tout le musée.',ev:'https://museedesconfluences.fr/fr/expositions/expositions-temporaires/animal-culte',site:'https://www.museedesconfluences.fr/'},
+{id:'cur-au-mali',lid:'act-cur-005',t:['7-9','10-12'],s:['w53-mer','w53-we'],c:'Exposition',n:'Au Mali, quand les animaux dansent',a:'Dès 6 ans',p:'Gratuit −18 ans',l:'Musée des Confluences',v:'Lyon 2e',ad:'86 quai Perrache, 69002 Lyon',in:1,prive:0,h:{'w53-mer':'Mer. 30 déc. · 10h30–18h30','w53-we':'Sam. et dim. · 10h30–18h30 (1er janv. à vérifier)'},tip:'Même billet qu’Animal culte : faites les deux.',ev:'https://museedesconfluences.fr/fr/expositions/expositions-temporaires/au-mali',site:'https://www.museedesconfluences.fr/'},
+{id:'cur-grande-roue',t:['0-3','7-9','10-12'],s:['w53-mer','w53-we'],c:'Plein air',n:'La grande roue de Bellecour',a:'Tous âges',p:'Gratuit −3 ans · 6 € enfant',l:'Place Bellecour',v:'Lyon 2e',ad:'Place Bellecour, 69002 Lyon',in:0,prive:1,h:{'w53-mer':'Mer. 30 déc. · 11h–22h','w53-we':'Ven.–dim. · dès 11h (1er janv. à vérifier)'},tip:'Adulte 9 €. Enfant = moins de 1,20 m. Vue sur Fourvière.',ev:'',site:'https://www.grande-roue-lyon.fr/'},
+{id:'cur-patinoire-charlemagne',lid:'act-1ee0db350b',t:ALL,s:['w53-mer','w53-we'],c:'Sport',n:'Patiner en famille à Charlemagne',a:'Tous âges',p:'4 € · 8 € avec patins',l:'Patinoire Charlemagne',v:'Lyon 2e',ad:'100 cours Charlemagne, 69002 Lyon',in:1,prive:0,h:{'w53-mer':'Mer. 30 déc. · 10h–12h et 14h–17h30','w53-we':'Sam. 14h–17h30 · dim. 10h30–13h et 14h–17h30 (fermé le 1er)'},tip:'Gratuit avant 4 ans, patinettes pour les petits. Moins de 12 ans accompagnés.',ev:'',site:'https://www.lyon.fr/lieu/patinoires/patinoire-charlemagne'},
+{id:'cur-zoo-tete-dor',acc:'poussette',lid:'act-cur-006',free:1,t:['0-3'],s:['w53-mer','w53-we'],c:'Plein air',n:'Le zoo du parc de la Tête d’Or',a:'Tous âges',p:'Gratuit',l:'Parc de la Tête d’Or',v:'Lyon 6e',ad:'Parc de la Tête d’Or, 69006 Lyon',in:0,prive:0,h:{'w53-mer':'Mer. 30 déc. · en journée','w53-we':'Ven.–dim. · en journée'},tip:'Entrée du zoo par le portail sud. Poussette bienvenue.',ev:'',site:'https://www.lyon.fr/lieu/jardins/parc-zoologique'},
+{id:'cur-sisters-mini-world',lid:'act-cur-007',t:['4-6','7-9','10-12'],s:['w53-mer','w53-we'],c:'Exposition',n:'Les Sisters à Mini World',a:'Dès 3 ans',p:'Voir billetterie',l:'Mini World Lyon',v:'Vaulx-en-Velin',ad:'3 avenue de Bohlen, 69120 Vaulx-en-Velin',in:1,prive:1,h:{'w53-mer':'Mer. 30 déc. · 10h–19h','w53-we':'Ven.–dim. · 10h–19h (1er janv. à vérifier)'},tip:'Parc de miniatures animées, prévoir 2 h.',ev:'',site:'https://miniworld-lyon.com/'}];
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const load=(k,f)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??f}catch(_){return f}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}};
+let S=Object.assign({week:'w53',sub:'all',ages:['4-6'],themes:[],prix:'tous',chaud:false},load('slg-agenda2',{}));
+if(!WEEKS.some(w=>w.id===S.week))S.week='w53';
+if(!['all','sem','mer','we'].includes(S.sub))S.sub='all';
+if(!['tous','gratuit','payant'].includes(S.prix))S.prix='tous';
+S.ages=(Array.isArray(S.ages)?S.ages:[]).filter(a=>ALL.includes(a));
+S.themes=(Array.isArray(S.themes)?S.themes:[]).filter(t=>TYPES[t]);
+let view='agenda';
+let favs=new Set(load('slg-favoris',[]));
+const ic={
+ star:'<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.3l1-6.2L3 9.7l6.2-.9z"/></svg>',
+ share:'<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>',
+ map:'<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-7-7-12a7 7 0 0 1 14 0c0 5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>',
+ cal:'<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>',
+ filt:'<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 6h16M7 12h10M10 18h4"/></svg>'};
+const W=()=>WEEKS.find(w=>w.id===S.week);
+const keys=()=>S.sub==='all'?['sem','mer','we'].map(k=>S.week+'-'+k):[S.week+'-'+S.sub];
+const slot=k=>{const[w,s]=k.split('-');const wk=WEEKS.find(x=>x.id===w);return{wk,sub:s,info:wk.subs[s]}};
+const ageOK=e=>S.ages.every(a=>e.t.includes(a));
+const prixOK=e=>S.prix==='tous'||(S.prix==='gratuit')===!!e.free;
+const base=()=>{const ks=keys();return EV.filter(e=>e.s.some(s=>ks.includes(s))&&ageOK(e)&&prixOK(e)&&(!S.chaud||e.in))};
+const ageTxt=()=>{if(!S.ages.length)return'tous les âges';const l=AGES.filter(a=>S.ages.includes(a[0])).map(a=>a[1]);return 'les '+(l.length>1?l.slice(0,-1).join(', ')+' et '+l.at(-1):l[0])};
+const nFilt=()=>S.themes.length+(S.prix!=='tous'?1:0)+(S.chaud?1:0);
+
+// ---------- Météo ----------
+// Sur le site : prévision Open-Meteo en direct (gratuit, sans clé, licence CC BY 4.0, 16 jours max).
+// Dans l'aperçu claude.ai, l'appel est bloqué : on affiche un exemple signalé comme tel.
+const MURL='https://api.open-meteo.com/v1/forecast?latitude=45.76&longitude=4.84&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Europe%2FParis&forecast_days=16';
+const NORM={min:3,max:8}; // normales de saison à Lyon fin décembre
+let MET=null,DEMO=false;
+const pad=n=>String(n).padStart(2,'0');
+const iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const addD=(s,n)=>{const[y,m,d]=s.split('-').map(Number);return iso(new Date(y,m-1,d+n))};
+const ahead=s=>{const[y,m,d]=s.split('-').map(Number),t=new Date();return Math.round((new Date(y,m-1,d)-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/864e5)};
+const JOURS=['dim.','lun.','mar.','mer.','jeu.','ven.','sam.'];
+const dLbl=s=>{const[y,m,d]=s.split('-').map(Number);return JOURS[new Date(y,m-1,d).getDay()]+' '+(d===1?'1er':d)};
+function wx(c){if(c==null)return['nuage','Tendance'];if(c===0)return['soleil','Ensoleillé'];if(c<=2)return['eclaircie','Éclaircies'];if(c===3)return['nuage','Couvert'];if(c<=48)return['brume','Brouillard'];if(c<=67||(c>=80&&c<=82))return['pluie',c>=80?'Averses':'Pluie'];if(c<=77||c===85||c===86)return['neige','Neige'];return['pluie','Orageux']}
+function ico(k){const s='<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">',sun='<circle cx="13" cy="13" r="7" fill="#F59F00"/>',cl='<path d="M10 28h17a6 6 0 0 0 0-12 8 8 0 0 0-15-1 6.5 6.5 0 0 0-2 13z" fill="#8A97A8"/>';
+  return s+({soleil:'<circle cx="18" cy="18" r="8" fill="#F59F00"/><g stroke="#F59F00" stroke-width="2.5" stroke-linecap="round"><path d="M18 3v4M18 29v4M3 18h4M29 18h4M7.5 7.5l2.8 2.8M25.7 25.7l2.8 2.8M7.5 28.5l2.8-2.8M25.7 10.3l2.8-2.8"/></g>',
+  eclaircie:sun+cl,nuage:cl,brume:cl+'<path d="M6 31h24M9 34h18" stroke="#8A97A8" stroke-width="2" stroke-linecap="round"/>',
+  pluie:cl.replace('28h','24h').replace('0 0 -2 13','0 0 -2 9')+'<path d="M13 27l-2 5M19 27l-2 5M25 27l-2 5" stroke="#1C64F2" stroke-width="2.5" stroke-linecap="round"/>',
+  neige:cl.replace('28h','24h')+'<g fill="#1C64F2"><circle cx="12" cy="30" r="2"/><circle cx="19" cy="32" r="2"/><circle cx="26" cy="30" r="2"/></g>'}[k]||cl)+'</svg>'}
+function demo(){ // exemple plausible, uniquement pour l'aperçu
+  const out={};let d='2026-12-14';const C=[3,61,2,1,3,45,80,2,0,3,61,3,1,2,3,0,2,61,3,1,1];
+  C.forEach((c,i)=>{out[d]={c,mx:[7,6,8,9,7,5,6,8,9,7,5,6,8,7,6,9,8,6,5,7,8][i],mn:[2,3,1,0,2,1,3,2,0,1,3,2,1,0,2,-1,1,3,2,0,1][i],p:c>=51?70:c>=3?30:5};d=addD(d,1)});return out}
+async function loadMet(){
+  try{const r=await fetch(MURL);if(!r.ok)throw 0;const j=await r.json(),o={};
+    j.daily.time.forEach((t,i)=>o[t]={c:j.daily.weather_code[i],mx:Math.round(j.daily.temperature_2m_max[i]),mn:Math.round(j.daily.temperature_2m_min[i]),p:j.daily.precipitation_probability_max[i]});MET=o}
+  catch(_){MET=demo();DEMO=true;const n=document.getElementById('demoNote');if(n)n.textContent=' (exemple dans cet aperçu)'}
+  meteo()}
+const day=s=>MET&&MET[s]&&(DEMO||ahead(s)<=15)?MET[s]:null;
+const avail=s=>{const[y,m,d]=addD(s,-15).split('-').map(Number);return `${d===1?'1er':d} ${['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'][m-1]}`};
+
+function box(k,tmp,lbl){return `<span class="mb" title="${lbl}">${ico(k)}${tmp}</span>`}
+function oneDay(s,short){
+  const m=day(s),tag=short?`<small>${short}</small> `:'';
+  if(!m)return box('nuage',`${tag}${NORM.min}° <span>/ ${NORM.max}°</span>`,'Normales de saison, prévision vers le '+avail(s));
+  const[k,t]=wx(m.c);return box(k,`${tag}${m.mx}° <span>/ ${m.mn}°</span>`,t)}
+function meteo(){
+  const el=$('#meteo'),w=W();if(!MET||view!=='agenda'){el.innerHTML='';return}
+  const mer=addD(w.d0,2),sam=addD(w.d0,5),dim=addD(w.d0,6);
+  if(S.sub==='mer')el.innerHTML=oneDay(mer,'');
+  else if(S.sub==='we')el.innerHTML=oneDay(sam,'sam.')+oneDay(dim,'dim.');
+  else{const ok=[0,1,2,3,4,5,6].map(i=>day(addD(w.d0,i))).filter(Boolean);
+    if(ok.length<3){el.innerHTML=box('nuage',`${NORM.min}° <span>à ${NORM.max}°</span>`,'Normales de saison');return}
+    const wet=ok.filter(m=>(m.p??0)>=50).length,k=wet>=ok.length/2?'pluie':wet?'eclaircie':'soleil';
+    el.innerHTML=box(k,`${Math.min(...ok.map(m=>m.mn))}° <span>à ${Math.max(...ok.map(m=>m.mx))}°</span>`,'Tendance de la semaine')}}
+
+function bar(){
+  const n=nFilt();
+  const cw=W();
+  $('#weeks').innerHTML=WEEKS.map(w=>`<button type="button" class="chip" role="tab" data-day="${w.id}|${S.sub}" aria-selected="${S.week===w.id}">${w.lbl}</button>`).join('');
+  $('#days').innerHTML=[['all','Toute la semaine'],['sem',cw.subs.sem.chip],['mer',cw.subs.mer.chip],['we',cw.subs.we.chip]].map(([k,l])=>`<button type="button" class="chip" role="tab" data-day="${cw.id}|${k}" aria-selected="${S.sub===k}">${l}</button>`).join('');
+  $('#ages').innerHTML=`<button type="button" class="chip" data-age="" aria-pressed="${!S.ages.length}">Tous</button>`+
+    AGES.map(([k,l])=>`<button type="button" class="chip" data-age="${k}" aria-pressed="${S.ages.includes(k)}">${l}</button>`).join('');
+  $('#openF').innerHTML=`${ic.filt}<span>Filtres</span>${n?`<span class="badge">${n}</span>`:''}`;$('#openF').setAttribute('aria-label','Filtres'+(n?`, ${n} actif${n>1?'s':''}`:''));
+  ['#weeks','#days'].forEach(id=>{const r=$(id),sel=r.querySelector('[aria-selected=true]');if(sel&&(sel.offsetLeft<r.scrollLeft||sel.offsetLeft+sel.offsetWidth>r.scrollLeft+r.clientWidth))r.scrollLeft=Math.max(0,sel.offsetLeft-8)});
+}
+function sheet(){
+  const b=base(),cnt=t=>b.filter(e=>e.c===t).length;
+  $('#themes').innerHTML=TORDER.map(t=>{const n=cnt(t),on=S.themes.includes(t);return `<button type="button" class="chip" data-th="${t}" style="--t:${TYPES[t]}" aria-pressed="${on}" ${!n&&!on?'disabled':''}><i></i>${t} <span class="c">${n}</span></button>`}).join('');
+  $('#prix').innerHTML=[['tous','Tous'],['gratuit','Gratuit'],['payant','Payant']].map(([k,l])=>`<button type="button" class="chip" data-prix="${k}" aria-pressed="${S.prix===k}">${l}</button>`).join('');
+  $('#chaud').innerHTML=`<button type="button" class="chip" data-chaud="0" aria-pressed="${!S.chaud}">Tout</button><button type="button" class="chip" data-chaud="1" aria-pressed="${S.chaud}">Au chaud seulement</button>`;
+  const r=b.filter(e=>!S.themes.length||S.themes.includes(e.c)).length;
+  $('#filtOk').textContent=r?`Voir ${r} idée${r>1?'s':''}`:'Aucune idée';
+}
+function card(e,ks){
+  const f=favs.has(e.id),mine=e.s.filter(s=>ks.includes(s)),o=slot(mine[0]),sl=o.info;
+  const more=mine.slice(1).map(k=>slot(k).info.plus);
+  const maps='https://www.google.com/maps/dir/?api=1&destination='+encodeURIComponent(e.l+', '+e.ad);
+  const link=e.ev?`<a class="go" href="${esc(e.ev)}" target="_blank" rel="noopener">Voir l'événement</a>`:`<a class="go pl" href="${esc(e.site)}" target="_blank" rel="noopener">Voir le site du lieu</a>`;
+  const badges=(e.res?'<span class="k res">Réservation conseillée</span>':'')+(e.acc==='poussette'?'<span class="k acc">Poussette OK</span>':e.acc==='pmr'?'<span class="k acc">Accès PMR</span>':'');
+  return `<article class="card" id="sortie-${e.id}" style="--t:${TYPES[e.c]||'#111'}"><div class="tick"><small>${sl.top}</small><strong>${sl.big}</strong><small>${sl.bot}</small>${more.map(m=>`<span class="plus">+ ${m}</span>`).join('')}<em>${e.in?'Au chaud':'Dehors'}</em></div>
+  <div class="body"><span class="cat">${esc(e.c)}</span><h3>${esc(e.n)}</h3>
+  <div class="keys"><span class="age">${esc(e.a)}</span><span class="k${e.free?' free':''}">${esc(e.p)}</span>${badges}</div>
+  <p class="where"><b>${esc(e.l)}</b> · ${esc(e.v)}</p>${e.lid?`<a class="lieu" href="${ACT}#lieu-${e.lid}" target="_blank" rel="noopener">Voir la fiche du lieu ›</a>`:''}${mine.map(s=>`<p class="when">${esc(e.h[s])}</p>`).join('')}${e.tip?`<p class="tip">${esc(e.tip)}</p>`:''}
+  ${link}
+  <div class="acts"><button type="button" class="fav" data-fav="${e.id}" aria-pressed="${f}" aria-label="${f?'Retirer des':'Ajouter aux'} favoris : ${esc(e.n)}">${ic.star}Favori</button>
+  <button type="button" data-share="${e.id}|${mine[0]}">${ic.share}Partager</button><a href="${maps}" target="_blank" rel="noopener">${ic.map}Itinéraire</a>
+  <button type="button" data-ics="${e.id}|${mine[0]}" aria-label="Ajouter à mon agenda : ${esc(e.n)}">${ic.cal}Agenda</button></div></div></article>`}
+function render(){
+  meteo();
+  const nf=[...favs].filter(id=>EV.some(e=>e.id===id)||PMIN.some(p=>p.id===id)).length;$('#favN').hidden=!nf;$('#favN').textContent=nf;
+  $('#tAg').setAttribute('aria-current',view==='agenda'?'page':'false');$('#tFav').setAttribute('aria-current',view==='fav'?'page':'false');
+  $('#bar').hidden=view!=='agenda';
+  if(view==='fav'){
+    $('#h1').textContent='Mes favoris';$('#hp').textContent='Vos sorties et vos lieux gardés, au même endroit.';
+    const r=EV.filter(e=>favs.has(e.id)),pl=PMIN.filter(p=>favs.has(p.id)),n=r.length+pl.length;
+    $('#ttl').textContent=n?`${n} favori${n>1?'s':''}`:'Aucun favori pour l’instant';$('#sub').textContent='';
+    $('#list').innerHTML=n?(r.length?`<h3 class="fsec">Sorties de l’agenda</h3>`+r.map(e=>card(e,e.s)).join(''):'')+
+      (pl.length?`<h3 class="fsec">Lieux</h3>`+pl.map(p=>`<a class="prow" style="--t:${TCOL[p.t]}" href="${ACT}#lieu-${p.id}" target="_blank" rel="noopener"><b>${esc(p.n)}</b><small>${esc(p.v)} ›</small></a>`).join(''):'')
+      :`<div class="empty"><h3>Touchez l’étoile d’une sortie ou d’un lieu</h3><p>Elle se range ici, sur ce téléphone, pour la retrouver le jour J.</p><button type="button" id="toAg">Voir l’agenda</button></div>`;
+    return}
+  $('#h1').textContent=W().vac?'L’agenda des vacances de Noël':'L’agenda des sorties';$('#hp').textContent='5 à 7 idées par âge et par jour. On a trié pour vous.';
+  const w=W(),b=base(),ks=keys();
+  const r=b.filter(e=>!S.themes.length||S.themes.includes(e.c)).sort((x,y)=>TORDER.indexOf(x.c)-TORDER.indexOf(y.c)||x.n.localeCompare(y.n,'fr'));
+  $('#ttl').textContent=r.length?`${r.length} idée${r.length>1?'s':''} pour ${ageTxt()}`:`Rien pour ${ageTxt()}`;
+  const extra=[S.ages.length>1?'qui conviennent à tous':'',...S.themes,S.prix!=='tous'?S.prix:'',S.chaud?'au chaud':''].filter(Boolean).join(' · ');
+  $('#sub').textContent=(S.sub==='all'?'Semaine du '+w.lbl:w.subs[S.sub].day+' '+w.subs[S.sub].lbl)+(extra?' · '+extra:'');
+  if(!r.length){
+    const inSlot=EV.filter(e=>e.s.some(s=>ks.includes(s))),byAge=inSlot.filter(ageOK);
+    const why=!inSlot.length?'La sélection de ce créneau est en préparation.':!byAge.length?'Aucune idée ne convient à tous ces âges à la fois. Retirez un âge.':'Aucune idée avec ces filtres. Retirez un thème ou changez le prix.';
+    $('#list').innerHTML=`<div class="empty"><h3>Pas encore d'idée ici</h3><p>${why}</p><button type="button" id="reset">Tout réafficher</button></div>`;
+  } else $('#list').innerHTML=r.map(e=>card(e,ks)).join('');
+  save('slg-agenda2',S);
+}
+function ics(e,k){
+  const o=slot(k),d0=o.wk.d0,h=e.h[k]||'';let a,b;
+  if(o.sub==='sem'){a=d0;b=addD(d0,5)}
+  else if(o.sub==='mer'){a=addD(d0,2);b=addD(d0,3)}
+  else if(/^Sam\./.test(h)){a=addD(d0,5);b=addD(d0,6)}else if(/^Dim\./.test(h)){a=addD(d0,6);b=addD(d0,7)}else{a=addD(d0,4);b=addD(d0,7)}
+  const f=s=>s.replace(/-/g,''),t=s=>String(s).replace(/[\\,;]/g,m=>'\\'+m).replace(/\n/g,'\\n');
+  return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Sortir les gones//Agenda//FR','BEGIN:VEVENT','UID:'+e.id+'-'+k+'@sortirlesgones.fr','DTSTAMP:'+f(iso(new Date()))+'T000000Z','DTSTART;VALUE=DATE:'+f(a),'DTEND;VALUE=DATE:'+f(b),'SUMMARY:'+t(e.n),'LOCATION:'+t(e.l+', '+e.ad),'DESCRIPTION:'+t(h+(e.ev||e.site?' — '+(e.ev||e.site):'')),'END:VEVENT','END:VCALENDAR'].join('\r\n')}
+let tt;const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2600)};
+const dlg=$('#dlg'),filt=$('#filt'),tog=(arr,v)=>arr.includes(v)?arr.filter(x=>x!==v):[...arr,v];
+document.addEventListener('click',ev=>{
+  const b=ev.target.closest('button');if(!b)return;
+  if(b.dataset.day){const[w,k]=b.dataset.day.split('|');S.week=w;S.sub=k;bar();render()}
+  else if(b.dataset.age!==undefined){S.ages=b.dataset.age?tog(S.ages,b.dataset.age):[];bar();render()}
+  else if(b.id==='openF'){sheet();filt.showModal()}
+  else if(b.dataset.th){S.themes=tog(S.themes,b.dataset.th);sheet();bar();render()}
+  else if(b.dataset.prix){S.prix=b.dataset.prix;sheet();bar();render()}
+  else if(b.dataset.chaud){S.chaud=b.dataset.chaud==='1';sheet();bar();render()}
+  else if(b.id==='filtClear'){S.themes=[];S.prix='tous';S.chaud=false;sheet();bar();render()}
+  else if(b.id==='filtOk'||b.id==='filtX')filt.close();
+  else if(b.id==='reset'){S.ages=[];S.themes=[];S.prix='tous';S.chaud=false;bar();render()}
+  else if(b.id==='tFav'){view='fav';render();scrollTo(0,0)}
+  else if(b.id==='tAg'||b.id==='toAg'){view='agenda';bar();render();scrollTo(0,0)}
+  else if(b.dataset.fav){const id=b.dataset.fav;favs.has(id)?favs.delete(id):favs.add(id);save('slg-favoris',[...favs]);toast(favs.has(id)?'Ajouté aux favoris':'Retiré des favoris');render()}
+  else if(b.dataset.share){const[id,k]=b.dataset.share.split('|'),e=EV.find(x=>x.id===id);
+    const txt=`${e.n} — ${e.h[k]}, ${e.l} (${e.v}). ${e.a}, ${e.p}. ${e.ev||e.site}`;
+    if(navigator.clipboard)navigator.clipboard.writeText(txt).then(()=>toast('Infos copiées, à coller où vous voulez'),()=>toast('Copie impossible ici'));else toast('Copie impossible ici')}
+  else if(b.dataset.ics){const[id,k]=b.dataset.ics.split('|'),e=EV.find(x=>x.id===id);
+    if(window.self!==window.top){toast('Dans l’aperçu, le fichier agenda est bloqué. Sur le site, il s’ouvre dans votre agenda.');return}
+    const u=URL.createObjectURL(new Blob([ics(e,k)],{type:'text/calendar'})),a=document.createElement('a');a.href=u;a.download=e.id+'.ics';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)}
+  else if(b.id==='claimLink'){dlg.showModal();$('#dlgNo').focus()}
+  else if(b.id==='dlgNo')dlg.close();
+  else if(b.id==='dlgOk'){dlg.close();toast('Maquette : le formulaire de revendication arrive bientôt')}
+  else if(b.dataset.mock){toast('Maquette : page « '+b.dataset.mock+' » à venir')}
+});
+[dlg,filt].forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));
+function fromHash(){const m=location.hash.match(/^#sortie-([a-z0-9-]+)$/);if(!m)return;const e=EV.find(x=>x.id===m[1]);if(!e)return;
+  const[w,s]=e.s[0].split('-');Object.assign(S,{week:w,sub:'all',ages:[],themes:[],prix:'tous',chaud:false});view='agenda';bar();render();
+  const el=document.getElementById('sortie-'+e.id);if(el){el.classList.add('hl');el.scrollIntoView({block:'center'});setTimeout(()=>el.classList.remove('hl'),2500)}}
+bar();render();loadMet();fromHash();addEventListener('hashchange',fromHash);
+}
+</script>
+</body>
+</html>
