@@ -267,14 +267,15 @@
     "commune": "Lyon 3e",
     "lat": 45.756,
     "lon": 4.867,
-    "accessible_pmr": "inconnu",
+    "accessible_pmr": "non",
     "note": "Adresse à confirmer (sources contradictoires) ; coordonnées approximatives"
    },
    "public": {
     "age_min_mois": 36,
     "age_max_mois": 216,
     "note": "Cours : 3 ans, 4–5 ans, 6–9 ans, 10–13 ans, ados",
-    "niveau": "tous-niveaux"
+    "niveau": "tous-niveaux",
+    "parent_present": true
    },
    "creneaux": [],
    "creneaux_note": "Horaires d'ouverture et des cours à relever sur le site.",
@@ -287,7 +288,8 @@
    "inscription": {
     "statut": "inconnu",
     "modalite": "les-deux",
-    "lien": "https://partdieu.mroc.fr/"
+    "lien": "https://partdieu.mroc.fr/",
+    "seance_essai": true
    },
    "provenance": {
     "statut": "brouillon",
