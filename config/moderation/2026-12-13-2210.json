@@ -1,0 +1,43 @@
+{
+ "_note": "Atelier de curation, 13/12/2026 22:10:18",
+ "agenda": [
+  {
+   "id": "cur-celestins-dark-circus",
+   "creneau": "2026-W52-mer",
+   "tranches": [
+    "7-9"
+   ]
+  },
+  {
+   "id": "cur-sisters-mini-world",
+   "creneau": "2026-W53-mer",
+   "tranches": []
+  },
+  {
+   "id": "cur-sisters-mini-world",
+   "creneau": "2026-W53-we",
+   "tranches": []
+  },
+  {
+   "id": "cur-caillou-patachon",
+   "creneau": "2026-W52-mer",
+   "tranches": [
+    "10-12"
+   ]
+  },
+  {
+   "id": "cur-airt-de-famille",
+   "creneau": "2026-W52-mer",
+   "tranches": [
+    "0-3",
+    "4-6",
+    "7-9",
+    "10-12"
+   ]
+  }
+ ],
+ "retires": [
+  "cur-alouest-noel-magique",
+  "cur-sisters-mini-world"
+ ]
+}
