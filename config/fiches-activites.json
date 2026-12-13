@@ -277,7 +277,23 @@
     "niveau": "tous-niveaux",
     "parent_present": true
    },
-   "creneaux": [],
+   "creneaux": [
+    {
+     "jour": "samedi",
+     "debut": "08:00",
+     "fin": "00:00"
+    },
+    {
+     "jour": "dimanche",
+     "debut": "08:00",
+     "fin": "00:00"
+    },
+    {
+     "jour": "mercredi",
+     "debut": "07:00",
+     "fin": ""
+    }
+   ],
    "creneaux_note": "Horaires d'ouverture et des cours à relever sur le site.",
    "tarif": {
     "montant_min": 8,
