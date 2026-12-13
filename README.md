@@ -39,3 +39,9 @@ node scripts/activites.mjs --fixtures test/activites
 - `config/perimetre.json` : communes écartées des événements et du catalogue (pour l'instant : **Villeurbanne**). Les agendas OpenAgenda de Villeurbanne sont en pause (`actif: false`).
 - `config/evenements-manuels.json` : événements saisis à la main (curation, faits + lien officiel). Ils sont ajoutés chaque nuit à `evenements.json` et peuvent être mis dans l'agenda.
 - `config/moderation/2026-12-13-1100.json` : premier agenda (vacances de Noël, créneaux `2026-W53-mer` et `2026-W53-we`).
+
+## Atelier de curation (13 déc. 2026)
+Page « Atelier de curation » (artifact claude.ai) en trois écrans : trier l'agenda, compléter les fiches, créer une carte. Elle lit et écrit ce dépôt via le connecteur GitHub.
+- Créneaux de l'agenda : `AAAA-Wss-sem` (lun., mar., jeu., ven.), `AAAA-Wss-mer`, `AAAA-Wss-we` (ven. soir → dim. soir).
+- `config/fiches-activites.json` : fiches complétées (modèle `tech/modele-fiche-activite.md`), jointes chaque nuit aux cartes du catalogue (champ `fiche`, `statut`) par `scripts/fiches.mjs`. Un id `act-m…` = activité créée à la main.
+- Les événements créés à la main vont dans `config/evenements-manuels.json`, avec un bloc facultatif `revendication: {possible, statut, par}`.

@@ -9,6 +9,7 @@
 //           et, le lundi (ou si le catalogue n'existe pas encore), le catalogue d'activités via scripts/activites.mjs
 
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
+import { lireFiches, appliquerFiches } from './fiches.mjs';
 
 const DATASET = '5b598be088ee387c0c353714'; // DATAtourisme sur data.gouv.fr
 const JOURS = 90;                            // on garde les événements des 90 prochains jours
@@ -268,7 +269,7 @@ try {
 // ---------- Modération (revue hebdomadaire) ----------
 // Chaque fichier config/moderation/*.json contient (tous les champs sont facultatifs) :
 //   "valides": [ids], "retires": [ids]                     -> événements
-//   "agenda": [{ "id", "creneau": "2026-W52-mer" | "2026-W52-we", "tranches": ["0-3", ...] }]
+//   "agenda": [{ "id", "creneau": "2026-W52-sem" | "2026-W52-mer" | "2026-W52-we", "tranches": ["0-3", ...] }]
 //             (tranches vides = retiré de l'agenda)
 //   "activites_retires": [ids], "activites_remis": [ids]   -> cartes du catalogue d'activités
 // Les fichiers sont lus dans l'ordre des noms : le plus récent l'emporte.
@@ -281,7 +282,7 @@ try {
       (m.valides || []).forEach(id => { valides.add(String(id)); retires.delete(String(id)); });
       (m.retires || []).forEach(id => { retires.add(String(id)); valides.delete(String(id)); });
       for (const a of m.agenda || []) {
-        if (!a || !a.id || !/^\d{4}-W\d{2}-(mer|we)$/.test(a.creneau || '')) continue;
+        if (!a || !a.id || !/^\d{4}-W\d{2}-(sem|mer|we)$/.test(a.creneau || '')) continue;
         const k = `${a.id}|${a.creneau}`;
         if ((a.tranches || []).length) agendaSel.set(k, { id: String(a.id), creneau: a.creneau, tranches: a.tranches.map(String) });
         else agendaSel.delete(k);
@@ -303,11 +304,11 @@ await writeFile('data/a-verifier.json', JSON.stringify(douteux, null, 1));
 // ---------- Agenda (sélection manuelle : mercredis et week-ends) ----------
 // Lundi de la semaine ISO "AAAA-Wss" -> dates du créneau
 function datesCreneau(c) {
-  const [, y, w, s] = c.match(/^(\d{4})-W(\d{2})-(mer|we)$/);
+  const [, y, w, s] = c.match(/^(\d{4})-W(\d{2})-(sem|mer|we)$/);
   const jan4 = new Date(Date.UTC(+y, 0, 4));
   const lundi = new Date(jan4); lundi.setUTCDate(jan4.getUTCDate() - ((jan4.getUTCDay() + 6) % 7) + (+w - 1) * 7);
   const j = n => { const d = new Date(lundi); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
-  return s === 'mer' ? { debut: j(2), fin: j(2) } : { debut: j(4), fin: j(6) };
+  return s === 'sem' ? { debut: j(0), fin: j(4) } : s === 'mer' ? { debut: j(2), fin: j(2) } : { debut: j(4), fin: j(6) };
 }
 const parId = new Map(publies.map(e => [e.id, e]));
 const agenda = [];
@@ -322,6 +323,7 @@ await writeFile('data/agenda.json', JSON.stringify(agenda, null, 1));
 // ---------- Catalogue d'activités : on applique les retraits chaque jour ----------
 try {
   const acts = JSON.parse(await readFile('data/activites.json', 'utf8'));
+  appliquerFiches(acts, await lireFiches());            // fiches complétées dans l'atelier
   for (const a of acts) a.retire = actRetires.has(a.id) || horsPerimetre(a);
   await writeFile('data/activites.json', JSON.stringify(acts, null, 1));
 } catch (e) { /* catalogue pas encore créé */ }

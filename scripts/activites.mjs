@@ -7,6 +7,7 @@
 //           data/activites-meta.json (compteurs, colonnes repérées, erreurs)
 
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
+import { lireFiches, appliquerFiches } from './fiches.mjs';
 import { createHash } from 'node:crypto';
 
 const conf = JSON.parse(await readFile('config/activites.json', 'utf8'));
@@ -115,8 +116,9 @@ for (const s of conf.sources.filter(x => x.actif)) {
 let exclues = [];
 try { exclues = (JSON.parse(await readFile('config/perimetre.json', 'utf8')).communes_exclues || []).map(c => norm(c).replace(/[^a-z]/g, '')); } catch (e) { /* pas de fichier */ }
 const hors = a => exclues.some(c => norm(a.lieu && a.lieu.commune).replace(/[^a-z]/g, '').startsWith(c));
+appliquerFiches(cartes, await lireFiches());            // fiches complétées dans l'atelier
 for (const a of cartes) a.retire = retires.has(a.id) || hors(a);
-cartes.sort((a, b) => a.categories[0].localeCompare(b.categories[0]) || a.nom.localeCompare(b.nom, 'fr'));
+cartes.sort((a, b) => (a.categories[0] || '').localeCompare(b.categories[0]) || a.nom.localeCompare(b.nom, 'fr'));
 
 await mkdir('data', { recursive: true });
 await writeFile('data/activites.json', JSON.stringify(cartes, null, 1));
