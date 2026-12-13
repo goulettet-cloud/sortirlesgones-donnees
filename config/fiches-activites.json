@@ -29,6 +29,148 @@
     "derniere_verification": "2026-12-13",
     "a_verifier": "Coordonnées GPS ; horaires des séances ; ouverture 25 déc. et 1er janv."
    }
+  },
+  "act-mhapik01": {
+   "origine": "saisie",
+   "titre": "Hapik Lyon Part-Dieu — escalade ludique",
+   "categorie": "sport",
+   "discipline": "escalade",
+   "description_courte": "Salle d'escalade colorée avec des murs-défis à trois niveaux, en auto-assurage : on grimpe librement après une courte explication. Formule « mini grimpeurs » pour les petits.",
+   "organisateur": {"nom": "Hapik", "type": "prive", "site_web": "https://www.hapik.fr/", "telephone": "04 78 79 18 17"},
+   "lieu": {"id_lieu": "lieu-hapik-partdieu", "nom": "Hapik Lyon Part-Dieu (terrasse du centre Westfield La Part-Dieu)", "adresse": "133 rue Servient", "code_postal": "69003", "commune": "Lyon 3e", "lat": 45.761, "lon": 4.8565, "accessible_pmr": "inconnu", "note": "Coordonnées approximatives, à vérifier"},
+   "public": {"age_min_mois": 48, "age_max_mois": 216, "note": "Dès 4 ans (poids minimum 15 kg selon la marque)", "niveau": "decouverte"},
+   "creneaux": [
+    {"jour": "lundi", "debut": "09:45", "fin": "19:00"}, {"jour": "mardi", "debut": "09:45", "fin": "19:00"}, {"jour": "mercredi", "debut": "09:45", "fin": "19:00"}, {"jour": "jeudi", "debut": "09:45", "fin": "19:00"}, {"jour": "vendredi", "debut": "09:45", "fin": "19:00"}, {"jour": "samedi", "debut": "09:45", "fin": "19:00"}, {"jour": "dimanche", "debut": "09:45", "fin": "19:00"}
+   ],
+   "creneaux_note": "Horaires relevés sur CitizenKid, à confirmer sur le site.",
+   "tarif": {"montant_min": 6, "montant_max": 15, "periodicite": "seance", "note": "Séance libre 1h : 15 € · mini grimpeurs : 6 € · offre famille 2h : 80 € pour 4 · stages vacances"},
+   "inscription": {"statut": "ouverte", "modalite": "les-deux", "lien": "https://www.hapik.fr/"},
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {"nom": "CitizenKid", "url": "https://www.citizenkid.com/sortie/hapik-lyon-part-dieu-lyon-a1066175", "licence": "Faits relevés", "date_recuperation": "2026-12-13"},
+     {"nom": "Westfield La Part-Dieu", "url": "https://www.westfield.com/fr/france/lapartdieu/boutiques/hapik/75357", "licence": "Faits relevés", "date_recuperation": "2026-12-13"}
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Coordonnées GPS ; horaires et tarifs sur le site officiel ; lien de la page Lyon ; doublon éventuel avec une carte Data ES"
+   }
+  },
+  "act-mmrocla1": {
+   "origine": "saisie",
+   "titre": "MRoc Laennec — escalade de bloc en famille",
+   "categorie": "sport",
+   "discipline": "escalade",
+   "description_courte": "Grande salle d'escalade de bloc (sans corde) avec des blocs renouvelés et un bistrot. Cours à l'année par tranche d'âge et stages pendant les vacances.",
+   "organisateur": {"nom": "MRoc bloc & bistro", "type": "prive", "site_web": "https://laennec.mroc.fr/", "telephone": "04 86 11 27 21"},
+   "lieu": {"id_lieu": "lieu-mroc-laennec", "nom": "MRoc Laennec", "adresse": "49 rue du Président Krüger", "code_postal": "69008", "commune": "Lyon 8e", "lat": 45.7395, "lon": 4.878, "accessible_pmr": "inconnu", "note": "Coordonnées approximatives, à vérifier"},
+   "public": {"age_min_mois": 36, "age_max_mois": 216, "note": "Cours enfants de 3 à 18 ans ; séance libre plutôt dès 4 ans", "niveau": "tous-niveaux"},
+   "creneaux": [],
+   "creneaux_note": "Ouvert tous les jours ; horaires d'ouverture et des cours à relever sur le site.",
+   "tarif": {"montant_min": 8, "montant_max": 14.5, "periodicite": "seance", "note": "Entrée 8 € moins de 12 ans · 14,50 € adulte (tarifs CitizenKid, à confirmer)"},
+   "inscription": {"statut": "inconnu", "modalite": "les-deux", "lien": "https://laennec.mroc.fr/"},
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {"nom": "CitizenKid", "url": "https://www.citizenkid.com/sortie/mroc3-lyon-a1056917", "licence": "Faits relevés", "date_recuperation": "2026-12-13"}
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Coordonnées GPS ; horaires ; tarifs à jour ; doublon éventuel avec une carte Data ES"
+   }
+  },
+  "act-mmrocpd1": {
+   "origine": "saisie",
+   "titre": "MRoc Part-Dieu — escalade de bloc en famille",
+   "categorie": "sport",
+   "discipline": "escalade",
+   "description_courte": "Salle d'escalade de bloc de 1 500 m² avec bistrot, à côté de la Part-Dieu. Cours à l'année pour les 3–18 ans répartis par âge, et stages.",
+   "organisateur": {"nom": "MRoc bloc & bistro", "type": "prive", "site_web": "https://partdieu.mroc.fr/"},
+   "lieu": {"id_lieu": "lieu-mroc-partdieu", "nom": "MRoc Part-Dieu", "adresse": "86 rue du Pensionnat", "code_postal": "69003", "commune": "Lyon 3e", "lat": 45.756, "lon": 4.867, "accessible_pmr": "inconnu", "note": "Adresse à confirmer (sources contradictoires) ; coordonnées approximatives"},
+   "public": {"age_min_mois": 36, "age_max_mois": 216, "note": "Cours : 3 ans, 4–5 ans, 6–9 ans, 10–13 ans, ados", "niveau": "tous-niveaux"},
+   "creneaux": [],
+   "creneaux_note": "Horaires d'ouverture et des cours à relever sur le site.",
+   "tarif": {"montant_min": 8, "montant_max": 14.5, "periodicite": "seance", "note": "Séance 8 € moins de 12 ans · 14,50 € adulte (tarifs CitizenKid, à confirmer)"},
+   "inscription": {"statut": "inconnu", "modalite": "les-deux", "lien": "https://partdieu.mroc.fr/"},
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {"nom": "CitizenKid", "url": "https://www.citizenkid.com/sortie/mroc-part-dieu-lyon-a1057752", "licence": "Faits relevés", "date_recuperation": "2026-12-13"},
+     {"nom": "ClassPass", "url": "https://classpass.com/studios/mroc-part-dieu-lyon", "licence": "Faits relevés", "date_recuperation": "2026-12-13"}
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "ADRESSE (86 rue du Pensionnat selon ClassPass, autre adresse ailleurs) ; coordonnées ; horaires ; tarifs ; doublon éventuel Data ES. MRoc Villeurbanne non saisi (commune hors périmètre)."
+   }
+  },
+  "act-mmmilyo1": {
+   "origine": "saisie",
+   "titre": "Maison des mathématiques et de l'informatique (MMI)",
+   "categorie": "sciences-numerique",
+   "discipline": "mathématiques et informatique",
+   "description_courte": "Lieu de découverte des maths et de l'informatique animé par des enseignants-chercheurs : expositions à manipuler, jeux, ateliers, contes et clubs pour tous les âges.",
+   "organisateur": {"nom": "Maison des mathématiques et de l'informatique (Université de Lyon)", "type": "autre", "site_web": "https://mmi-lyon.fr/", "telephone": "04 72 72 81 09", "email": "contact@mmi-lyon.fr"},
+   "lieu": {"id_lieu": "lieu-mmi-lyon7", "nom": "Maison des mathématiques et de l'informatique", "adresse": "1 place de l'École", "code_postal": "69007", "commune": "Lyon 7e", "lat": 45.731, "lon": 4.833, "accessible_pmr": "inconnu", "acces": "Tram T1 ENS de Lyon · métro B Stade de Gerland · bus C22, 96 Halle Tony Garnier", "note": "Coordonnées approximatives, à vérifier"},
+   "public": {"age_min_mois": 36, "age_max_mois": 216, "note": "Tous publics ; âge conseillé selon l'exposition ou l'atelier", "niveau": "decouverte"},
+   "creneaux": [
+    {"jour": "mercredi", "debut": "14:30", "fin": "17:45"},
+    {"jour": "vendredi", "debut": "14:30", "fin": "17:45"},
+    {"jour": "samedi", "debut": "14:30", "fin": "18:30"}
+   ],
+   "creneaux_note": "Visites en deux séances (14h30–16h puis 16h15–fin). Vacances scolaires : sur réservation. Horaires relevés en 2023 : à confirmer.",
+   "tarif": {"montant_min": 0, "montant_max": 0, "periodicite": "seance", "note": "Entrée gratuite (à confirmer pour les ateliers et stages)"},
+   "inscription": {"statut": "inconnu", "modalite": "en-ligne", "lien": "https://mmi-lyon.fr/"},
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {"nom": "Office de tourisme (visiterlyon.com)", "url": "https://www.visiterlyon.com/sortir/culture-et-loisirs/culture-et-musees/les-musees-de-lyon/maison-des-mathematiques-et-de-l-informatique", "licence": "Faits relevés", "date_recuperation": "2026-12-13"},
+     {"nom": "Auvergne-Rhône-Alpes Tourisme", "url": "https://geotrek.auvergnerhonealpes-tourisme.com/api/fr/touristiccontents/16030/maison-des-mathematiques-et-de-linformatique.pdf?portal=4", "licence": "Faits relevés", "date_recuperation": "2026-12-13"},
+     {"nom": "CitizenKid", "url": "https://www.citizenkid.com/sortie/maison-des-mathematiques-et-de-linformatique-lyon-a1070214", "licence": "Faits relevés", "date_recuperation": "2026-12-13"}
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Horaires (données 2023) ; exposition en cours ; gratuité ; ouverture pendant les vacances de Noël ; coordonnées"
+   }
+  },
+  "act-mexaldec": {
+   "origine": "saisie",
+   "titre": "Exalto Décines — trampoline park et parcours ninja",
+   "categorie": "sport",
+   "discipline": "trampoline",
+   "description_courte": "Complexe de loisirs couvert : trampoline park (airbag géant, dodgeball), escalade ludique, parcours gonflable façon ninja et jeux d'énigmes en équipe.",
+   "organisateur": {"nom": "Exalto", "type": "prive", "site_web": "https://exalto-park.com/", "telephone": "04 28 29 23 90"},
+   "lieu": {"id_lieu": "lieu-exalto-decines", "nom": "Exalto Park Décines", "adresse": "2 avenue Simone Veil (allée Nord-Ouest)", "code_postal": "69150", "commune": "Décines-Charpieu", "lat": 45.765, "lon": 4.981, "accessible_pmr": "oui", "acces": "Parking gratuit", "note": "Coordonnées approximatives, à vérifier"},
+   "public": {"age_min_mois": 36, "age_max_mois": 216, "note": "Âge minimum par activité à confirmer sur le site", "niveau": "decouverte"},
+   "creneaux": [],
+   "creneaux_note": "Vacances scolaires (zone A) : tous les jours 10h–22h. Hors vacances : horaires sur le site.",
+   "tarif": {"montant_min": 9, "montant_max": 22, "periodicite": "seance", "note": "Trampoline + escalade ludique 1h : 15 €, 2h : 22 € · AirWarrior 1h : 9 € (Office de tourisme, à confirmer)"},
+   "inscription": {"statut": "ouverte", "modalite": "les-deux", "lien": "https://exalto-park.com/tarifs/"},
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {"nom": "Office de tourisme (visiterlyon.com)", "url": "https://www.visiterlyon.com/sortir/culture-et-loisirs/activites-loisirs-et-bien-etre/loisirs-indoor/exalto-park-decines", "licence": "Faits relevés", "date_recuperation": "2026-12-13"}
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Âges minimum ; horaires hors vacances ; tarifs à jour ; coordonnées. Exalto Villeurbanne non saisi (commune hors périmètre)."
+   }
+  },
+  "act-mexaldar": {
+   "origine": "saisie",
+   "titre": "Exalto Dardilly — trampoline park et loisirs couverts",
+   "categorie": "sport",
+   "discipline": "trampoline",
+   "description_courte": "Complexe de loisirs couvert : trampoline park, bowling, laser game et escape game, avec restauration sur place.",
+   "organisateur": {"nom": "Exalto", "type": "prive", "site_web": "https://exalto-park.com/", "telephone": "04 28 29 03 80"},
+   "lieu": {"id_lieu": "lieu-exalto-dardilly", "nom": "Exalto Dardilly", "adresse": "41 chemin du Moulin Carron", "code_postal": "69570", "commune": "Dardilly", "lat": 45.806, "lon": 4.755, "accessible_pmr": "inconnu", "note": "Coordonnées approximatives, à vérifier"},
+   "public": {"age_min_mois": 36, "age_max_mois": 216, "note": "Âge minimum par activité à confirmer sur le site", "niveau": "decouverte"},
+   "creneaux": [],
+   "creneaux_note": "Ouvert toute l'année ; horaires sur le site.",
+   "tarif": {"montant_min": 7, "montant_max": null, "periodicite": "seance", "note": "À partir de 7 € la partie ; détail sur exalto-park.com/tarifs"},
+   "inscription": {"statut": "ouverte", "modalite": "les-deux", "lien": "https://exalto-park.com/tarifs/"},
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {"nom": "Office de tourisme (visiterlyon.com)", "url": "https://www.visiterlyon.com/sortir/culture-et-loisirs/activites-loisirs-et-bien-etre/loisirs-indoor/exalto-dardilly", "licence": "Faits relevés", "date_recuperation": "2026-12-13"}
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Âges minimum ; horaires ; tarifs trampoline ; coordonnées"
+   }
   }
  }
 }
