@@ -1,0 +1,6 @@
+{
+  "_note": "Périmètre géographique. Les communes listées ici sont écartées des événements (toutes sources) et du catalogue d'activités. 13 déc. 2026 : Villeurbanne mise de côté pour l'instant (décision Thomas) ; retirer la ligne pour la réintégrer.",
+  "communes_exclues": [
+    "Villeurbanne"
+  ]
+}

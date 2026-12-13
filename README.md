@@ -34,3 +34,8 @@ L'appli lit `data/evenements.json` directement sur GitHub : **aucun redéploieme
 node scripts/collecte.mjs --csv test/exemple.csv
 node scripts/activites.mjs --fixtures test/activites
 ```
+
+## Périmètre et saisie manuelle (13 déc. 2026)
+- `config/perimetre.json` : communes écartées des événements et du catalogue (pour l'instant : **Villeurbanne**). Les agendas OpenAgenda de Villeurbanne sont en pause (`actif: false`).
+- `config/evenements-manuels.json` : événements saisis à la main (curation, faits + lien officiel). Ils sont ajoutés chaque nuit à `evenements.json` et peuvent être mis dans l'agenda.
+- `config/moderation/2026-12-13-1100.json` : premier agenda (vacances de Noël, créneaux `2026-W53-mer` et `2026-W53-we`).

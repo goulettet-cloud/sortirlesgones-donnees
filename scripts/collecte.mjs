@@ -247,6 +247,20 @@ const seen = new Set(dt.publies.map(cle));
 let publies = [...dt.publies, ...oa.publies.filter(e => !seen.has(cle(e)) && seen.add(cle(e)))]
   .sort((a, b) => a.date.localeCompare(b.date) || a.heure.localeCompare(b.heure));
 let douteux = [...dt.douteux, ...oa.douteux];
+// ---------- Périmètre (config/perimetre.json) et événements saisis à la main ----------
+const normC = s => String(s ?? '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z]/g, '');
+let exclues = [];
+try { exclues = (JSON.parse(await readFile('config/perimetre.json', 'utf8')).communes_exclues || []).map(normC); } catch (e) { /* pas de fichier */ }
+const horsPerimetre = e => exclues.some(c => normC(e.lieu && e.lieu.commune).startsWith(c));
+publies = publies.filter(e => !horsPerimetre(e));
+douteux = douteux.filter(e => !horsPerimetre(e));
+try {
+  const manuels = (JSON.parse(await readFile('config/evenements-manuels.json', 'utf8')).evenements || [])
+    .filter(e => e && e.id && (e.fin || e.date) >= iso(today) && !horsPerimetre(e));
+  const ids = new Set(publies.map(e => e.id));
+  publies = [...publies, ...manuels.filter(e => !ids.has(e.id))];
+  console.log(`Événements saisis à la main : ${manuels.length}`);
+} catch (e) { console.log('Événements manuels : fichier absent ou illisible'); }
 // ---------- Modération (revue hebdomadaire) ----------
 // Chaque fichier config/moderation/*.json contient (tous les champs sont facultatifs) :
 //   "valides": [ids], "retires": [ids]                     -> événements
@@ -304,7 +318,7 @@ await writeFile('data/agenda.json', JSON.stringify(agenda, null, 1));
 // ---------- Catalogue d'activités : on applique les retraits chaque jour ----------
 try {
   const acts = JSON.parse(await readFile('data/activites.json', 'utf8'));
-  for (const a of acts) a.retire = actRetires.has(a.id);
+  for (const a of acts) a.retire = actRetires.has(a.id) || horsPerimetre(a);
   await writeFile('data/activites.json', JSON.stringify(acts, null, 1));
 } catch (e) { /* catalogue pas encore créé */ }
 await writeFile('data/moderation-etat.json', JSON.stringify({

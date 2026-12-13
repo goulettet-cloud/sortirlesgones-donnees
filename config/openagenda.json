@@ -5,31 +5,32 @@
       "slug": "villeurbanne",
       "nom": "Ville de Villeurbanne",
       "licence": "Licence Ouverte (CGU OpenAgenda)",
-      "actif": true
+      "actif": false
     },
     {
       "slug": "villeurbanne-mediatheques",
       "nom": "Villeurbanne Médiathèques",
       "licence": "Licence Ouverte (CGU OpenAgenda)",
-      "actif": true
+      "actif": false
     },
     {
       "slug": "le-rize-villeurbanne",
       "nom": "Le Rize - Villeurbanne",
       "licence": "Licence Ouverte (CGU OpenAgenda)",
-      "actif": true
+      "actif": false
     },
     {
       "slug": "villeurbanne2022",
       "nom": "Villeurbanne - Agenda culturel",
       "licence": "Licence Ouverte (CGU OpenAgenda)",
-      "actif": true
+      "actif": false
     },
     {
       "slug": "mjc-de-villeurbanne",
       "nom": "MJC de Villeurbanne",
       "licence": "Licence Ouverte (CGU OpenAgenda)",
-      "actif": true
+      "actif": false
     }
-  ]
+  ],
+  "_pause": "13 déc. 2026 : agendas de Villeurbanne mis en pause (décision Thomas). Remettre \"actif\": true pour les réactiver."
 }

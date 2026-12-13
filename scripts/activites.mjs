@@ -111,7 +111,11 @@ for (const s of conf.sources.filter(x => x.actif)) {
     console.log(`${s.id} : ERREUR ${err.message} (on garde ${garde.length} cartes de la veille)`);
   }
 }
-for (const a of cartes) a.retire = retires.has(a.id);
+// périmètre : communes mises de côté (config/perimetre.json) -> cartes marquées retirées
+let exclues = [];
+try { exclues = (JSON.parse(await readFile('config/perimetre.json', 'utf8')).communes_exclues || []).map(c => norm(c).replace(/[^a-z]/g, '')); } catch (e) { /* pas de fichier */ }
+const hors = a => exclues.some(c => norm(a.lieu && a.lieu.commune).replace(/[^a-z]/g, '').startsWith(c));
+for (const a of cartes) a.retire = retires.has(a.id) || hors(a);
 cartes.sort((a, b) => a.categories[0].localeCompare(b.categories[0]) || a.nom.localeCompare(b.nom, 'fr'));
 
 await mkdir('data', { recursive: true });
