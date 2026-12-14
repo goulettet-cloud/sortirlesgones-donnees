@@ -963,7 +963,42 @@
     "age_max_mois": 1188,
     "niveau": "tous-niveaux"
    }
+  },
+  "act-95b0612517": {
+   "id": "act-95b0612517",
+   "titre": "PISCINE ISABELLE JOUFFROY",
+   "categorie": "sport",
+   "discipline": "piscine",
+   "organisateur": {
+    "nom": "PISCINE ISABELLE JOUFFROY",
+    "type": "municipal"
+   },
+   "lieu": {
+    "id_lieu": "lieu-95b0612517",
+    "id_data_es": "I690340013",
+    "nom": "PISCINE ISABELLE JOUFFROY",
+    "adresse": "AVENUE  ELIE VIGNAL quartier de MONTESSUY",
+    "code_postal": "69300",
+    "commune": "Caluire-et-Cuire",
+    "lat": 45.79228,
+    "lon": 4.85072
+   },
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {
+      "nom": "Data ES — Ministère des Sports",
+      "url": "",
+      "licence": "Licence Ouverte 2.0",
+      "date_recuperation": "2026-12-09"
+     }
+    ]
+   },
+   "public": {
+    "age_min_mois": 6,
+    "age_max_mois": 216
+   }
   }
  },
- "maj": "2026-12-13"
+ "maj": "2026-12-14"
 }
