@@ -22,7 +22,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -52,6 +52,134 @@
   "ajoute_le": "2026-12-09"
  },
  {
+  "id": "act-mdjogo01",
+  "nom": "Djogo — ateliers cuisine, fabrication et art",
+  "categories": [
+   "ateliers créatifs"
+  ],
+  "types": [],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "4 rue du Four à Chaux",
+   "cp": "69009",
+   "commune": "Lyon 9e",
+   "lat": 45.7765,
+   "lng": 4.8045
+  },
+  "url": "https://www.djogo.fr/",
+  "source": "curation",
+  "source_id": "act-mdjogo01",
+  "licence": "Faits relevés par Sortir les gones",
+  "attribution": "Sélection Sortir les gones",
+  "retire": false,
+  "fiche": {
+   "origine": "saisie",
+   "theme": "Atelier",
+   "titre": "Djogo — ateliers cuisine, fabrication et art",
+   "categorie": "arts",
+   "discipline": "ateliers créatifs",
+   "description_courte": "Ateliers manuels de 1h30, sans écran : cuisine (cookie géant, chocolat), fabrication (bois, cuir, béton, bijoux) et art (dorure). L'enfant repart avec sa création ; programme renouvelé tous les deux mois.",
+   "organisateur": {
+    "nom": "Djogo",
+    "type": "prive",
+    "site_web": "https://www.djogo.fr/",
+    "telephone": "04 72 23 07 54"
+   },
+   "lieu": {
+    "id_lieu": "lieu-djogo-lyon9",
+    "nom": "Djogo",
+    "adresse": "4 rue du Four à Chaux",
+    "code_postal": "69009",
+    "commune": "Lyon 9e",
+    "lat": 45.7765,
+    "lon": 4.8045,
+    "accessible_pmr": "oui",
+    "acces": "Métro D Gare de Vaise · bus La Voûte / Laborde · parkings proches",
+    "note": "Coordonnées approximatives, à vérifier"
+   },
+   "public": {
+    "age_min_mois": 36,
+    "age_max_mois": 168,
+    "parent_present": true,
+    "note": "Adulte obligatoire jusqu'à 6 ans inclus ; seul dès 6 ou 7 ans selon l'atelier ; un adulte pour 3 enfants maximum. Les parents peuvent aussi fabriquer (option « parent participant »). Coin jeux pour les moins de 3 ans.",
+    "niveau": "decouverte"
+   },
+   "creneaux": [
+    {
+     "jour": "mercredi",
+     "debut": "",
+     "fin": ""
+    },
+    {
+     "jour": "samedi",
+     "debut": "",
+     "fin": ""
+    },
+    {
+     "jour": "dimanche",
+     "debut": "",
+     "fin": ""
+    }
+   ],
+   "creneaux_note": "Jusqu'à 5 séances de 1h30 par jour le mercredi, le week-end, les jours fériés et tous les jours des vacances scolaires. Horaires sur la page de réservation. Lun., mar., jeu., ven. hors vacances : groupes uniquement.",
+   "saison": {
+    "hors_vacances_scolaires": false
+   },
+   "tarif": {
+    "montant_min": 29.9,
+    "montant_max": 29.9,
+    "periodicite": "seance",
+    "note": "Enfant 29,90 €, création incluse · adulte accompagnant 10 € · parent participant au tarif atelier · bons cadeaux, abonnements et packs d'ateliers"
+   },
+   "inscription": {
+    "statut": "ouverte",
+    "modalite": "en-ligne",
+    "lien": "https://www.djogo.fr/ateliers"
+   },
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {
+      "nom": "Site officiel Djogo",
+      "url": "https://www.djogo.fr/",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     },
+     {
+      "nom": "Site officiel Djogo — page Ateliers et FAQ",
+      "url": "https://www.djogo.fr/faq",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     },
+     {
+      "nom": "Office de tourisme (visiterlyon.com)",
+      "url": "https://www.visiterlyon.com/sortir/culture-et-loisirs/activites-loisirs-et-bien-etre/ateliers-et-diy/djogo-lyon",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     },
+     {
+      "nom": "CitizenKid",
+      "url": "https://www.citizenkid.com/sortie/djogo-lyon-a1070790",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     }
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Heures de début des séances (non publiées, visibles seulement dans l'outil de réservation) ; ouverture les 25 déc. et 1er janv. ; moyens de paiement et aides (chèques vacances, Pass Culture…) ; coordonnées GPS exactes"
+   },
+   "ateliers_en_cours": [
+    "bijouterie",
+    "pâtisserie (cookie géant)",
+    "dorure",
+    "chocolat",
+    "béton",
+    "maroquinerie (porte-monnaie)",
+    "bois (dominos)"
+   ]
+  },
+  "statut": "brouillon"
+ },
+ {
   "id": "act-c8b28f506a",
   "nom": "Bowling de l'ouest lyonnais",
   "categories": [
@@ -75,7 +203,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -103,7 +231,45 @@
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
   "retire": false,
-  "ajoute_le": "2026-12-09"
+  "ajoute_le": "2026-12-09",
+  "fiche": {
+   "id": "act-90dc031876",
+   "titre": "Bowlingstar ",
+   "categorie": "sport",
+   "discipline": "BOWLING",
+   "organisateur": {
+    "nom": "bowling du 8ème",
+    "type": "prive",
+    "site_web": "http://bowlingstar.fr/",
+    "telephone": "0478012165"
+   },
+   "lieu": {
+    "id_lieu": "lieu-90dc031876",
+    "id_data_es": "I693880061",
+    "nom": "Bowlingstar",
+    "adresse": "80 rue marius berliet",
+    "code_postal": "69008",
+    "commune": "Lyon 8e Arrondissement",
+    "lat": 45.74111,
+    "lon": 4.86203
+   },
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {
+      "nom": "Data ES — Ministère des Sports",
+      "url": "",
+      "licence": "Licence Ouverte 2.0",
+      "date_recuperation": "2026-12-09"
+     }
+    ]
+   },
+   "public": {
+    "age_min_mois": 72,
+    "age_max_mois": 1188,
+    "niveau": "tous-niveaux"
+   }
+  }
  },
  {
   "id": "act-0e57c8b1ae",
@@ -128,7 +294,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -138,16 +304,16 @@
    "equitation"
   ],
   "types": [
-   "Carrière de dressage/rond de longe",
-   "Carrière"
+   "Carrière",
+   "Carrière de dressage/rond de longe"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "4 chemin des terres d'or",
    "cp": "69280",
    "commune": "Marcy-l'Étoile",
-   "lat": 45.7816,
-   "lng": 4.71462
+   "lat": 45.78186,
+   "lng": 4.71477
   },
   "url": "",
   "source": "data-es",
@@ -155,7 +321,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -182,7 +348,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -210,7 +376,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -220,8 +386,8 @@
    "equitation"
   ],
   "types": [
-   "Parcours de cross",
    "Carrière",
+   "Parcours de cross",
    "Manège"
   ],
   "organisateur_type": "prive",
@@ -229,8 +395,8 @@
    "adresse": "60 chemin des dames",
    "cp": "69780",
    "commune": "Saint-Pierre-de-Chandieu",
-   "lat": 45.64307,
-   "lng": 4.9776
+   "lat": 45.64342,
+   "lng": 4.97856
   },
   "url": "",
   "source": "data-es",
@@ -238,7 +404,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -264,7 +430,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -274,16 +440,16 @@
    "equitation"
   ],
   "types": [
-   "Manège",
-   "Carrière"
+   "Carrière",
+   "Manège"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "45 chemin de la beffe",
    "cp": "69570",
    "commune": "Dardilly",
-   "lat": 45.80347,
-   "lng": 4.73031
+   "lat": 45.80394,
+   "lng": 4.73097
   },
   "url": "",
   "source": "data-es",
@@ -291,7 +457,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -301,16 +467,16 @@
    "equitation"
   ],
   "types": [
-   "Manège",
-   "Carrière"
+   "Carrière",
+   "Manège"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "chemin du findez",
    "cp": "69340",
    "commune": "Francheville",
-   "lat": 45.73378,
-   "lng": 4.73091
+   "lat": 45.73448,
+   "lng": 4.73137
   },
   "url": "",
   "source": "data-es",
@@ -318,7 +484,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -345,7 +511,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -372,7 +538,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -398,7 +564,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -424,7 +590,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -452,7 +618,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -478,7 +644,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -504,7 +670,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -530,7 +696,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -556,7 +722,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -583,7 +749,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -609,7 +775,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -635,7 +801,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -662,7 +828,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -690,7 +856,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -700,8 +866,8 @@
    "equitation"
   ],
   "types": [
-   "Carrière",
    "Manège",
+   "Carrière",
    "Parcours de cross"
   ],
   "organisateur_type": "prive",
@@ -709,8 +875,8 @@
    "adresse": "12 Chemin de la Brochetière",
    "cp": "69570",
    "commune": "Dardilly",
-   "lat": 45.81603,
-   "lng": 4.72845
+   "lat": 45.81471,
+   "lng": 4.72994
   },
   "url": "",
   "source": "data-es",
@@ -718,7 +884,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -744,7 +910,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -770,7 +936,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -797,7 +963,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -807,16 +973,16 @@
    "equitation"
   ],
   "types": [
-   "Carrière",
-   "Manège"
+   "Manège",
+   "Carrière"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "",
    "cp": "69380",
    "commune": "Chasselay",
-   "lat": 45.89716,
-   "lng": 4.78283
+   "lat": 45.89711,
+   "lng": 4.78213
   },
   "url": "",
   "source": "data-es",
@@ -824,7 +990,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -852,7 +1018,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -879,7 +1045,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -905,7 +1071,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -931,7 +1097,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -941,16 +1107,16 @@
    "equitation"
   ],
   "types": [
-   "Carrière",
-   "Manège"
+   "Manège",
+   "Carrière"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "137 rue claude Monnet",
    "cp": "69150",
    "commune": "Décines-Charpieu",
-   "lat": 45.78763,
-   "lng": 4.96642
+   "lat": 45.7879,
+   "lng": 4.96587
   },
   "url": "",
   "source": "data-es",
@@ -958,7 +1124,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -968,8 +1134,8 @@
    "equitation"
   ],
   "types": [
-   "Manège",
    "Carrière",
+   "Manège",
    "Parcours de cross"
   ],
   "organisateur_type": "prive",
@@ -977,8 +1143,8 @@
    "adresse": "20 rue de verdun",
    "cp": "69280",
    "commune": "Sainte-Consorce",
-   "lat": 45.77659,
-   "lng": 4.69342
+   "lat": 45.77598,
+   "lng": 4.69442
   },
   "url": "",
   "source": "data-es",
@@ -986,7 +1152,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -998,8 +1164,8 @@
   "types": [
    "Parcours de cross",
    "Piste de course sur le plat",
-   "Carrière de dressage/rond de longe",
    "Carrière",
+   "Carrière de dressage/rond de longe",
    "Manège"
   ],
   "organisateur_type": "prive",
@@ -1016,7 +1182,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1042,7 +1208,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1070,7 +1236,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1081,8 +1247,8 @@
   ],
   "types": [
    "Manège",
-   "Carrière",
-   "Parcours de cross"
+   "Parcours de cross",
+   "Carrière"
   ],
   "organisateur_type": "prive",
   "lieu": {
@@ -1098,7 +1264,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1124,7 +1290,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1151,7 +1317,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1177,7 +1343,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1203,7 +1369,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1283,7 +1449,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1309,7 +1475,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1335,7 +1501,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1361,7 +1527,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1389,7 +1555,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1415,7 +1581,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1441,7 +1607,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1467,7 +1633,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1519,7 +1685,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1545,7 +1711,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1571,7 +1737,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1597,7 +1763,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1649,7 +1815,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1701,7 +1867,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1753,7 +1919,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1779,7 +1945,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1857,7 +2023,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1961,7 +2127,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -1987,7 +2153,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2013,7 +2179,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2039,7 +2205,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2065,7 +2231,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2091,7 +2257,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2117,7 +2283,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2143,7 +2309,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2169,7 +2335,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2195,7 +2361,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2247,7 +2413,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2273,7 +2439,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2325,7 +2491,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2351,8 +2517,130 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-mhapik01",
+  "nom": "Hapik Lyon Part-Dieu — escalade ludique",
+  "categories": [
+   "escalade"
+  ],
+  "types": [],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "133 rue Servient",
+   "cp": "69003",
+   "commune": "Lyon 3e",
+   "lat": 45.761,
+   "lng": 4.8565
+  },
+  "url": "https://www.hapik.fr/",
+  "source": "curation",
+  "source_id": "act-mhapik01",
+  "licence": "Faits relevés par Sortir les gones",
+  "attribution": "Sélection Sortir les gones",
+  "retire": false,
+  "fiche": {
+   "origine": "saisie",
+   "theme": "Sport",
+   "titre": "Hapik Lyon Part-Dieu — escalade ludique",
+   "categorie": "sport",
+   "discipline": "escalade",
+   "description_courte": "Salle d'escalade colorée avec des murs-défis à trois niveaux, en auto-assurage : on grimpe librement après une courte explication. Formule « mini grimpeurs » pour les petits.",
+   "organisateur": {
+    "nom": "Hapik",
+    "type": "prive",
+    "site_web": "https://www.hapik.fr/",
+    "telephone": "04 78 79 18 17"
+   },
+   "lieu": {
+    "id_lieu": "lieu-hapik-partdieu",
+    "nom": "Hapik Lyon Part-Dieu (terrasse du centre Westfield La Part-Dieu)",
+    "adresse": "133 rue Servient",
+    "code_postal": "69003",
+    "commune": "Lyon 3e",
+    "lat": 45.761,
+    "lon": 4.8565,
+    "accessible_pmr": "inconnu",
+    "note": "Coordonnées approximatives, à vérifier"
+   },
+   "public": {
+    "age_min_mois": 48,
+    "age_max_mois": 216,
+    "note": "Dès 4 ans (poids minimum 15 kg selon la marque)",
+    "niveau": "decouverte"
+   },
+   "creneaux": [
+    {
+     "jour": "lundi",
+     "debut": "09:45",
+     "fin": "19:00"
+    },
+    {
+     "jour": "mardi",
+     "debut": "09:45",
+     "fin": "19:00"
+    },
+    {
+     "jour": "mercredi",
+     "debut": "09:45",
+     "fin": "19:00"
+    },
+    {
+     "jour": "jeudi",
+     "debut": "09:45",
+     "fin": "19:00"
+    },
+    {
+     "jour": "vendredi",
+     "debut": "09:45",
+     "fin": "19:00"
+    },
+    {
+     "jour": "samedi",
+     "debut": "09:45",
+     "fin": "19:00"
+    },
+    {
+     "jour": "dimanche",
+     "debut": "09:45",
+     "fin": "19:00"
+    }
+   ],
+   "creneaux_note": "Horaires relevés sur CitizenKid, à confirmer sur le site.",
+   "tarif": {
+    "montant_min": 6,
+    "montant_max": 15,
+    "periodicite": "seance",
+    "note": "Séance libre 1h : 15 € · mini grimpeurs : 6 € · offre famille 2h : 80 € pour 4 · stages vacances"
+   },
+   "inscription": {
+    "statut": "ouverte",
+    "modalite": "les-deux",
+    "lien": "https://www.hapik.fr/"
+   },
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {
+      "nom": "CitizenKid",
+      "url": "https://www.citizenkid.com/sortie/hapik-lyon-part-dieu-lyon-a1066175",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     },
+     {
+      "nom": "Westfield La Part-Dieu",
+      "url": "https://www.westfield.com/fr/france/lapartdieu/boutiques/hapik/75357",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     }
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Coordonnées GPS ; horaires et tarifs sur le site officiel ; lien de la page Lyon ; doublon éventuel avec une carte Data ES"
+   }
+  },
+  "statut": "brouillon"
  },
  {
   "id": "act-03509351ee",
@@ -2403,7 +2691,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2429,7 +2717,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2455,8 +2743,191 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-mmrocla1",
+  "nom": "MRoc Laennec — escalade de bloc en famille",
+  "categories": [
+   "escalade"
+  ],
+  "types": [],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "49 rue du Président Krüger",
+   "cp": "69008",
+   "commune": "Lyon 8e",
+   "lat": 45.7395,
+   "lng": 4.878
+  },
+  "url": "https://laennec.mroc.fr/",
+  "source": "curation",
+  "source_id": "act-mmrocla1",
+  "licence": "Faits relevés par Sortir les gones",
+  "attribution": "Sélection Sortir les gones",
+  "retire": false,
+  "fiche": {
+   "origine": "saisie",
+   "theme": "Sport",
+   "titre": "MRoc Laennec — escalade de bloc en famille",
+   "categorie": "sport",
+   "discipline": "escalade",
+   "description_courte": "Grande salle d'escalade de bloc (sans corde) avec des blocs renouvelés et un bistrot. Cours à l'année par tranche d'âge et stages pendant les vacances.",
+   "organisateur": {
+    "nom": "MRoc bloc & bistro",
+    "type": "prive",
+    "site_web": "https://laennec.mroc.fr/",
+    "telephone": "04 86 11 27 21"
+   },
+   "lieu": {
+    "id_lieu": "lieu-mroc-laennec",
+    "nom": "MRoc Laennec",
+    "adresse": "49 rue du Président Krüger",
+    "code_postal": "69008",
+    "commune": "Lyon 8e",
+    "lat": 45.7395,
+    "lon": 4.878,
+    "accessible_pmr": "inconnu",
+    "note": "Coordonnées approximatives, à vérifier"
+   },
+   "public": {
+    "age_min_mois": 36,
+    "age_max_mois": 216,
+    "note": "Cours enfants de 3 à 18 ans ; séance libre plutôt dès 4 ans",
+    "niveau": "tous-niveaux"
+   },
+   "creneaux": [],
+   "creneaux_note": "Ouvert tous les jours ; horaires d'ouverture et des cours à relever sur le site.",
+   "tarif": {
+    "montant_min": 8,
+    "montant_max": 14.5,
+    "periodicite": "seance",
+    "note": "Entrée 8 € moins de 12 ans · 14,50 € adulte (tarifs CitizenKid, à confirmer)"
+   },
+   "inscription": {
+    "statut": "inconnu",
+    "modalite": "les-deux",
+    "lien": "https://laennec.mroc.fr/"
+   },
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {
+      "nom": "CitizenKid",
+      "url": "https://www.citizenkid.com/sortie/mroc3-lyon-a1056917",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     }
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Coordonnées GPS ; horaires ; tarifs à jour ; doublon éventuel avec une carte Data ES"
+   }
+  },
+  "statut": "brouillon"
+ },
+ {
+  "id": "act-mmrocpd1",
+  "nom": "MRoc Part-Dieu — escalade de bloc en famille",
+  "categories": [
+   "escalade"
+  ],
+  "types": [],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "86 rue du Pensionnat",
+   "cp": "69003",
+   "commune": "Lyon 3e",
+   "lat": 45.756,
+   "lng": 4.867
+  },
+  "url": "https://partdieu.mroc.fr/",
+  "source": "curation",
+  "source_id": "act-mmrocpd1",
+  "licence": "Faits relevés par Sortir les gones",
+  "attribution": "Sélection Sortir les gones",
+  "retire": false,
+  "fiche": {
+   "origine": "saisie",
+   "theme": "Sport",
+   "titre": "MRoc Part-Dieu — escalade de bloc en famille",
+   "categorie": "sport",
+   "discipline": "escalade",
+   "description_courte": "Salle d'escalade de bloc de 1 500 m² avec bistrot, à côté de la Part-Dieu. Cours à l'année pour les 3–18 ans répartis par âge, et stages.",
+   "organisateur": {
+    "nom": "MRoc bloc & bistro",
+    "type": "prive",
+    "site_web": "https://partdieu.mroc.fr/"
+   },
+   "lieu": {
+    "id_lieu": "lieu-mroc-partdieu",
+    "nom": "MRoc Part-Dieu",
+    "adresse": "86 rue du Pensionnat",
+    "code_postal": "69003",
+    "commune": "Lyon 3e",
+    "lat": 45.756,
+    "lon": 4.867,
+    "accessible_pmr": "non",
+    "note": "Adresse à confirmer (sources contradictoires) ; coordonnées approximatives"
+   },
+   "public": {
+    "age_min_mois": 36,
+    "age_max_mois": 216,
+    "note": "Cours : 3 ans, 4–5 ans, 6–9 ans, 10–13 ans, ados",
+    "niveau": "tous-niveaux",
+    "parent_present": true
+   },
+   "creneaux": [
+    {
+     "jour": "samedi",
+     "debut": "08:00",
+     "fin": "00:00"
+    },
+    {
+     "jour": "dimanche",
+     "debut": "08:00",
+     "fin": "00:00"
+    },
+    {
+     "jour": "mercredi",
+     "debut": "07:00",
+     "fin": ""
+    }
+   ],
+   "creneaux_note": "Horaires d'ouverture et des cours à relever sur le site.",
+   "tarif": {
+    "montant_min": 8,
+    "montant_max": 14.5,
+    "periodicite": "seance",
+    "note": "Séance 8 € moins de 12 ans · 14,50 € adulte (tarifs CitizenKid, à confirmer)"
+   },
+   "inscription": {
+    "statut": "inconnu",
+    "modalite": "les-deux",
+    "lien": "https://partdieu.mroc.fr/",
+    "seance_essai": true
+   },
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {
+      "nom": "CitizenKid",
+      "url": "https://www.citizenkid.com/sortie/mroc-part-dieu-lyon-a1057752",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     },
+     {
+      "nom": "ClassPass",
+      "url": "https://classpass.com/studios/mroc-part-dieu-lyon",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     }
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "ADRESSE (86 rue du Pensionnat selon ClassPass, autre adresse ailleurs) ; coordonnées ; horaires ; tarifs ; doublon éventuel Data ES. MRoc Villeurbanne non saisi (commune hors périmètre)."
+   }
+  },
+  "statut": "brouillon"
  },
  {
   "id": "act-85df2ff181",
@@ -2507,7 +2978,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2533,7 +3004,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2559,7 +3030,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2585,7 +3056,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2611,7 +3082,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2637,7 +3108,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2663,7 +3134,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2689,7 +3160,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2742,7 +3213,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2768,7 +3239,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2779,7 +3250,8 @@
   ],
   "types": [
    "Practice",
-   "Parcours 18 trous"
+   "Parcours 18 trous",
+   "Parcours 9 trous"
   ],
   "organisateur_type": "prive",
   "lieu": {
@@ -2795,7 +3267,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2822,7 +3294,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2849,7 +3321,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2875,7 +3347,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2901,7 +3373,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -2927,8 +3399,241 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-millusion",
+  "nom": "Musée de l'Illusion",
+  "categories": [
+   "illusions d'optique"
+  ],
+  "types": [],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "1 rue Bellecordière",
+   "cp": "69002",
+   "commune": "Lyon 2e",
+   "lat": 45.759,
+   "lng": 4.8365
+  },
+  "url": "https://museedelillusion.fr/",
+  "source": "curation",
+  "source_id": "act-millusion",
+  "licence": "Faits relevés par Sortir les gones",
+  "attribution": "Sélection Sortir les gones",
+  "retire": false,
+  "fiche": {
+   "origine": "saisie",
+   "theme": "Exposition",
+   "titre": "Musée de l'Illusion",
+   "categorie": "sciences-numerique",
+   "discipline": "illusions d'optique",
+   "description_courte": "Plus de 70 illusions d'optique à tester au Grand Hôtel-Dieu : hologrammes, miroirs déformants, salles qui trompent le regard, avec des explications sur la perception.",
+   "organisateur": {
+    "nom": "Musée de l'Illusion Lyon",
+    "type": "prive",
+    "site_web": "https://museedelillusion.fr/",
+    "telephone": "04 78 85 91 39"
+   },
+   "lieu": {
+    "id_lieu": "lieu-musee-illusion",
+    "nom": "Musée de l'Illusion (Grand Hôtel-Dieu)",
+    "adresse": "1 rue Bellecordière",
+    "code_postal": "69002",
+    "commune": "Lyon 2e",
+    "lat": 45.759,
+    "lon": 4.8365,
+    "accessible_pmr": "oui",
+    "acces": "Métro A et D Bellecour · métro B Saxe-Gambetta · bus Pont Guillotière",
+    "note": "Coordonnées approximatives, à vérifier"
+   },
+   "public": {
+    "age_min_mois": 48,
+    "age_max_mois": 216,
+    "note": "Moins de 15 ans obligatoirement accompagnés ; gratuit avant 4 ans",
+    "niveau": "decouverte"
+   },
+   "creneaux": [
+    {
+     "jour": "lundi",
+     "debut": "10:00",
+     "fin": "20:00"
+    },
+    {
+     "jour": "mardi",
+     "debut": "10:00",
+     "fin": "20:00"
+    },
+    {
+     "jour": "mercredi",
+     "debut": "10:00",
+     "fin": "20:00"
+    },
+    {
+     "jour": "jeudi",
+     "debut": "10:00",
+     "fin": "22:00"
+    },
+    {
+     "jour": "vendredi",
+     "debut": "10:00",
+     "fin": "22:00"
+    },
+    {
+     "jour": "samedi",
+     "debut": "10:00",
+     "fin": "22:00"
+    },
+    {
+     "jour": "dimanche",
+     "debut": "10:00",
+     "fin": "20:00"
+    }
+   ],
+   "creneaux_note": "Tous les jours 10h–20h, nocturnes jusqu'à 22h jeu.–sam. Du 1er déc. au 3 janv. : tous les jours 10h–22h. Créneaux de visite à réserver.",
+   "tarif": {
+    "montant_min": 0,
+    "montant_max": 19,
+    "periodicite": "seance",
+    "note": "Enfant 4–15 ans 13 € · adulte 19 € · famille (2 adultes + 2 enfants) 49 € · gratuit moins de 4 ans"
+   },
+   "inscription": {
+    "statut": "ouverte",
+    "modalite": "en-ligne",
+    "lien": "https://museedelillusion.fr/"
+   },
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {
+      "nom": "lyon.fr",
+      "url": "https://www.lyon.fr/lieu/musees/musee-de-lillusion",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     },
+     {
+      "nom": "Office de tourisme (visiterlyon.com)",
+      "url": "https://www.visiterlyon.com/sortir/l-agenda/expositions/musee-de-l-illusion-la-saison-des-surprises",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     }
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Tarifs à jour sur le site officiel ; coordonnées"
+   }
+  },
+  "statut": "brouillon"
+ },
+ {
+  "id": "act-mmmilyo1",
+  "nom": "Maison des mathématiques et de l'informatique (MMI)",
+  "categories": [
+   "mathématiques et informatique"
+  ],
+  "types": [],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "1 place de l'École",
+   "cp": "69007",
+   "commune": "Lyon 7e",
+   "lat": 45.731,
+   "lng": 4.833
+  },
+  "url": "https://mmi-lyon.fr/",
+  "source": "curation",
+  "source_id": "act-mmmilyo1",
+  "licence": "Faits relevés par Sortir les gones",
+  "attribution": "Sélection Sortir les gones",
+  "retire": false,
+  "fiche": {
+   "origine": "saisie",
+   "theme": "Sciences",
+   "titre": "Maison des mathématiques et de l'informatique (MMI)",
+   "categorie": "sciences-numerique",
+   "discipline": "mathématiques et informatique",
+   "description_courte": "Lieu de découverte des maths et de l'informatique animé par des enseignants-chercheurs : expositions à manipuler, jeux, ateliers, contes et clubs pour tous les âges.",
+   "organisateur": {
+    "nom": "Maison des mathématiques et de l'informatique (Université de Lyon)",
+    "type": "autre",
+    "site_web": "https://mmi-lyon.fr/",
+    "telephone": "04 72 72 81 09",
+    "email": "contact@mmi-lyon.fr"
+   },
+   "lieu": {
+    "id_lieu": "lieu-mmi-lyon7",
+    "nom": "Maison des mathématiques et de l'informatique",
+    "adresse": "1 place de l'École",
+    "code_postal": "69007",
+    "commune": "Lyon 7e",
+    "lat": 45.731,
+    "lon": 4.833,
+    "accessible_pmr": "inconnu",
+    "acces": "Tram T1 ENS de Lyon · métro B Stade de Gerland · bus C22, 96 Halle Tony Garnier",
+    "note": "Coordonnées approximatives, à vérifier"
+   },
+   "public": {
+    "age_min_mois": 36,
+    "age_max_mois": 216,
+    "note": "Tous publics ; âge conseillé selon l'exposition ou l'atelier",
+    "niveau": "decouverte"
+   },
+   "creneaux": [
+    {
+     "jour": "mercredi",
+     "debut": "14:30",
+     "fin": "17:45"
+    },
+    {
+     "jour": "vendredi",
+     "debut": "14:30",
+     "fin": "17:45"
+    },
+    {
+     "jour": "samedi",
+     "debut": "14:30",
+     "fin": "18:30"
+    }
+   ],
+   "creneaux_note": "Visites en deux séances (14h30–16h puis 16h15–fin). Vacances scolaires : sur réservation. Horaires relevés en 2023 : à confirmer.",
+   "tarif": {
+    "montant_min": 0,
+    "montant_max": 0,
+    "periodicite": "seance",
+    "note": "Entrée gratuite (à confirmer pour les ateliers et stages)"
+   },
+   "inscription": {
+    "statut": "inconnu",
+    "modalite": "en-ligne",
+    "lien": "https://mmi-lyon.fr/"
+   },
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {
+      "nom": "Office de tourisme (visiterlyon.com)",
+      "url": "https://www.visiterlyon.com/sortir/culture-et-loisirs/culture-et-musees/les-musees-de-lyon/maison-des-mathematiques-et-de-l-informatique",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     },
+     {
+      "nom": "Auvergne-Rhône-Alpes Tourisme",
+      "url": "https://geotrek.auvergnerhonealpes-tourisme.com/api/fr/touristiccontents/16030/maison-des-mathematiques-et-de-linformatique.pdf?portal=4",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     },
+     {
+      "nom": "CitizenKid",
+      "url": "https://www.citizenkid.com/sortie/maison-des-mathematiques-et-de-linformatique-lyon-a1070214",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     }
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Horaires (données 2023) ; exposition en cours ; gratuité ; ouverture pendant les vacances de Noël ; coordonnées"
+   }
+  },
+  "statut": "brouillon"
  },
  {
   "id": "act-88d403ddb8",
@@ -2979,7 +3684,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3005,7 +3710,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3031,7 +3736,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3057,7 +3762,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3083,7 +3788,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3093,8 +3798,8 @@
    "patinoire"
   ],
   "types": [
-   "Aire de sports de glace sportive",
    "Salle de danse",
+   "Aire de sports de glace sportive",
    "Salle de musculation/cardiotraining"
   ],
   "organisateur_type": "public",
@@ -3165,7 +3870,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3191,7 +3896,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3218,7 +3923,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3244,7 +3949,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3271,7 +3976,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3298,7 +4003,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3308,8 +4013,8 @@
    "piscine"
   ],
   "types": [
-   "Bassin mixte de natation",
    "Bassin sportif de natation",
+   "Bassin mixte de natation",
    "Bassin ludique de natation"
   ],
   "organisateur_type": "public",
@@ -3317,8 +4022,8 @@
    "adresse": "110 Rue Emile Zola",
    "cp": "69150",
    "commune": "Décines-Charpieu",
-   "lat": 45.763305,
-   "lng": 4.953166
+   "lat": 45.763302,
+   "lng": 4.952855
   },
   "url": "",
   "source": "data-es",
@@ -3326,7 +4031,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3354,7 +4059,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3382,7 +4087,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3409,7 +4114,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3436,7 +4141,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3454,8 +4159,8 @@
    "adresse": "59 avenue Marcel CERDAN",
    "cp": "69100",
    "commune": "Villeurbanne",
-   "lat": 45.76656,
-   "lng": 4.90959
+   "lat": 45.76666,
+   "lng": 4.9092
   },
   "url": "",
   "source": "data-es",
@@ -3463,7 +4168,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3490,7 +4195,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3516,7 +4221,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3526,8 +4231,8 @@
    "piscine"
   ],
   "types": [
-   "Bassin ludique de natation",
-   "Bassin sportif de natation"
+   "Bassin sportif de natation",
+   "Bassin ludique de natation"
   ],
   "organisateur_type": "prive",
   "lieu": {
@@ -3543,7 +4248,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3553,16 +4258,16 @@
    "piscine"
   ],
   "types": [
-   "Bassin sportif de natation",
-   "Bassin mixte de natation"
+   "Bassin mixte de natation",
+   "Bassin sportif de natation"
   ],
   "organisateur_type": "public",
   "lieu": {
    "adresse": "102 rue Antoine Charrial",
    "cp": "69003",
    "commune": "Lyon 3e Arrondissement",
-   "lat": 45.75739,
-   "lng": 4.87123
+   "lat": 45.7573662621,
+   "lng": 4.87098544836
   },
   "url": "",
   "source": "data-es",
@@ -3624,7 +4329,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3651,7 +4356,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3678,7 +4383,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3704,7 +4409,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3756,7 +4461,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3783,7 +4488,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3836,7 +4541,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3914,7 +4619,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -3940,7 +4645,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4074,7 +4779,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4155,7 +4860,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4181,7 +4886,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4208,7 +4913,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4261,7 +4966,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4271,8 +4976,8 @@
    "piscine"
   ],
   "types": [
-   "Bassin ludique de natation",
    "Bassin mixte de natation",
+   "Bassin ludique de natation",
    "Bassin sportif de natation"
   ],
   "organisateur_type": "public",
@@ -4280,8 +4985,8 @@
    "adresse": "44 grande rue",
    "cp": "69600",
    "commune": "Oullins-Pierre-Bénite",
-   "lat": 45.71816,
-   "lng": 4.80945
+   "lat": 45.71818,
+   "lng": 4.80907
   },
   "url": "",
   "source": "data-es",
@@ -4289,7 +4994,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4315,7 +5020,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4341,7 +5046,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4367,7 +5072,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4395,7 +5100,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4447,7 +5152,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4477,6 +5182,403 @@
   "ajoute_le": "2026-12-09"
  },
  {
+  "id": "act-mpotcro1",
+  "nom": "Atelier céramique parent-enfant (Croix-Rousse)",
+  "categories": [
+   "poterie"
+  ],
+  "types": [],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "22 rue de Cuire",
+   "cp": "69004",
+   "commune": "Lyon 4e",
+   "lat": 45.779,
+   "lng": 4.83
+  },
+  "url": "",
+  "source": "curation",
+  "source_id": "act-mpotcro1",
+  "licence": "Faits relevés par Sortir les gones",
+  "attribution": "Sélection Sortir les gones",
+  "retire": false,
+  "fiche": {
+   "origine": "saisie",
+   "theme": "Atelier",
+   "titre": "Atelier céramique parent-enfant (Croix-Rousse)",
+   "categorie": "arts",
+   "discipline": "poterie",
+   "description_courte": "Atelier de 1h30 en duo avec une céramiste : initiation au modelage et création d'une pièce en volume, le parent accompagne l'enfant tout du long.",
+   "organisateur": {
+    "nom": "Atelier céramique de la rue de Cuire",
+    "type": "prive"
+   },
+   "lieu": {
+    "id_lieu": "lieu-ceramique-rue-de-cuire",
+    "nom": "Atelier céramique (rue de Cuire)",
+    "adresse": "22 rue de Cuire",
+    "code_postal": "69004",
+    "commune": "Lyon 4e",
+    "lat": 45.779,
+    "lon": 4.83,
+    "accessible_pmr": "inconnu",
+    "note": "Coordonnées approximatives, à vérifier"
+   },
+   "public": {
+    "age_min_mois": 48,
+    "age_max_mois": 144,
+    "parent_present": true,
+    "note": "Âge minimum à confirmer",
+    "niveau": "decouverte"
+   },
+   "creneaux": [],
+   "creneaux_note": "Dates sur la page de réservation.",
+   "tarif": {
+    "montant_min": 58,
+    "montant_max": 88,
+    "periodicite": "seance",
+    "note": "Duo 1 parent + 1 enfant : 58 € · trio 2 enfants + 1 adulte : 78 € · trio 2 adultes + 1 enfant : 88 €"
+   },
+   "inscription": {
+    "statut": "ouverte",
+    "modalite": "en-ligne",
+    "lien": "https://www.funbooker.com/fr/annonce/atelier-ceramique-parent-enfant-a-lyon-4eme/voir"
+   },
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {
+      "nom": "JDS Lyon",
+      "url": "https://www.jds.fr/lyon/activite-experience/ateliers/atelier-ceramique-parent-enfant-a-lyon-4eme-1282388_A",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     },
+     {
+      "nom": "Funbooker",
+      "url": "https://www.funbooker.com/fr/annonce/atelier-ceramique-parent-enfant-a-lyon-4eme/voir",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     }
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Nom officiel de l'atelier et site propre ; âge minimum ; coordonnées"
+   }
+  },
+  "statut": "brouillon"
+ },
+ {
+  "id": "act-mpotttl1",
+  "nom": "Atelier Terre et Toiles — poterie dès 6 ans",
+  "categories": [
+   "poterie"
+  ],
+  "types": [],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "138 rue Duguesclin",
+   "cp": "69006",
+   "commune": "Lyon 6e",
+   "lat": 45.768,
+   "lng": 4.846
+  },
+  "url": "",
+  "source": "curation",
+  "source_id": "act-mpotttl1",
+  "licence": "Faits relevés par Sortir les gones",
+  "attribution": "Sélection Sortir les gones",
+  "retire": false,
+  "fiche": {
+   "origine": "saisie",
+   "theme": "Atelier",
+   "titre": "Atelier Terre et Toiles — poterie dès 6 ans",
+   "categorie": "arts",
+   "discipline": "poterie",
+   "description_courte": "Atelier de poterie aux Brotteaux : initiation pour petits et grands, stages enfants pendant les vacances et anniversaires. Les enfants repartent avec leurs créations.",
+   "organisateur": {
+    "nom": "Atelier Terre et Toiles",
+    "type": "prive"
+   },
+   "lieu": {
+    "id_lieu": "lieu-terre-et-toiles",
+    "nom": "Atelier Terre et Toiles",
+    "adresse": "138 rue Duguesclin",
+    "code_postal": "69006",
+    "commune": "Lyon 6e",
+    "lat": 45.768,
+    "lon": 4.846,
+    "accessible_pmr": "inconnu",
+    "acces": "Métro A Masséna · bus 4",
+    "note": "Coordonnées approximatives, à vérifier"
+   },
+   "public": {
+    "age_min_mois": 72,
+    "age_max_mois": 216,
+    "niveau": "decouverte"
+   },
+   "creneaux": [],
+   "creneaux_note": "Cours et stages vacances : horaires à confirmer.",
+   "tarif": {
+    "montant_min": 20,
+    "montant_max": 20,
+    "periodicite": "seance",
+    "note": "Stage vacances : 20 € la séance (CitizenKid, à confirmer)"
+   },
+   "inscription": {
+    "statut": "inconnu"
+   },
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {
+      "nom": "CitizenKid",
+      "url": "https://www.citizenkid.com/sortie/atelier-terre-et-toiles-lyon-a1014473",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     }
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Activité toujours en cours ? site officiel ; tarifs à jour ; horaires ; coordonnées"
+   }
+  },
+  "statut": "brouillon"
+ },
+ {
+  "id": "act-mpotfjl1",
+  "nom": "Cours de poterie à Lyon (Bellecour) — enfants et adultes",
+  "categories": [
+   "poterie"
+  ],
+  "types": [],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "22 rue Vaubecour",
+   "cp": "69002",
+   "commune": "Lyon 2e",
+   "lat": 45.754,
+   "lng": 4.8275
+  },
+  "url": "https://coursdepoterielyon.com/",
+  "source": "curation",
+  "source_id": "act-mpotfjl1",
+  "licence": "Faits relevés par Sortir les gones",
+  "attribution": "Sélection Sortir les gones",
+  "retire": false,
+  "fiche": {
+   "origine": "saisie",
+   "theme": "Atelier",
+   "titre": "Cours de poterie à Lyon (Bellecour) — enfants et adultes",
+   "categorie": "arts",
+   "discipline": "poterie",
+   "description_courte": "Atelier de potier près de Bellecour : cours pour enfants et adultes en petit groupe (8 places) et stages de poterie sur 4 jours. Réservation obligatoire.",
+   "organisateur": {
+    "nom": "Cours de poterie à Lyon",
+    "type": "prive",
+    "site_web": "https://coursdepoterielyon.com/"
+   },
+   "lieu": {
+    "id_lieu": "lieu-cours-poterie-vaubecour",
+    "nom": "Cours de poterie à Lyon",
+    "adresse": "22 rue Vaubecour",
+    "code_postal": "69002",
+    "commune": "Lyon 2e",
+    "lat": 45.754,
+    "lon": 4.8275,
+    "accessible_pmr": "inconnu",
+    "note": "Coordonnées approximatives, à vérifier"
+   },
+   "public": {
+    "age_min_mois": 72,
+    "age_max_mois": 216,
+    "note": "Âge minimum des enfants à confirmer",
+    "niveau": "tous-niveaux"
+   },
+   "creneaux": [],
+   "creneaux_note": "Cours et stages de 4 jours : calendrier sur le site.",
+   "tarif": {
+    "note": "À confirmer sur le site"
+   },
+   "inscription": {
+    "statut": "inconnu",
+    "modalite": "en-ligne",
+    "lien": "https://coursdepoterielyon.com/"
+   },
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {
+      "nom": "CitizenKid",
+      "url": "https://www.citizenkid.com/sortie/cours-de-poterie-a-lyon-lyon-a1014487",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     }
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Âge minimum ; tarifs ; horaires ; coordonnées"
+   }
+  },
+  "statut": "brouillon"
+ },
+ {
+  "id": "act-mpotlch1",
+  "nom": "Lisa Chamoun Ceramic — poterie parent-enfant et ados",
+  "categories": [
+   "poterie"
+  ],
+  "types": [],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "35 rue Auguste Comte",
+   "cp": "69002",
+   "commune": "Lyon 2e",
+   "lat": 45.7535,
+   "lng": 4.829
+  },
+  "url": "",
+  "source": "curation",
+  "source_id": "act-mpotlch1",
+  "licence": "Faits relevés par Sortir les gones",
+  "attribution": "Sélection Sortir les gones",
+  "retire": false,
+  "fiche": {
+   "origine": "saisie",
+   "theme": "Atelier",
+   "titre": "Lisa Chamoun Ceramic — poterie parent-enfant et ados",
+   "categorie": "arts",
+   "discipline": "poterie",
+   "description_courte": "Atelier de céramique près de Bellecour : cours de modelage en duo parent-enfant le mercredi matin, cours pour ados, stages et ateliers à thème pendant les vacances.",
+   "organisateur": {
+    "nom": "Lisa Chamoun Ceramic",
+    "type": "prive"
+   },
+   "lieu": {
+    "id_lieu": "lieu-lisa-chamoun-ceramic",
+    "nom": "Lisa Chamoun Ceramic",
+    "adresse": "35 rue Auguste Comte",
+    "code_postal": "69002",
+    "commune": "Lyon 2e",
+    "lat": 45.7535,
+    "lon": 4.829,
+    "accessible_pmr": "inconnu",
+    "note": "Coordonnées approximatives, à vérifier"
+   },
+   "public": {
+    "age_min_mois": 36,
+    "age_max_mois": 216,
+    "parent_present": true,
+    "note": "Cours parent-enfant (âge minimum à confirmer) et cours ados",
+    "niveau": "decouverte"
+   },
+   "creneaux": [
+    {
+     "jour": "mercredi",
+     "debut": "10:00",
+     "fin": "11:00",
+     "public": "parent-enfant"
+    },
+    {
+     "jour": "mercredi",
+     "debut": "16:00",
+     "fin": "17:30",
+     "public": "ados"
+    }
+   ],
+   "creneaux_note": "Stages pendant les vacances, ateliers à thème (ex. déco de Noël). Horaires relevés sur CitizenKid, à confirmer.",
+   "tarif": {
+    "note": "À confirmer auprès de l'atelier"
+   },
+   "inscription": {
+    "statut": "inconnu"
+   },
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {
+      "nom": "CitizenKid",
+      "url": "https://www.citizenkid.com/sortie/lisa-chamoun-ceramic-lyon-a1064962",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     }
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Site officiel ; tarifs ; âge minimum parent-enfant ; horaires ; coordonnées"
+   }
+  },
+  "statut": "brouillon"
+ },
+ {
+  "id": "act-mpotmcl1",
+  "nom": "Mille Clubs — poterie, modelage et sculpture 5–15 ans",
+  "categories": [
+   "poterie"
+  ],
+  "types": [],
+  "organisateur_type": "public",
+  "lieu": {
+   "adresse": "Chemin de la Ferrière",
+   "cp": "69260",
+   "commune": "Charbonnières-les-Bains",
+   "lat": 45.78,
+   "lng": 4.745
+  },
+  "url": "",
+  "source": "curation",
+  "source_id": "act-mpotmcl1",
+  "licence": "Faits relevés par Sortir les gones",
+  "attribution": "Sélection Sortir les gones",
+  "retire": true,
+  "fiche": {
+   "origine": "saisie",
+   "theme": "Atelier",
+   "titre": "Mille Clubs — poterie, modelage et sculpture 5–15 ans",
+   "categorie": "arts",
+   "discipline": "poterie",
+   "description_courte": "Atelier d'expression et de création à l'ouest de Lyon : ateliers et stages de poterie, modelage et sculpture pour les 5–15 ans.",
+   "organisateur": {
+    "nom": "Mille Clubs, atelier d'expression et de création",
+    "type": "association",
+    "telephone": "04 78 33 50 24"
+   },
+   "lieu": {
+    "id_lieu": "lieu-mille-clubs-charbonnieres",
+    "nom": "Mille Clubs",
+    "adresse": "Chemin de la Ferrière",
+    "code_postal": "69260",
+    "commune": "Charbonnières-les-Bains",
+    "lat": 45.78,
+    "lon": 4.745,
+    "accessible_pmr": "inconnu",
+    "note": "Coordonnées approximatives, à vérifier"
+   },
+   "public": {
+    "age_min_mois": 60,
+    "age_max_mois": 180,
+    "niveau": "decouverte"
+   },
+   "creneaux": [],
+   "creneaux_note": "Ateliers à l'année et stages : horaires à confirmer.",
+   "tarif": {
+    "note": "À confirmer"
+   },
+   "inscription": {
+    "statut": "inconnu"
+   },
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {
+      "nom": "CitizenKid",
+      "url": "https://www.citizenkid.com/sortie/mille-clubs-atelier-d-expression-et-de-creation-lyon-a101385",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     }
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Statut de l'organisateur (association ?) ; activité toujours en cours ; tarifs ; horaires ; coordonnées"
+   }
+  },
+  "statut": "brouillon"
+ },
+ {
   "id": "act-83c1d27b0b",
   "nom": "Champvillard",
   "categories": [
@@ -4499,7 +5601,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4525,7 +5627,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4551,7 +5653,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4578,7 +5680,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4604,7 +5706,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4630,7 +5732,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4656,7 +5758,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4708,7 +5810,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4734,7 +5836,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4760,7 +5862,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4786,7 +5888,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4812,7 +5914,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4838,7 +5940,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4864,7 +5966,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4890,7 +5992,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4916,7 +6018,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4942,7 +6044,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4968,7 +6070,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -4994,7 +6096,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5020,7 +6122,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5046,7 +6148,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5072,7 +6174,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5098,7 +6200,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5124,7 +6226,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5141,8 +6243,8 @@
    "adresse": "24 allée Pierre de Courbertin",
    "cp": "69007",
    "commune": "Lyon 7e Arrondissement",
-   "lat": 45.7243,
-   "lng": 4.82483
+   "lat": 45.72394,
+   "lng": 4.82413
   },
   "url": "",
   "source": "data-es",
@@ -5176,7 +6278,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5202,7 +6304,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5228,7 +6330,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5254,7 +6356,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5280,7 +6382,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5306,7 +6408,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5332,7 +6434,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5349,8 +6451,8 @@
    "adresse": "quai Général Sarrial",
    "cp": "69006",
    "commune": "Lyon 6e Arrondissement",
-   "lat": 45.76839,
-   "lng": 4.84087
+   "lat": 45.76847,
+   "lng": 4.84089
   },
   "url": "",
   "source": "data-es",
@@ -5462,7 +6564,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5488,7 +6590,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5514,7 +6616,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5540,7 +6642,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5566,7 +6668,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5644,7 +6746,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5670,7 +6772,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5696,7 +6798,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5722,7 +6824,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5774,7 +6876,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5826,7 +6928,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5852,7 +6954,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5879,7 +6981,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5905,7 +7007,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5931,7 +7033,7 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
  },
  {
@@ -5958,7 +7060,168 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "Data ES — Ministère des Sports",
   "statut": "brouillon",
-  "retire": false,
+  "retire": true,
   "ajoute_le": "2026-12-09"
+ },
+ {
+  "id": "act-mexaldar",
+  "nom": "Exalto Dardilly — trampoline park et loisirs couverts",
+  "categories": [
+   "trampoline"
+  ],
+  "types": [],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "41 chemin du Moulin Carron",
+   "cp": "69570",
+   "commune": "Dardilly",
+   "lat": 45.806,
+   "lng": 4.755
+  },
+  "url": "https://exalto-park.com/",
+  "source": "curation",
+  "source_id": "act-mexaldar",
+  "licence": "Faits relevés par Sortir les gones",
+  "attribution": "Sélection Sortir les gones",
+  "retire": true,
+  "fiche": {
+   "origine": "saisie",
+   "theme": "Sport",
+   "titre": "Exalto Dardilly — trampoline park et loisirs couverts",
+   "categorie": "sport",
+   "discipline": "trampoline",
+   "description_courte": "Complexe de loisirs couvert : trampoline park, bowling, laser game et escape game, avec restauration sur place.",
+   "organisateur": {
+    "nom": "Exalto",
+    "type": "prive",
+    "site_web": "https://exalto-park.com/",
+    "telephone": "04 28 29 03 80"
+   },
+   "lieu": {
+    "id_lieu": "lieu-exalto-dardilly",
+    "nom": "Exalto Dardilly",
+    "adresse": "41 chemin du Moulin Carron",
+    "code_postal": "69570",
+    "commune": "Dardilly",
+    "lat": 45.806,
+    "lon": 4.755,
+    "accessible_pmr": "inconnu",
+    "note": "Coordonnées approximatives, à vérifier"
+   },
+   "public": {
+    "age_min_mois": 36,
+    "age_max_mois": 216,
+    "note": "Âge minimum par activité à confirmer sur le site",
+    "niveau": "decouverte"
+   },
+   "creneaux": [],
+   "creneaux_note": "Ouvert toute l'année ; horaires sur le site.",
+   "tarif": {
+    "montant_min": 7,
+    "montant_max": null,
+    "periodicite": "seance",
+    "note": "À partir de 7 € la partie ; détail sur exalto-park.com/tarifs"
+   },
+   "inscription": {
+    "statut": "ouverte",
+    "modalite": "les-deux",
+    "lien": "https://exalto-park.com/tarifs/"
+   },
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {
+      "nom": "Office de tourisme (visiterlyon.com)",
+      "url": "https://www.visiterlyon.com/sortir/culture-et-loisirs/activites-loisirs-et-bien-etre/loisirs-indoor/exalto-dardilly",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     }
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Âges minimum ; horaires ; tarifs trampoline ; coordonnées"
+   }
+  },
+  "statut": "brouillon"
+ },
+ {
+  "id": "act-mexaldec",
+  "nom": "Exalto Décines — trampoline park et parcours ninja",
+  "categories": [
+   "trampoline"
+  ],
+  "types": [],
+  "organisateur_type": "prive",
+  "lieu": {
+   "adresse": "2 avenue Simone Veil (allée Nord-Ouest)",
+   "cp": "69150",
+   "commune": "Décines-Charpieu",
+   "lat": 45.765,
+   "lng": 4.981
+  },
+  "url": "https://exalto-park.com/",
+  "source": "curation",
+  "source_id": "act-mexaldec",
+  "licence": "Faits relevés par Sortir les gones",
+  "attribution": "Sélection Sortir les gones",
+  "retire": true,
+  "fiche": {
+   "origine": "saisie",
+   "theme": "Sport",
+   "titre": "Exalto Décines — trampoline park et parcours ninja",
+   "categorie": "sport",
+   "discipline": "trampoline",
+   "description_courte": "Complexe de loisirs couvert : trampoline park (airbag géant, dodgeball), escalade ludique, parcours gonflable façon ninja et jeux d'énigmes en équipe.",
+   "organisateur": {
+    "nom": "Exalto",
+    "type": "prive",
+    "site_web": "https://exalto-park.com/",
+    "telephone": "04 28 29 23 90"
+   },
+   "lieu": {
+    "id_lieu": "lieu-exalto-decines",
+    "nom": "Exalto Park Décines",
+    "adresse": "2 avenue Simone Veil (allée Nord-Ouest)",
+    "code_postal": "69150",
+    "commune": "Décines-Charpieu",
+    "lat": 45.765,
+    "lon": 4.981,
+    "accessible_pmr": "oui",
+    "acces": "Parking gratuit",
+    "note": "Coordonnées approximatives, à vérifier"
+   },
+   "public": {
+    "age_min_mois": 36,
+    "age_max_mois": 216,
+    "note": "Âge minimum par activité à confirmer sur le site",
+    "niveau": "decouverte"
+   },
+   "creneaux": [],
+   "creneaux_note": "Vacances scolaires (zone A) : tous les jours 10h–22h. Hors vacances : horaires sur le site.",
+   "tarif": {
+    "montant_min": 9,
+    "montant_max": 22,
+    "periodicite": "seance",
+    "note": "Trampoline + escalade ludique 1h : 15 €, 2h : 22 € · AirWarrior 1h : 9 € (Office de tourisme, à confirmer)"
+   },
+   "inscription": {
+    "statut": "ouverte",
+    "modalite": "les-deux",
+    "lien": "https://exalto-park.com/tarifs/"
+   },
+   "provenance": {
+    "statut": "brouillon",
+    "sources": [
+     {
+      "nom": "Office de tourisme (visiterlyon.com)",
+      "url": "https://www.visiterlyon.com/sortir/culture-et-loisirs/activites-loisirs-et-bien-etre/loisirs-indoor/exalto-park-decines",
+      "licence": "Faits relevés",
+      "date_recuperation": "2026-12-13"
+     }
+    ],
+    "derniere_verification": "2026-12-13",
+    "a_verifier": "Âges minimum ; horaires hors vacances ; tarifs à jour ; coordonnées. Exalto Villeurbanne non saisi (commune hors périmètre)."
+   }
+  },
+  "statut": "brouillon"
  }
 ]

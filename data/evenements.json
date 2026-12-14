@@ -1,3500 +1,834 @@
 [
  {
-  "id": "dt-fac76d39-8571-3f15-8a74-cad029b71e65",
-  "source": "datatourisme",
-  "source_id": "https://data.datatourisme.fr/13/fac76d39-8571-3f15-8a74-cad029b71e65",
-  "source_url": "https://www.labiennaledelyon.com/",
-  "titre": "Biennale d'Art Contemporain de Lyon",
-  "date": "2026-12-13",
-  "debut": "2026-09-19",
-  "fin": "2026-12-13",
+  "id": "cur-opera-roi-musique",
+  "source": "curation",
+  "source_id": "cur-opera-roi-musique",
+  "source_url": "https://www.opera-lyon.com/en/programme/saison-2026-2027/concert/the-music-hating-king",
+  "titre": "Le Roi qui n'aimait pas la musique — conte musical (Opéra de Lyon)",
+  "date": "2026-12-19",
+  "debut": "2026-12-17",
+  "fin": "2026-12-19",
   "heure": "",
+  "horaires": "Du 17 au 19 déc. · 1h sans entracte (deux contes de 30 min) · horaires sur le site",
   "occurrences": [],
   "lieu": {
-   "adresse": "Lieux divers",
-   "commune": "Lyon",
-   "cp": "69123",
-   "lat": 45.719443,
-   "lng": 4.816154
+   "nom": "Opéra de Lyon",
+   "adresse": "1 place de la Comédie",
+   "cp": "69001",
+   "commune": "Lyon 1er",
+   "lat": 45.7676,
+   "lng": 4.8361,
+   "site": "https://www.opera-lyon.com/"
   },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "Festival",
+  "age_min": 5,
+  "age_max": 12,
+  "prix": "De 10 à 28 €",
+  "categorie": "Spectacle",
   "statut": "publie",
-  "licence": "Licence Ouverte 2.0",
-  "attribution": "DATAtourisme / Lyon Tourisme et Congrès / ONLYLYON Tourisme",
-  "maj_le": "2026-10-12"
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Programmation famille de l'Opéra. Titre français à confirmer (page en anglais : The Music-Hating King / The King in Love). Horaires des séances non indiqués.",
+  "lien_evenement": "https://www.opera-lyon.com/en/programme/saison-2026-2027/concert/the-music-hating-king"
  },
  {
-  "id": "oa-96767915",
-  "source": "openagenda",
-  "source_id": "96767915",
-  "source_url": "https://openagenda.com/villeurbanne/events/boutique-de-noel-a-latelier-tolstoi",
-  "titre": "Boutique de Noël à l'Atelier Tolstoï",
-  "date": "2026-12-13",
-  "debut": "2026-12-13",
-  "fin": "2026-12-13",
-  "heure": "11:00",
-  "occurrences": [
-   {
-    "date": "2026-12-13",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-16",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-17",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-18",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-19",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-20",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-23",
-    "heure": "11:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Atelier Tolstoï",
-   "adresse": "137 cours tolstoï",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.760918,
-   "lng": 4.885099
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-24T08:06:29.000Z"
- },
- {
-  "id": "oa-62345326",
-  "source": "openagenda",
-  "source_id": "62345326",
-  "source_url": "https://openagenda.com/villeurbanne/events/jeune-creation-internationale-18e-biennale-de-lyon-art-contemporain",
-  "titre": "Jeune création internationale - 18e Biennale de Lyon art contemporain",
-  "date": "2026-12-13",
-  "debut": "2026-12-13",
-  "fin": "2026-12-13",
-  "heure": "13:00",
-  "occurrences": [
-   {
-    "date": "2026-12-13",
-    "heure": "13:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Institut d'art contemporain (IAC)",
-   "adresse": "11, rue Docteur-Dolard à Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.762473,
-   "lng": 4.872415
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-09-16T08:19:54.000Z"
- },
- {
-  "id": "oa-57061594",
-  "source": "openagenda",
-  "source_id": "57061594",
-  "source_url": "https://openagenda.com/villeurbanne/events/le-petit-prince-4803407",
-  "titre": "Le Petit Prince",
-  "date": "2026-12-13",
-  "debut": "2026-12-13",
-  "fin": "2026-12-13",
-  "heure": "16:00",
-  "occurrences": [
-   {
-    "date": "2026-12-13",
-    "heure": "16:00"
-   },
-   {
-    "date": "2026-12-18",
-    "heure": "19:30"
-   },
-   {
-    "date": "2026-12-19",
-    "heure": "18:00"
-   },
-   {
-    "date": "2026-12-20",
-    "heure": "16:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Théâtre de l'Iris",
-   "adresse": "331 rue Francis de Pressensé",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.766508,
-   "lng": 4.898008
-  },
-  "age_min": 8,
-  "age_max": 99,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-07T10:25:37.000Z"
- },
- {
-  "id": "oa-89400639",
-  "source": "openagenda",
-  "source_id": "89400639",
-  "source_url": "https://openagenda.com/villeurbanne/events/grand-concours-dhistoires-courtes-grains-de-sel-fete-du-livre-jeunesse-4665690",
-  "titre": "Grand concours d'histoires courtes Grains de Sel [Fête du livre jeunesse]",
-  "date": "2026-12-14",
-  "debut": "2026-12-14",
-  "fin": "2026-12-14",
-  "heure": "14:00",
-  "occurrences": [
-   {
-    "date": "2026-12-14",
-    "heure": "14:00"
-   },
-   {
-    "date": "2026-12-15",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-16",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-17",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-18",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-19",
-    "heure": "10:00"
-   },
-   {
-    "date": "2026-12-21",
-    "heure": "14:00"
-   },
-   {
-    "date": "2026-12-22",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-23",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-24",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-25",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-26",
-    "heure": "10:00"
-   },
-   {
-    "date": "2026-12-28",
-    "heure": "14:00"
-   },
-   {
-    "date": "2026-12-29",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-30",
-    "heure": "11:00"
-   },
-   {
-    "date": "2026-12-31",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-01",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-02",
-    "heure": "10:00"
-   },
-   {
-    "date": "2027-01-04",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-01-05",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-06",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-07",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-08",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-09",
-    "heure": "10:00"
-   },
-   {
-    "date": "2027-01-11",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-01-12",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-13",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-14",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-15",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-16",
-    "heure": "10:00"
-   },
-   {
-    "date": "2027-01-18",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-01-19",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-20",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-21",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-22",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-23",
-    "heure": "10:00"
-   },
-   {
-    "date": "2027-01-25",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-01-26",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-27",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-28",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-29",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-30",
-    "heure": "10:00"
-   },
-   {
-    "date": "2027-02-01",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-02-02",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-03",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-04",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-05",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-06",
-    "heure": "10:00"
-   },
-   {
-    "date": "2027-02-08",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-02-09",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-10",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-11",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-12",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-13",
-    "heure": "10:00"
-   },
-   {
-    "date": "2027-02-15",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-02-16",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-17",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-18",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-19",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-20",
-    "heure": "10:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 8,
-  "age_max": 11,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-23T09:15:06.000Z"
- },
- {
-  "id": "oa-38221149",
-  "source": "openagenda",
-  "source_id": "38221149",
-  "source_url": "https://openagenda.com/villeurbanne/events/concert-solidaire-3357076",
-  "titre": "Concert solidaire",
-  "date": "2026-12-14",
-  "debut": "2026-12-14",
-  "fin": "2026-12-14",
-  "heure": "20:00",
-  "occurrences": [
-   {
-    "date": "2026-12-14",
-    "heure": "20:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Amphithéâtre Capelle",
-   "adresse": "Amphithéâtre Capelle",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.783716,
-   "lng": 4.880548
-  },
-  "age_min": 7,
-  "age_max": 121,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-07T10:25:19.000Z"
- },
- {
-  "id": "oa-21870703",
-  "source": "openagenda",
-  "source_id": "21870703",
-  "source_url": "https://openagenda.com/villeurbanne/events/le-periple-du-scarabee",
-  "titre": "LE PÉRIPLE DU SCARABÉE",
-  "date": "2026-12-15",
-  "debut": "2026-12-15",
-  "fin": "2026-12-15",
-  "heure": "19:19",
-  "occurrences": [
-   {
-    "date": "2026-12-15",
-    "heure": "19:19"
-   }
-  ],
-  "lieu": {
-   "nom": "Théâtre Astrée - Université Lyon 1",
-   "adresse": "6 avenue Gaston Berger, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.783357,
-   "lng": 4.870438
-  },
-  "age_min": 6,
-  "age_max": 99,
-  "prix": "Payant",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-09-25T08:23:32.000Z"
- },
- {
-  "id": "oa-26164195",
-  "source": "openagenda",
-  "source_id": "26164195",
-  "source_url": "https://openagenda.com/villeurbanne/events/bouquins-calins-5264850",
-  "titre": "Bouquins câlins",
-  "date": "2026-12-16",
-  "debut": "2026-12-16",
-  "fin": "2026-12-16",
-  "heure": "09:30",
-  "occurrences": [
-   {
-    "date": "2026-12-16",
-    "heure": "09:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-10T09:15:05.000Z"
- },
- {
-  "id": "oa-31209881",
-  "source": "openagenda",
-  "source_id": "31209881",
-  "source_url": "https://openagenda.com/villeurbanne/events/musicalins-2083754",
-  "titre": "Musicâlins - COMPLET",
-  "date": "2026-12-16",
-  "debut": "2026-12-16",
-  "fin": "2026-12-16",
-  "heure": "10:15",
-  "occurrences": [
-   {
-    "date": "2026-12-16",
-    "heure": "10:15"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Tonkin",
-   "adresse": "2 bis promenade du lys orangé, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 0,
-  "age_max": 6,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T10:15:04.000Z"
- },
- {
-  "id": "oa-8646895",
-  "source": "openagenda",
-  "source_id": "8646895",
-  "source_url": "https://openagenda.com/villeurbanne/events/on-joue-5159645",
-  "titre": "On joue ?",
-  "date": "2026-12-16",
-  "debut": "2026-12-16",
-  "fin": "2026-12-16",
-  "heure": "14:30",
-  "occurrences": [
-   {
-    "date": "2026-12-16",
-    "heure": "14:30"
-   },
-   {
-    "date": "2027-01-13",
-    "heure": "14:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 4,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-26T09:15:05.000Z"
- },
- {
-  "id": "oa-2186854",
-  "source": "openagenda",
-  "source_id": "2186854",
-  "source_url": "https://openagenda.com/villeurbanne/events/planete-noel",
-  "titre": "Planète Noël",
-  "date": "2026-12-16",
-  "debut": "2026-12-16",
-  "fin": "2026-12-16",
-  "heure": "15:00",
-  "occurrences": [
-   {
-    "date": "2026-12-16",
-    "heure": "15:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Centre Social La Croizet",
-   "adresse": "35, rue armand, 69100, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.779788,
-   "lng": 4.887731
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "Gratuit",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-07T10:25:30.000Z"
- },
- {
-  "id": "oa-30004170",
-  "source": "openagenda",
-  "source_id": "30004170",
-  "source_url": "https://openagenda.com/villeurbanne/events/musicalins-1-3432557",
-  "titre": "Musicâlins (1)",
-  "date": "2026-12-17",
-  "debut": "2026-12-17",
-  "fin": "2026-12-17",
-  "heure": "09:45",
-  "occurrences": [
-   {
-    "date": "2026-12-17",
-    "heure": "09:45"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
- },
- {
-  "id": "oa-46037454",
-  "source": "openagenda",
-  "source_id": "46037454",
-  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/musicalins-5222915",
-  "titre": "Musicâlins",
-  "date": "2026-12-17",
-  "debut": "2026-12-17",
-  "fin": "2026-12-17",
-  "heure": "09:45",
-  "occurrences": [
-   {
-    "date": "2026-12-17",
-    "heure": "09:45"
-   }
-  ],
-  "lieu": {
-   "nom": "Le Rize",
-   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759928,
-   "lng": 4.883507
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-10-26T09:32:17.000Z"
- },
- {
-  "id": "oa-28010478",
-  "source": "openagenda",
-  "source_id": "28010478",
-  "source_url": "https://openagenda.com/villeurbanne/events/musicalins-2-979194",
-  "titre": "Musicâlins (2)",
-  "date": "2026-12-17",
-  "debut": "2026-12-17",
-  "fin": "2026-12-17",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2026-12-17",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
- },
- {
-  "id": "oa-6716313",
-  "source": "openagenda",
-  "source_id": "6716313",
-  "source_url": "https://openagenda.com/villeurbanne/events/groupe-arc",
-  "titre": "GROUPE ARC",
-  "date": "2026-12-17",
-  "debut": "2026-12-17",
-  "fin": "2026-12-17",
-  "heure": "19:19",
-  "occurrences": [
-   {
-    "date": "2026-12-17",
-    "heure": "19:19"
-   }
-  ],
-  "lieu": {
-   "nom": "Théâtre Astrée - Université Lyon 1",
-   "adresse": "6 avenue Gaston Berger, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.783357,
-   "lng": 4.870438
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "Gratuit",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-09-25T08:30:48.000Z"
- },
- {
-  "id": "oa-96641362",
-  "source": "openagenda",
-  "source_id": "96641362",
-  "source_url": "https://openagenda.com/villeurbanne/events/bouquet-de-contes-3958826",
-  "titre": "Bouquet de Contes",
-  "date": "2026-12-18",
-  "debut": "2026-12-18",
-  "fin": "2026-12-18",
-  "heure": "18:00",
-  "occurrences": [
-   {
-    "date": "2026-12-18",
-    "heure": "18:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Centre Social La Croizet",
-   "adresse": "35, rue armand, 69100, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.779788,
-   "lng": 4.887731
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "Gratuit",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-07T10:25:33.000Z"
- },
- {
-  "id": "oa-10944847",
-  "source": "openagenda",
-  "source_id": "10944847",
-  "source_url": "https://openagenda.com/villeurbanne/events/stage-entre-cirque-et-musique",
-  "titre": "Stage entre cirque et musique",
-  "date": "2026-12-19",
-  "debut": "2026-12-19",
-  "fin": "2026-12-19",
-  "heure": "10:00",
-  "occurrences": [
-   {
-    "date": "2026-12-19",
-    "heure": "10:00"
-   },
-   {
-    "date": "2026-12-20",
-    "heure": "10:00"
-   },
-   {
-    "date": "2026-12-21",
-    "heure": "10:00"
-   },
-   {
-    "date": "2026-12-22",
-    "heure": "10:00"
-   },
-   {
-    "date": "2026-12-23",
-    "heure": "10:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Serre de l'Autre Soie",
-   "adresse": "28 rue Alfred-de-Musset 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.757647,
-   "lng": 4.918506
-  },
-  "age_min": 7,
-  "age_max": 16,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-16T09:57:18.000Z"
- },
- {
-  "id": "oa-222115",
-  "source": "openagenda",
-  "source_id": "222115",
-  "source_url": "https://openagenda.com/villeurbanne/events/spectacle-le-chant-des-faunes-1238222",
-  "titre": "Le chant des faunes -COMPLET",
-  "date": "2026-12-19",
-  "debut": "2026-12-19",
-  "fin": "2026-12-19",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2026-12-19",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Tonkin",
-   "adresse": "2 bis promenade du lys orangé, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 0,
-  "age_max": 5,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-05T12:15:03.000Z"
- },
- {
-  "id": "oa-18950392",
-  "source": "openagenda",
-  "source_id": "18950392",
-  "source_url": "https://openagenda.com/villeurbanne/events/rendez-vous-contes-5999956",
-  "titre": "Rendez-vous contes !",
-  "date": "2026-12-19",
-  "debut": "2026-12-19",
-  "fin": "2026-12-19",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2026-12-19",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 4,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-19T14:15:02.000Z"
- },
- {
-  "id": "oa-49663881",
-  "source": "openagenda",
-  "source_id": "49663881",
-  "source_url": "https://openagenda.com/villeurbanne/events/des-flocons-par-milliers-8614258",
-  "titre": "Des flocons par milliers",
-  "date": "2026-12-19",
-  "debut": "2026-12-19",
-  "fin": "2026-12-19",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2026-12-19",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 8,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
- },
- {
-  "id": "oa-49663881",
-  "source": "openagenda",
-  "source_id": "49663881",
-  "source_url": "https://openagenda.com/villeurbanne-mediatheques/events/des-flocons-par-milliers-8614258",
-  "titre": "Des flocons par milliers",
-  "date": "2026-12-19",
-  "debut": "2026-12-19",
-  "fin": "2026-12-19",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2026-12-19",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 8,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-12-09T16:15:03.000Z"
- },
- {
-  "id": "oa-54325496",
-  "source": "openagenda",
-  "source_id": "54325496",
-  "source_url": "https://openagenda.com/villeurbanne/events/concert-de-noel-9283051",
-  "titre": "Concert de Noël",
-  "date": "2026-12-19",
-  "debut": "2026-12-19",
-  "fin": "2026-12-19",
-  "heure": "17:00",
-  "occurrences": [
-   {
-    "date": "2026-12-19",
-    "heure": "17:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Centre culturel et de la vie associative (CCVA)",
-   "adresse": "234, cours Emile Zola 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.767893,
-   "lng": 4.887866
-  },
-  "age_min": 0,
-  "age_max": 99,
-  "prix": "Gratuit",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-16T09:43:56.000Z"
- },
- {
-  "id": "oa-79759138",
-  "source": "openagenda",
-  "source_id": "79759138",
-  "source_url": "https://openagenda.com/villeurbanne/events/conversation-dhiver-les-porte-voix",
-  "titre": "CONVERSATION D'HIVER : les Porte-Voix",
-  "date": "2026-12-19",
-  "debut": "2026-12-19",
-  "fin": "2026-12-19",
-  "heure": "17:00",
-  "occurrences": [
-   {
-    "date": "2026-12-19",
-    "heure": "17:00"
-   }
-  ],
-  "lieu": {
-   "nom": "La Multi",
-   "adresse": "34 rue Decomberousse 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.761495,
-   "lng": 4.916516
-  },
-  "age_min": 6,
-  "age_max": 99,
-  "prix": "Gratuit",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-20T07:08:42.000Z"
- },
- {
-  "id": "oa-22781250",
-  "source": "openagenda",
-  "source_id": "22781250",
-  "source_url": "https://openagenda.com/villeurbanne/events/chouette-des-histoires-7954416",
-  "titre": "Chouette, des histoires !",
+  "id": "cur-celestins-dark-circus",
+  "source": "curation",
+  "source_id": "cur-celestins-dark-circus",
+  "source_url": "https://www.lyon.fr/node/819608",
+  "titre": "Dark Circus — spectacle visuel et musical (Célestins)",
   "date": "2026-12-23",
   "debut": "2026-12-23",
-  "fin": "2026-12-23",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2026-12-23",
-    "heure": "10:30"
-   },
-   {
-    "date": "2026-12-30",
-    "heure": "10:30"
-   },
-   {
-    "date": "2027-01-16",
-    "heure": "10:30"
-   },
-   {
-    "date": "2027-01-30",
-    "heure": "10:30"
-   },
-   {
-    "date": "2027-02-17",
-    "heure": "10:30"
-   },
-   {
-    "date": "2027-02-20",
-    "heure": "10:30"
-   },
-   {
-    "date": "2027-02-24",
-    "heure": "10:30"
-   },
-   {
-    "date": "2027-02-27",
-    "heure": "10:30"
-   }
-  ],
+  "fin": "2026-12-27",
+  "heure": "",
+  "horaires": "Du 23 au 27 déc. · 55 min · horaires sur le site des Célestins",
+  "occurrences": [],
   "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 3,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-29T09:15:05.000Z"
- },
- {
-  "id": "oa-2664193",
-  "source": "openagenda",
-  "source_id": "2664193",
-  "source_url": "https://openagenda.com/villeurbanne/events/bouquins-calins-3788136",
-  "titre": "Bouquins câlins",
-  "date": "2027-01-06",
-  "debut": "2027-01-06",
-  "fin": "2027-01-06",
-  "heure": "09:30",
-  "occurrences": [
-   {
-    "date": "2027-01-06",
-    "heure": "09:30"
-   },
-   {
-    "date": "2027-01-13",
-    "heure": "09:30"
-   },
-   {
-    "date": "2027-02-03",
-    "heure": "09:30"
-   },
-   {
-    "date": "2027-02-10",
-    "heure": "09:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-20T17:15:07.000Z"
- },
- {
-  "id": "oa-51356839",
-  "source": "openagenda",
-  "source_id": "51356839",
-  "source_url": "https://openagenda.com/villeurbanne/events/mercredis-jeux-video-au-tonkin-3324048",
-  "titre": "Mercredis jeux vidéo au Tonkin",
-  "date": "2027-01-06",
-  "debut": "2027-01-06",
-  "fin": "2027-01-06",
-  "heure": "15:00",
-  "occurrences": [
-   {
-    "date": "2027-01-06",
-    "heure": "15:00"
-   },
-   {
-    "date": "2027-02-17",
-    "heure": "15:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Tonkin",
-   "adresse": "2 bis promenade du lys orangé, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 8,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-19T15:15:03.000Z"
- },
- {
-  "id": "oa-64359",
-  "source": "openagenda",
-  "source_id": "64359",
-  "source_url": "https://openagenda.com/villeurbanne/events/cafetricothe-8363787",
-  "titre": "Cafétrico'thé",
-  "date": "2027-01-08",
-  "debut": "2027-01-08",
-  "fin": "2027-01-08",
-  "heure": "17:00",
-  "occurrences": [
-   {
-    "date": "2027-01-08",
-    "heure": "17:00"
-   },
-   {
-    "date": "2027-02-12",
-    "heure": "17:00"
-   },
-   {
-    "date": "2027-03-12",
-    "heure": "17:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Tonkin",
-   "adresse": "2 bis promenade du lys orangé, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 8,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-01T09:15:06.000Z"
- },
- {
-  "id": "oa-24982880",
-  "source": "openagenda",
-  "source_id": "24982880",
-  "source_url": "https://openagenda.com/villeurbanne/events/concours-de-dessin-levez-les-yeux-nuits-de-la-lecture",
-  "titre": "Levez les yeux ! concours de dessin - [Nuits de la lecture]",
-  "date": "2027-01-09",
-  "debut": "2027-01-09",
-  "fin": "2027-01-09",
-  "heure": "10:00",
-  "occurrences": [
-   {
-    "date": "2027-01-09",
-    "heure": "10:00"
-   },
-   {
-    "date": "2027-01-11",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-01-12",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-13",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-14",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-15",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-16",
-    "heure": "10:00"
-   },
-   {
-    "date": "2027-01-18",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-01-19",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-20",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-21",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-22",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-23",
-    "heure": "10:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 4,
-  "age_max": 11,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-01T11:15:05.000Z"
- },
- {
-  "id": "oa-40213925",
-  "source": "openagenda",
-  "source_id": "40213925",
-  "source_url": "https://openagenda.com/villeurbanne/events/il-etait-une-enfance-nuits-de-la-lecture",
-  "titre": "Il était une enfance [Nuits de la lecture]",
-  "date": "2027-01-09",
-  "debut": "2027-01-09",
-  "fin": "2027-01-09",
-  "heure": "10:00",
-  "occurrences": [
-   {
-    "date": "2027-01-09",
-    "heure": "10:00"
-   },
-   {
-    "date": "2027-01-11",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-01-12",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-13",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-14",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-15",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-16",
-    "heure": "10:00"
-   },
-   {
-    "date": "2027-01-18",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-01-19",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-20",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-21",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-22",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-01-23",
-    "heure": "10:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-01T11:15:07.000Z"
- },
- {
-  "id": "oa-92086622",
-  "source": "openagenda",
-  "source_id": "92086622",
-  "source_url": "https://openagenda.com/villeurbanne/events/musicalins-1-8288125",
-  "titre": "Musicâlins (1)",
-  "date": "2027-01-09",
-  "debut": "2027-01-09",
-  "fin": "2027-01-09",
-  "heure": "10:15",
-  "occurrences": [
-   {
-    "date": "2027-01-09",
-    "heure": "10:15"
-   },
-   {
-    "date": "2027-03-06",
-    "heure": "10:15"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 0,
-  "age_max": 6,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-21T15:15:06.000Z"
- },
- {
-  "id": "oa-72843106",
-  "source": "openagenda",
-  "source_id": "72843106",
-  "source_url": "https://openagenda.com/villeurbanne/events/chouette-des-histoires-691520",
-  "titre": "Chouette, des histoires !",
-  "date": "2027-01-09",
-  "debut": "2027-01-09",
-  "fin": "2027-01-09",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-01-09",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 4,
-  "age_max": 6,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
- },
- {
-  "id": "oa-67905728",
-  "source": "openagenda",
-  "source_id": "67905728",
-  "source_url": "https://openagenda.com/villeurbanne/events/musicalins-2-6184707",
-  "titre": "Musicâlins (2)",
-  "date": "2027-01-09",
-  "debut": "2027-01-09",
-  "fin": "2027-01-09",
-  "heure": "11:00",
-  "occurrences": [
-   {
-    "date": "2027-01-09",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-03-06",
-    "heure": "11:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 0,
-  "age_max": 6,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-21T15:15:08.000Z"
- },
- {
-  "id": "oa-70513501",
-  "source": "openagenda",
-  "source_id": "70513501",
-  "source_url": "https://openagenda.com/villeurbanne/events/musicalins-6051811",
-  "titre": "Musicâlins",
-  "date": "2027-01-13",
-  "debut": "2027-01-13",
-  "fin": "2027-01-13",
-  "heure": "10:15",
-  "occurrences": [
-   {
-    "date": "2027-01-13",
-    "heure": "10:15"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Tonkin",
-   "adresse": "2 bis promenade du lys orangé, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 0,
-  "age_max": 6,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T15:15:10.000Z"
- },
- {
-  "id": "oa-99311493",
-  "source": "openagenda",
-  "source_id": "99311493",
-  "source_url": "https://openagenda.com/villeurbanne/events/musicalins-1-8866883",
-  "titre": "Musicâlins (1)",
-  "date": "2027-01-14",
-  "debut": "2027-01-14",
-  "fin": "2027-01-14",
-  "heure": "09:45",
-  "occurrences": [
-   {
-    "date": "2027-01-14",
-    "heure": "09:45"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
- },
- {
-  "id": "oa-7007027",
-  "source": "openagenda",
-  "source_id": "7007027",
-  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/musicalins-706012",
-  "titre": "Musicâlins",
-  "date": "2027-01-14",
-  "debut": "2027-01-14",
-  "fin": "2027-01-14",
-  "heure": "09:45",
-  "occurrences": [
-   {
-    "date": "2027-01-14",
-    "heure": "09:45"
-   }
-  ],
-  "lieu": {
-   "nom": "Le Rize",
-   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759928,
-   "lng": 4.883507
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-10-26T09:32:37.000Z"
- },
- {
-  "id": "oa-38159629",
-  "source": "openagenda",
-  "source_id": "38159629",
-  "source_url": "https://openagenda.com/villeurbanne/events/musicalins-2-1338940",
-  "titre": "Musicâlins (2)",
-  "date": "2027-01-14",
-  "debut": "2027-01-14",
-  "fin": "2027-01-14",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-01-14",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
- },
- {
-  "id": "oa-10331666",
-  "source": "openagenda",
-  "source_id": "10331666",
-  "source_url": "https://openagenda.com/villeurbanne/events/bouquins-calins-1-310552",
-  "titre": "Bouquins câlins (1)",
-  "date": "2027-01-16",
-  "debut": "2027-01-16",
-  "fin": "2027-01-16",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-01-16",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
- },
- {
-  "id": "oa-61548184",
-  "source": "openagenda",
-  "source_id": "61548184",
-  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/bouquins-calins-3341434",
-  "titre": "Bouquins câlins",
-  "date": "2027-01-16",
-  "debut": "2027-01-16",
-  "fin": "2027-01-16",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-01-16",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Le Rize",
-   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759928,
-   "lng": 4.883507
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-11-19T18:30:04.000Z"
- },
- {
-  "id": "oa-52638575",
-  "source": "openagenda",
-  "source_id": "52638575",
-  "source_url": "https://openagenda.com/villeurbanne/events/fablab-decouvrir-la-decoupeuse-laser-8794500",
-  "titre": "Fablab : découvrir la découpeuse laser",
-  "date": "2027-01-16",
-  "debut": "2027-01-16",
-  "fin": "2027-01-16",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-01-16",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Laboratoire Ouvert Villeurbannais",
-   "adresse": "21, place des Maisons Neuves VILLEURBANNE",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.756316,
-   "lng": 4.877754
-  },
-  "age_min": 10,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-10-26T09:38:21.000Z"
- },
- {
-  "id": "oa-52638575",
-  "source": "openagenda",
-  "source_id": "52638575",
-  "source_url": "https://openagenda.com/villeurbanne-mediatheques/events/fablab-decouvrir-la-decoupeuse-laser-8794500",
-  "titre": "Fablab : découvrir la découpeuse laser",
-  "date": "2027-01-16",
-  "debut": "2027-01-16",
-  "fin": "2027-01-16",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-01-16",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Laboratoire Ouvert Villeurbannais",
-   "adresse": "21, place des Maisons Neuves VILLEURBANNE",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.756316,
-   "lng": 4.877754
-  },
-  "age_min": 10,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Villeurbanne Médiathèques",
-  "maj_le": "2026-10-26T09:38:21.000Z"
- },
- {
-  "id": "oa-1198076",
-  "source": "openagenda",
-  "source_id": "1198076",
-  "source_url": "https://openagenda.com/villeurbanne/events/bouquins-calins-2-4398260",
-  "titre": "Bouquins câlins (2)",
-  "date": "2027-01-16",
-  "debut": "2027-01-16",
-  "fin": "2027-01-16",
-  "heure": "11:15",
-  "occurrences": [
-   {
-    "date": "2027-01-16",
-    "heure": "11:15"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
- },
- {
-  "id": "oa-4538914",
-  "source": "openagenda",
-  "source_id": "4538914",
-  "source_url": "https://openagenda.com/villeurbanne/events/jeux-video-en-famille-5399776",
-  "titre": "Jeux vidéo en famille",
-  "date": "2027-01-16",
-  "debut": "2027-01-16",
-  "fin": "2027-01-16",
-  "heure": "14:00",
-  "occurrences": [
-   {
-    "date": "2027-01-16",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-02-20",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-03-13",
-    "heure": "14:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 8,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-19T14:15:02.000Z"
- },
- {
-  "id": "oa-33249793",
-  "source": "openagenda",
-  "source_id": "33249793",
-  "source_url": "https://openagenda.com/villeurbanne/events/bouquins-calins-nuits-de-la-lecture",
-  "titre": "Bouquins câlins [Nuits de la lecture]",
-  "date": "2027-01-20",
-  "debut": "2027-01-20",
-  "fin": "2027-01-20",
-  "heure": "09:30",
-  "occurrences": [
-   {
-    "date": "2027-01-20",
-    "heure": "09:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-01T11:15:09.000Z"
- },
- {
-  "id": "oa-76271636",
-  "source": "openagenda",
-  "source_id": "76271636",
-  "source_url": "https://openagenda.com/villeurbanne/events/decouverte-de-la-vannerie-nuits-de-la-lecture",
-  "titre": "Découverte de la vannerie [Nuits de la lecture]",
-  "date": "2027-01-20",
-  "debut": "2027-01-20",
-  "fin": "2027-01-20",
-  "heure": "14:30",
-  "occurrences": [
-   {
-    "date": "2027-01-20",
-    "heure": "14:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
+   "nom": "Célestins, Théâtre de Lyon",
+   "adresse": "4 rue Charles Dullin",
+   "cp": "69002",
+   "commune": "Lyon 2e",
+   "lat": 45.7604,
+   "lng": 4.8318,
+   "site": "https://www.theatredescelestins.com/"
   },
   "age_min": 8,
   "age_max": 12,
-  "prix": "",
-  "categorie": "",
+  "prix": "Tarif famille : enfant jusqu'à 16 ans 8–14 € · adulte 13–30 €",
+  "categorie": "Spectacle",
   "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-23T18:15:07.000Z"
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Un film d'animation fabriqué en direct sur scène. Horaires non indiqués sur lyon.fr. Coordonnées approximatives.",
+  "lien_evenement": "https://www.theatredescelestins.com/"
  },
  {
-  "id": "oa-87461040",
-  "source": "openagenda",
-  "source_id": "87461040",
-  "source_url": "https://openagenda.com/villeurbanne/events/chouette-des-histoires-nuit-de-la-lecture",
-  "titre": "Chouette, des histoires ! [Nuit de la lecture]",
-  "date": "2027-01-20",
-  "debut": "2027-01-20",
-  "fin": "2027-01-20",
-  "heure": "16:00",
-  "occurrences": [
-   {
-    "date": "2027-01-20",
-    "heure": "16:00"
-   }
-  ],
+  "id": "cur-caillou-patachon",
+  "source": "curation",
+  "source_id": "cur-caillou-patachon",
+  "source_url": "https://69.agendaculturel.fr/jeune-public/lyon/le-noel-de-patachon.html",
+  "titre": "Le Noël de Patachon (Théâtre Sous le caillou)",
+  "date": "2026-12-23",
+  "debut": "2026-12-19",
+  "fin": "2026-12-23",
+  "heure": "",
+  "horaires": "Du 19 au 23 déc.",
+  "occurrences": [],
   "lieu": {
-   "nom": "Médiathèque du Tonkin",
-   "adresse": "2 bis promenade du lys orangé, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
+   "nom": "Théâtre Sous le caillou",
+   "adresse": "",
+   "cp": "",
+   "commune": "Lyon",
+   "lat": null,
+   "lng": null,
+   "site": ""
+  },
+  "age_min": 2,
+  "age_max": 6,
+  "prix": "Dès 6,95 €",
+  "categorie": "Spectacle",
+  "statut": "publie",
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Aventures d'un chaton. ADRESSE, HORAIRES ET COORDONNÉES À COMPLÉTER. Âge indicatif.",
+  "lien_evenement": "https://69.agendaculturel.fr/jeune-public/lyon/le-noel-de-patachon.html"
+ },
+ {
+  "id": "cur-guignol-bebe",
+  "source": "curation",
+  "source_id": "cur-guignol-bebe",
+  "source_url": "https://lamaisondeguignol.mapado.com/",
+  "titre": "Mon 1er Guignol – Une aventure de Noël",
+  "date": "2026-12-30",
+  "debut": "2026-12-19",
+  "fin": "2027-01-02",
+  "heure": "",
+  "horaires": "Du mercredi au dimanche jusqu'au 2 janv. (pas le 1er janv.)",
+  "occurrences": [],
+  "lieu": {
+   "nom": "Théâtre La Maison de Guignol",
+   "adresse": "2 montée du Gourguillon",
+   "cp": "69005",
+   "commune": "Lyon 5e",
+   "lat": 45.7604,
+   "lng": 4.8265,
+   "site": "https://www.lamaisondeguignol.fr/"
+  },
+  "age_min": 1,
+  "age_max": 3,
+  "prix": "Dès 11,90 €",
+  "categorie": "Spectacle",
+  "statut": "publie",
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Horaires exacts à vérifier sur la billetterie",
+  "lien_evenement": "https://lamaisondeguignol.mapado.com/"
+ },
+ {
+  "id": "cur-guignol-lutins",
+  "source": "curation",
+  "source_id": "cur-guignol-lutins",
+  "source_url": "https://lamaisondeguignol.mapado.com/",
+  "titre": "Le Noël de Guignol et les lutins farceurs",
+  "date": "2026-12-30",
+  "debut": "2026-12-19",
+  "fin": "2027-01-02",
+  "heure": "",
+  "horaires": "Vacances : 10h30, 14h30, 16h · fermé le 1er janv.",
+  "occurrences": [],
+  "lieu": {
+   "nom": "Théâtre La Maison de Guignol",
+   "adresse": "2 montée du Gourguillon",
+   "cp": "69005",
+   "commune": "Lyon 5e",
+   "lat": 45.7604,
+   "lng": 4.8265,
+   "site": "https://www.lamaisondeguignol.fr/"
   },
   "age_min": 3,
-  "age_max": 6,
-  "prix": "",
-  "categorie": "",
+  "age_max": 8,
+  "prix": "13 € · 11 € enfant (18 mois–12 ans)",
+  "categorie": "Spectacle",
   "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T15:15:13.000Z"
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Horaires de la page « vacances » du théâtre, année non précisée",
+  "lien_evenement": "https://lamaisondeguignol.mapado.com/"
  },
  {
-  "id": "oa-2045291",
-  "source": "openagenda",
-  "source_id": "2045291",
-  "source_url": "https://openagenda.com/villeurbanne/events/sweet-books-1-5914536",
-  "titre": "Sweet Books (1)",
-  "date": "2027-01-21",
-  "debut": "2027-01-21",
-  "fin": "2027-01-21",
-  "heure": "09:45",
-  "occurrences": [
-   {
-    "date": "2027-01-21",
-    "heure": "09:45"
-   }
-  ],
+  "id": "cur-completement-fondus",
+  "source": "curation",
+  "source_id": "cur-completement-fondus",
+  "source_url": "https://tgl-billetterie.mapado.com/event/773223-completement-fondus",
+  "titre": "Complètement fondus !",
+  "date": "2026-12-30",
+  "debut": "2026-12-19",
+  "fin": "2027-01-02",
+  "heure": "",
+  "horaires": "Mer. 30 déc. 10h30 et 15h30 · sam. 2 janv. 15h30",
+  "occurrences": [],
   "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
+   "nom": "Théâtre Le Guignol de Lyon",
+   "adresse": "2 rue Louis Carrand",
+   "cp": "69005",
+   "commune": "Lyon 5e",
+   "lat": 45.7663,
+   "lng": 4.8271,
+   "site": "https://www.theatreleguignoldelyon.fr/"
   },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
+  "age_min": 3,
+  "age_max": 8,
+  "prix": "13 €",
+  "categorie": "Spectacle",
   "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Vérifié (lyon.fr)",
+  "lien_evenement": "https://tgl-billetterie.mapado.com/event/773223-completement-fondus"
  },
  {
-  "id": "oa-88446201",
-  "source": "openagenda",
-  "source_id": "88446201",
-  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/sweet-books-7199307",
-  "titre": "sweet books",
-  "date": "2027-01-21",
-  "debut": "2027-01-21",
-  "fin": "2027-01-21",
-  "heure": "09:45",
-  "occurrences": [
-   {
-    "date": "2027-01-21",
-    "heure": "09:45"
-   }
-  ],
+  "id": "cur-au-lit-noel",
+  "source": "curation",
+  "source_id": "cur-au-lit-noel",
+  "source_url": "https://www.comedieodeon.com/",
+  "titre": "Au lit ! Demain c'est Noël !",
+  "date": "2026-12-30",
+  "debut": "2026-12-21",
+  "fin": "2027-01-02",
+  "heure": "",
+  "horaires": "Mer. 30 déc. et sam. 2 janv. à 15h (50 min)",
+  "occurrences": [],
   "lieu": {
-   "nom": "Le Rize",
-   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759928,
-   "lng": 4.883507
+   "nom": "Théâtre Comédie Odéon",
+   "adresse": "6 rue Grôlée",
+   "cp": "69002",
+   "commune": "Lyon 2e",
+   "lat": 45.7612,
+   "lng": 4.8366,
+   "site": "https://www.comedieodeon.com/"
   },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
+  "age_min": 3,
+  "age_max": 8,
+  "prix": "10 € enfant · 14 € adulte",
+  "categorie": "Spectacle",
   "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-12-02T18:30:12.000Z"
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Vérifié (Office de tourisme)",
+  "lien_evenement": "https://www.comedieodeon.com/"
  },
  {
-  "id": "oa-4464535",
-  "source": "openagenda",
-  "source_id": "4464535",
-  "source_url": "https://openagenda.com/villeurbanne/events/sweet-books-2-1459524",
-  "titre": "Sweet Books (2)",
-  "date": "2027-01-21",
-  "debut": "2027-01-21",
-  "fin": "2027-01-21",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-01-21",
-    "heure": "10:30"
-   }
-  ],
+  "id": "cur-planet-altair",
+  "source": "curation",
+  "source_id": "cur-planet-altair",
+  "source_url": "https://billetterie.planetariumvv.com/",
+  "titre": "Vacances sur Altaïr — séance planétarium",
+  "date": "2026-12-30",
+  "debut": "2026-12-30",
+  "fin": "2026-12-30",
+  "heure": "",
+  "horaires": "Mer. 30 déc. à 15h30",
+  "occurrences": [],
   "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
- },
- {
-  "id": "oa-83759251",
-  "source": "openagenda",
-  "source_id": "83759251",
-  "source_url": "https://openagenda.com/villeurbanne/events/spectacle-mobile-homes-au-tnp",
-  "titre": "Spectacle « Mobile Homes » au TNP",
-  "date": "2027-01-21",
-  "debut": "2027-01-21",
-  "fin": "2027-01-21",
-  "heure": "19:30",
-  "occurrences": [
-   {
-    "date": "2027-01-21",
-    "heure": "19:30"
-   },
-   {
-    "date": "2027-01-22",
-    "heure": "19:30"
-   },
-   {
-    "date": "2027-01-23",
-    "heure": "17:00"
-   },
-   {
-    "date": "2027-01-24",
-    "heure": "15:30"
-   },
-   {
-    "date": "2027-01-27",
-    "heure": "15:30"
-   },
-   {
-    "date": "2027-01-28",
-    "heure": "19:30"
-   },
-   {
-    "date": "2027-01-29",
-    "heure": "19:30"
-   },
-   {
-    "date": "2027-01-30",
-    "heure": "17:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Théâtre National Populaire (TNP) - Petit théâtre",
-   "adresse": "162 rue Louis Becker Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.765273,
-   "lng": 4.879855
-  },
-  "age_min": 8,
-  "age_max": 99,
-  "prix": "Payant",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-09-01T08:54:33.000Z"
- },
- {
-  "id": "oa-9196083",
-  "source": "openagenda",
-  "source_id": "9196083",
-  "source_url": "https://openagenda.com/villeurbanne/events/rendez-vous-contes-nuits-de-la-lecture-6911266",
-  "titre": "Rendez-vous contes ! [nuits de la lecture]",
-  "date": "2027-01-23",
-  "debut": "2027-01-23",
-  "fin": "2027-01-23",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-01-23",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 4,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-21T14:15:14.000Z"
- },
- {
-  "id": "oa-45962644",
-  "source": "openagenda",
-  "source_id": "45962644",
-  "source_url": "https://openagenda.com/villeurbanne/events/a-la-decouverte-du-theatre-dobjet-nuits-de-la-lecture",
-  "titre": "À la découverte du théâtre d’objet [Nuits de la lecture]",
-  "date": "2027-01-23",
-  "debut": "2027-01-23",
-  "fin": "2027-01-23",
-  "heure": "14:30",
-  "occurrences": [
-   {
-    "date": "2027-01-23",
-    "heure": "14:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 5,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-30T08:15:08.000Z"
- },
- {
-  "id": "oa-95234873",
-  "source": "openagenda",
-  "source_id": "95234873",
-  "source_url": "https://openagenda.com/villeurbanne/events/atelier-musical-la-fausse-note-3614449",
-  "titre": "La fausse note : atelier musical",
-  "date": "2027-01-23",
-  "debut": "2027-01-23",
-  "fin": "2027-01-23",
-  "heure": "15:00",
-  "occurrences": [
-   {
-    "date": "2027-01-23",
-    "heure": "15:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
+   "nom": "Le Planétarium",
+   "adresse": "Place de la Nation",
+   "cp": "69120",
+   "commune": "Vaulx-en-Velin",
+   "lat": 45.7787,
+   "lng": 4.9214,
+   "site": "https://www.planetariumvv.com/"
   },
   "age_min": 4,
   "age_max": 7,
-  "prix": "",
-  "categorie": "",
+  "prix": "Voir la billetterie",
+  "categorie": "Sciences",
   "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Vérifié (programme du Planétarium)",
+  "lien_evenement": "https://billetterie.planetariumvv.com/"
  },
  {
-  "id": "oa-20556178",
-  "source": "openagenda",
-  "source_id": "20556178",
-  "source_url": "https://openagenda.com/villeurbanne/events/dans-le-retro-nuits-de-la-lecture",
-  "titre": "Dans le rétro [Nuits de la Lecture]",
-  "date": "2027-01-23",
-  "debut": "2027-01-23",
-  "fin": "2027-01-23",
-  "heure": "16:00",
-  "occurrences": [
-   {
-    "date": "2027-01-23",
-    "heure": "16:00"
-   }
-  ],
+  "id": "cur-planet-terre-lune",
+  "source": "curation",
+  "source_id": "cur-planet-terre-lune",
+  "source_url": "https://billetterie.planetariumvv.com/",
+  "titre": "Terre, Lune, Soleil — séance planétarium",
+  "date": "2026-12-30",
+  "debut": "2026-12-30",
+  "fin": "2026-12-30",
+  "heure": "",
+  "horaires": "Mer. 30 déc. à 11h",
+  "occurrences": [],
   "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
+   "nom": "Le Planétarium",
+   "adresse": "Place de la Nation",
+   "cp": "69120",
+   "commune": "Vaulx-en-Velin",
+   "lat": 45.7787,
+   "lng": 4.9214,
+   "site": "https://www.planetariumvv.com/"
   },
-  "age_min": 8,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
+  "age_min": 7,
+  "age_max": 12,
+  "prix": "Voir la billetterie",
+  "categorie": "Sciences",
   "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-19T14:15:02.000Z"
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Vérifié (programme du Planétarium)",
+  "lien_evenement": "https://billetterie.planetariumvv.com/"
  },
  {
-  "id": "oa-33474153",
-  "source": "openagenda",
-  "source_id": "33474153",
-  "source_url": "https://openagenda.com/villeurbanne/events/recre-retro-nuits-de-la-lecture",
-  "titre": "Récré rétro [Nuits de la lecture]",
-  "date": "2027-01-23",
-  "debut": "2027-01-23",
-  "fin": "2027-01-23",
-  "heure": "16:00",
-  "occurrences": [
-   {
-    "date": "2027-01-23",
-    "heure": "16:00"
-   }
-  ],
+  "id": "cur-planet-poussieres",
+  "source": "curation",
+  "source_id": "cur-planet-poussieres",
+  "source_url": "https://billetterie.planetariumvv.com/",
+  "titre": "Poussières d'étoiles — séance planétarium",
+  "date": "2026-12-30",
+  "debut": "2026-12-30",
+  "fin": "2026-12-30",
+  "heure": "",
+  "horaires": "Mer. 30 déc. à 17h",
+  "occurrences": [],
   "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-30T08:15:10.000Z"
- },
- {
-  "id": "oa-62231384",
-  "source": "openagenda",
-  "source_id": "62231384",
-  "source_url": "https://openagenda.com/villeurbanne/events/toi-meme-jeanne-moynot-nuits-de-la-lecture",
-  "titre": "Toi-même ! Jeanne Moynot [Nuits de la lecture]",
-  "date": "2027-01-23",
-  "debut": "2027-01-23",
-  "fin": "2027-01-23",
-  "heure": "16:00",
-  "occurrences": [
-   {
-    "date": "2027-01-23",
-    "heure": "16:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 6,
-  "age_max": 8,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-11T16:15:04.000Z"
- },
- {
-  "id": "oa-11520943",
-  "source": "openagenda",
-  "source_id": "11520943",
-  "source_url": "https://openagenda.com/villeurbanne/events/matilda-de-danny-devito-1996nuits-de-la-lecture",
-  "titre": "Matilda, un film de Danny DeVito (1996) [Nuits de la lecture]",
-  "date": "2027-01-23",
-  "debut": "2027-01-23",
-  "fin": "2027-01-23",
-  "heure": "20:30",
-  "occurrences": [
-   {
-    "date": "2027-01-23",
-    "heure": "20:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 6,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-19T14:15:02.000Z"
- },
- {
-  "id": "oa-21157370",
-  "source": "openagenda",
-  "source_id": "21157370",
-  "source_url": "https://openagenda.com/villeurbanne/events/sweet-books-1-9383571",
-  "titre": "Sweet Books (1)",
-  "date": "2027-01-28",
-  "debut": "2027-01-28",
-  "fin": "2027-01-28",
-  "heure": "09:45",
-  "occurrences": [
-   {
-    "date": "2027-01-28",
-    "heure": "09:45"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
- },
- {
-  "id": "oa-70600930",
-  "source": "openagenda",
-  "source_id": "70600930",
-  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/sweet-books-9524229",
-  "titre": "sweet books",
-  "date": "2027-01-28",
-  "debut": "2027-01-28",
-  "fin": "2027-01-28",
-  "heure": "09:45",
-  "occurrences": [
-   {
-    "date": "2027-01-28",
-    "heure": "09:45"
-   }
-  ],
-  "lieu": {
-   "nom": "Le Rize",
-   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759928,
-   "lng": 4.883507
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-10-26T09:33:29.000Z"
- },
- {
-  "id": "oa-6892835",
-  "source": "openagenda",
-  "source_id": "6892835",
-  "source_url": "https://openagenda.com/villeurbanne/events/sweet-books-2-4958470",
-  "titre": "Sweet Books (2)",
-  "date": "2027-01-28",
-  "debut": "2027-01-28",
-  "fin": "2027-01-28",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-01-28",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
- },
- {
-  "id": "oa-52370031",
-  "source": "openagenda",
-  "source_id": "52370031",
-  "source_url": "https://openagenda.com/villeurbanne/events/on-joue-6250930",
-  "titre": "On joue ?",
-  "date": "2027-01-30",
-  "debut": "2027-01-30",
-  "fin": "2027-01-30",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-01-30",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 6,
-  "age_max": 10,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
- },
- {
-  "id": "oa-25536292",
-  "source": "openagenda",
-  "source_id": "25536292",
-  "source_url": "https://openagenda.com/villeurbanne/events/comedie-musicale-burlesque-laffaire-buckingham",
-  "titre": "[comédie musicale burlesque] L’AFFAIRE BUCKINGHAM",
-  "date": "2027-02-02",
-  "debut": "2027-02-02",
-  "fin": "2027-02-02",
-  "heure": "19:19",
-  "occurrences": [
-   {
-    "date": "2027-02-02",
-    "heure": "19:19"
-   }
-  ],
-  "lieu": {
-   "nom": "Théâtre Astrée - Université Lyon 1",
-   "adresse": "6 avenue Gaston Berger, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.783357,
-   "lng": 4.870438
-  },
-  "age_min": 8,
-  "age_max": 99,
-  "prix": "Gratuit",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-08T08:30:41.000Z"
- },
- {
-  "id": "oa-300276",
-  "source": "openagenda",
-  "source_id": "300276",
-  "source_url": "https://openagenda.com/villeurbanne/events/on-joue-seance-speciale-avec-jeux-adaptes",
-  "titre": "On joue ? [séance spéciale avec jeux adaptés]",
-  "date": "2027-02-03",
-  "debut": "2027-02-03",
-  "fin": "2027-02-03",
-  "heure": "14:30",
-  "occurrences": [
-   {
-    "date": "2027-02-03",
-    "heure": "14:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 4,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-21T14:15:12.000Z"
- },
- {
-  "id": "oa-52510658",
-  "source": "openagenda",
-  "source_id": "52510658",
-  "source_url": "https://openagenda.com/villeurbanne/events/sweet-books-1-2303949",
-  "titre": "Sweet Books (1)",
-  "date": "2027-02-04",
-  "debut": "2027-02-04",
-  "fin": "2027-02-04",
-  "heure": "09:45",
-  "occurrences": [
-   {
-    "date": "2027-02-04",
-    "heure": "09:45"
-   },
-   {
-    "date": "2027-02-11",
-    "heure": "09:45"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
- },
- {
-  "id": "oa-26455083",
-  "source": "openagenda",
-  "source_id": "26455083",
-  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/sweet-books-981995",
-  "titre": "sweet books",
-  "date": "2027-02-04",
-  "debut": "2027-02-04",
-  "fin": "2027-02-04",
-  "heure": "09:45",
-  "occurrences": [
-   {
-    "date": "2027-02-04",
-    "heure": "09:45"
-   }
-  ],
-  "lieu": {
-   "nom": "Le Rize",
-   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759928,
-   "lng": 4.883507
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-12-02T18:30:17.000Z"
- },
- {
-  "id": "oa-80437983",
-  "source": "openagenda",
-  "source_id": "80437983",
-  "source_url": "https://openagenda.com/villeurbanne/events/sweet-books-2-1923583",
-  "titre": "Sweet Books (2)",
-  "date": "2027-02-04",
-  "debut": "2027-02-04",
-  "fin": "2027-02-04",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-02-04",
-    "heure": "10:30"
-   },
-   {
-    "date": "2027-02-11",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
- },
- {
-  "id": "oa-62283049",
-  "source": "openagenda",
-  "source_id": "62283049",
-  "source_url": "https://openagenda.com/villeurbanne/events/rize-calins-special-langues-du-monde-4107040",
-  "titre": "Bouquins câlins spécial langues du monde",
-  "date": "2027-02-06",
-  "debut": "2027-02-06",
-  "fin": "2027-02-06",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-02-06",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:09.000Z"
- },
- {
-  "id": "oa-70018990",
-  "source": "openagenda",
-  "source_id": "70018990",
-  "source_url": "https://openagenda.com/villeurbanne/events/bouquins-calins-7995261",
-  "titre": "Bouquins câlins",
-  "date": "2027-02-06",
-  "debut": "2027-02-06",
-  "fin": "2027-02-06",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-02-06",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-24T12:15:03.000Z"
- },
- {
-  "id": "oa-22251611",
-  "source": "openagenda",
-  "source_id": "22251611",
-  "source_url": "https://openagenda.com/villeurbanne/events/rize-calins-2-special-langues-du-monde-958075",
-  "titre": "Bouquins câlins (2) spécial langues du monde",
-  "date": "2027-02-06",
-  "debut": "2027-02-06",
-  "fin": "2027-02-06",
-  "heure": "11:15",
-  "occurrences": [
-   {
-    "date": "2027-02-06",
-    "heure": "11:15"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:11.000Z"
- },
- {
-  "id": "oa-49120946",
-  "source": "openagenda",
-  "source_id": "49120946",
-  "source_url": "https://openagenda.com/villeurbanne/events/musique-humour-tout-le-bonheur-du-mondeou-presque",
-  "titre": "[Musique, Humour] TOUT LE BONHEUR DU MONDE…OU PRESQUE !",
-  "date": "2027-02-09",
-  "debut": "2027-02-09",
-  "fin": "2027-02-09",
-  "heure": "19:19",
-  "occurrences": [
-   {
-    "date": "2027-02-09",
-    "heure": "19:19"
-   }
-  ],
-  "lieu": {
-   "nom": "Théâtre Astrée - Université Lyon 1",
-   "adresse": "6 avenue Gaston Berger, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.783357,
-   "lng": 4.870438
-  },
-  "age_min": 8,
-  "age_max": 99,
-  "prix": "Gratuit",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-08T07:30:29.000Z"
- },
- {
-  "id": "oa-64867344",
-  "source": "openagenda",
-  "source_id": "64867344",
-  "source_url": "https://openagenda.com/villeurbanne/events/bouquins-calins-5671497",
-  "titre": "Bouquins câlins",
-  "date": "2027-02-10",
-  "debut": "2027-02-10",
-  "fin": "2027-02-10",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-02-10",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Tonkin",
-   "adresse": "2 bis promenade du lys orangé, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T14:15:06.000Z"
- },
- {
-  "id": "oa-29539616",
-  "source": "openagenda",
-  "source_id": "29539616",
-  "source_url": "https://openagenda.com/villeurbanne/events/concert-les-bons-contes-font-les-bons-emi",
-  "titre": "Les bons contes font les bons EMI : concert",
-  "date": "2027-02-10",
-  "debut": "2027-02-10",
-  "fin": "2027-02-10",
-  "heure": "16:00",
-  "occurrences": [
-   {
-    "date": "2027-02-10",
-    "heure": "16:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 6,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-19T14:15:02.000Z"
- },
- {
-  "id": "oa-41737936",
-  "source": "openagenda",
-  "source_id": "41737936",
-  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/sweet-books-956363",
-  "titre": "sweet books",
-  "date": "2027-02-11",
-  "debut": "2027-02-11",
-  "fin": "2027-02-11",
-  "heure": "09:45",
-  "occurrences": [
-   {
-    "date": "2027-02-11",
-    "heure": "09:45"
-   }
-  ],
-  "lieu": {
-   "nom": "Le Rize",
-   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759928,
-   "lng": 4.883507
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-12-02T18:30:22.000Z"
- },
- {
-  "id": "oa-51120306",
-  "source": "openagenda",
-  "source_id": "51120306",
-  "source_url": "https://openagenda.com/villeurbanne/events/berenice-nouvel-les-objets-de-mes-desirs-fete-du-livre-jeunesse-6116183",
-  "titre": "Bérénice Nouvel. Les objets de mes désirs [Fête du livre jeunesse]",
-  "date": "2027-02-11",
-  "debut": "2027-02-11",
-  "fin": "2027-02-11",
-  "heure": "18:30",
-  "occurrences": [
-   {
-    "date": "2027-02-11",
-    "heure": "18:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-19T14:15:02.000Z"
- },
- {
-  "id": "oa-1132179",
-  "source": "openagenda",
-  "source_id": "1132179",
-  "source_url": "https://openagenda.com/villeurbanne/events/berenice-nouvel-les-objets-de-mes-desirs-fete-du-livre-jeunesse",
-  "titre": "Bérénice Nouvel. Les objets de mes désirs [Fête du livre jeunesse]",
-  "date": "2027-02-12",
-  "debut": "2027-02-12",
-  "fin": "2027-02-12",
-  "heure": "14:00",
-  "occurrences": [
-   {
-    "date": "2027-02-12",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-02-13",
-    "heure": "10:00"
-   },
-   {
-    "date": "2027-02-15",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-02-16",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-17",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-18",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-19",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-20",
-    "heure": "10:00"
-   },
-   {
-    "date": "2027-02-22",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-02-23",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-24",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-25",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-26",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-02-27",
-    "heure": "10:00"
-   },
-   {
-    "date": "2027-03-01",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-03-02",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-03-03",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-03-04",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-03-05",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-03-06",
-    "heure": "10:00"
-   },
-   {
-    "date": "2027-03-08",
-    "heure": "14:00"
-   },
-   {
-    "date": "2027-03-09",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-03-10",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-03-11",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-03-12",
-    "heure": "11:00"
-   },
-   {
-    "date": "2027-03-13",
-    "heure": "10:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-19T14:15:02.000Z"
- },
- {
-  "id": "oa-17862331",
-  "source": "openagenda",
-  "source_id": "17862331",
-  "source_url": "https://openagenda.com/villeurbanne/events/musicalins-1-700381",
-  "titre": "Musicâlins (1)",
-  "date": "2027-02-13",
-  "debut": "2027-02-13",
-  "fin": "2027-02-13",
-  "heure": "10:15",
-  "occurrences": [
-   {
-    "date": "2027-02-13",
-    "heure": "10:15"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 0,
-  "age_max": 6,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-21T15:15:11.000Z"
- },
- {
-  "id": "oa-76065895",
-  "source": "openagenda",
-  "source_id": "76065895",
-  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/cinemalin",
-  "titre": "CINÉMALIN",
-  "date": "2027-02-13",
-  "debut": "2027-02-13",
-  "fin": "2027-02-13",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-02-13",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Le Rize",
-   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759928,
-   "lng": 4.883507
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-12-07T18:30:13.000Z"
- },
- {
-  "id": "oa-58581389",
-  "source": "openagenda",
-  "source_id": "58581389",
-  "source_url": "https://openagenda.com/villeurbanne/events/musicalins-2-547",
-  "titre": "Musicâlins (2)",
-  "date": "2027-02-13",
-  "debut": "2027-02-13",
-  "fin": "2027-02-13",
-  "heure": "11:00",
-  "occurrences": [
-   {
-    "date": "2027-02-13",
-    "heure": "11:00"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 0,
-  "age_max": 6,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-21T15:15:13.000Z"
- },
- {
-  "id": "oa-31251567",
-  "source": "openagenda",
-  "source_id": "31251567",
-  "source_url": "https://openagenda.com/villeurbanne/events/respect-en-jeu-atelier-creatif-avec-le-collectif-jeux-demain-copy",
-  "titre": "Respect en jeu : atelier créatif avec le collectif Jeux demain",
-  "date": "2027-02-17",
-  "debut": "2027-02-17",
-  "fin": "2027-02-17",
-  "heure": "14:30",
-  "occurrences": [
-   {
-    "date": "2027-02-17",
-    "heure": "14:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
+   "nom": "Le Planétarium",
+   "adresse": "Place de la Nation",
+   "cp": "69120",
+   "commune": "Vaulx-en-Velin",
+   "lat": 45.7787,
+   "lng": 4.9214,
+   "site": "https://www.planetariumvv.com/"
   },
   "age_min": 8,
   "age_max": 12,
-  "prix": "",
-  "categorie": "",
+  "prix": "Voir la billetterie",
+  "categorie": "Sciences",
   "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-24T13:15:03.000Z"
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Vérifié (programme du Planétarium)",
+  "lien_evenement": "https://billetterie.planetariumvv.com/"
  },
  {
-  "id": "oa-48616801",
-  "source": "openagenda",
-  "source_id": "48616801",
-  "source_url": "https://openagenda.com/villeurbanne/events/musicalins-1-6068082",
-  "titre": "Musicâlins (1)",
-  "date": "2027-02-18",
-  "debut": "2027-02-18",
-  "fin": "2027-02-18",
-  "heure": "09:45",
-  "occurrences": [
-   {
-    "date": "2027-02-18",
-    "heure": "09:45"
-   }
-  ],
+  "id": "cur-animal-culte",
+  "source": "curation",
+  "source_id": "cur-animal-culte",
+  "source_url": "https://museedesconfluences.fr/fr/expositions/expositions-temporaires/animal-culte",
+  "titre": "Animal culte — exposition",
+  "date": "2026-12-30",
+  "debut": "2026-10-16",
+  "fin": "2027-08-15",
+  "heure": "",
+  "horaires": "Mar.–dim. 10h30–18h30 · 1er janv. à vérifier",
+  "occurrences": [],
   "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
+   "nom": "Musée des Confluences",
+   "adresse": "86 quai Perrache",
+   "cp": "69002",
+   "commune": "Lyon 2e",
+   "lat": 45.7326,
+   "lng": 4.818,
+   "site": "https://www.museedesconfluences.fr/"
+  },
+  "age_min": 8,
+  "age_max": 12,
+  "prix": "Gratuit −18 ans · adulte jusqu'à 12 €",
+  "categorie": "Exposition",
+  "statut": "publie",
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Âge conseillé par le musée : dès 8 ans",
+  "lien_evenement": "https://museedesconfluences.fr/fr/expositions/expositions-temporaires/animal-culte"
+ },
+ {
+  "id": "cur-au-mali",
+  "source": "curation",
+  "source_id": "cur-au-mali",
+  "source_url": "https://museedesconfluences.fr/fr/expositions/expositions-temporaires/au-mali",
+  "titre": "Au Mali, quand les animaux dansent — exposition",
+  "date": "2026-12-30",
+  "debut": "2026-04-03",
+  "fin": "2027-02-07",
+  "heure": "",
+  "horaires": "Mar.–dim. 10h30–18h30 · 1er janv. à vérifier",
+  "occurrences": [],
+  "lieu": {
+   "nom": "Musée des Confluences",
+   "adresse": "86 quai Perrache",
+   "cp": "69002",
+   "commune": "Lyon 2e",
+   "lat": 45.7326,
+   "lng": 4.818,
+   "site": "https://www.museedesconfluences.fr/"
+  },
+  "age_min": 6,
+  "age_max": 12,
+  "prix": "Gratuit −18 ans · même billet que le musée",
+  "categorie": "Exposition",
+  "statut": "publie",
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Âge indicatif (dès 6 ans)",
+  "lien_evenement": "https://museedesconfluences.fr/fr/expositions/expositions-temporaires/au-mali"
+ },
+ {
+  "id": "cur-grande-roue",
+  "source": "curation",
+  "source_id": "cur-grande-roue",
+  "source_url": "https://www.grande-roue-lyon.fr/",
+  "titre": "La grande roue de Bellecour",
+  "date": "2026-12-30",
+  "debut": "2026-11-28",
+  "fin": "2027-03-07",
+  "heure": "",
+  "horaires": "Tous les jours dès 11h (jusqu'à 22h, 23h ven.–sam.) · 1er janv. à vérifier",
+  "occurrences": [],
+  "lieu": {
+   "nom": "Place Bellecour",
+   "adresse": "Place Bellecour",
+   "cp": "69002",
+   "commune": "Lyon 2e",
+   "lat": 45.7578,
+   "lng": 4.832,
+   "site": "https://www.grande-roue-lyon.fr/"
   },
   "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
+  "age_max": 12,
+  "prix": "Gratuit −3 ans · 6 € enfant (−1,20 m) · 9 € adulte",
+  "categorie": "Plein air",
   "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Tarifs 2026-27 relevés sur CitizenKid",
+  "lien_evenement": "https://www.grande-roue-lyon.fr/"
  },
  {
-  "id": "oa-8409662",
-  "source": "openagenda",
-  "source_id": "8409662",
-  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/musicalins-5783388",
-  "titre": "Musicâlins",
-  "date": "2027-02-18",
-  "debut": "2027-02-18",
-  "fin": "2027-02-18",
-  "heure": "09:45",
-  "occurrences": [
-   {
-    "date": "2027-02-18",
-    "heure": "09:45"
-   }
-  ],
+  "id": "cur-patinoire-charlemagne",
+  "source": "curation",
+  "source_id": "cur-patinoire-charlemagne",
+  "source_url": "https://www.lyon.fr/lieu/patinoires/patinoire-charlemagne",
+  "titre": "Patiner en famille à Charlemagne",
+  "date": "2026-12-30",
+  "debut": "2026-12-19",
+  "fin": "2027-01-03",
+  "heure": "",
+  "horaires": "Vacances : mer. 10h–12h, 14h–17h30 · sam. 14h–17h30 · dim. 10h30–13h, 14h–17h30 · fermé le 1er janv.",
+  "occurrences": [],
   "lieu": {
-   "nom": "Le Rize",
-   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759928,
-   "lng": 4.883507
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-12-02T18:30:26.000Z"
- },
- {
-  "id": "oa-14150004",
-  "source": "openagenda",
-  "source_id": "14150004",
-  "source_url": "https://openagenda.com/villeurbanne/events/musicalins-2-1204250",
-  "titre": "Musicâlins (2)",
-  "date": "2027-02-18",
-  "debut": "2027-02-18",
-  "fin": "2027-02-18",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-02-18",
-    "heure": "10:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
+   "nom": "Patinoire Charlemagne",
+   "adresse": "100 cours Charlemagne",
+   "cp": "69002",
+   "commune": "Lyon 2e",
+   "lat": 45.7425,
+   "lng": 4.8195,
+   "site": "https://www.lyon.fr/lieu/patinoires/patinoire-charlemagne"
   },
   "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
+  "age_max": 12,
+  "prix": "4 € · 2,70 € réduit · 8 € avec patins · gratuit −4 ans",
+  "categorie": "Sport",
   "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Vérifié (lyon.fr) · patinettes pour les −4 ans",
+  "lien_evenement": "https://www.lyon.fr/lieu/patinoires/patinoire-charlemagne"
  },
  {
-  "id": "oa-64377881",
-  "source": "openagenda",
-  "source_id": "64377881",
-  "source_url": "https://openagenda.com/villeurbanne/events/rize-vacances-622902",
-  "titre": "Rize vacances",
-  "date": "2027-02-19",
-  "debut": "2027-02-19",
-  "fin": "2027-02-19",
-  "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-02-19",
-    "heure": "10:30"
-   },
-   {
-    "date": "2027-02-26",
-    "heure": "10:30"
-   }
-  ],
+  "id": "cur-zoo-tete-dor",
+  "source": "curation",
+  "source_id": "cur-zoo-tete-dor",
+  "source_url": "https://www.lyon.fr/lieu/jardins/parc-zoologique",
+  "titre": "Le zoo du parc de la Tête d'Or",
+  "date": "2026-12-30",
+  "debut": "2026-12-30",
+  "fin": "2027-01-03",
+  "heure": "",
+  "horaires": "Tous les jours · parc ouvert 6h30–20h30",
+  "occurrences": [],
   "lieu": {
-   "nom": "Médiathèque du Rize",
-   "adresse": "23 Rue Valentin Hauy, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759667,
-   "lng": 4.883353
+   "nom": "Parc de la Tête d'Or",
+   "adresse": "Parc de la Tête d'Or (entrée zoo : portail sud)",
+   "cp": "69006",
+   "commune": "Lyon 6e",
+   "lat": 45.7745,
+   "lng": 4.851,
+   "site": "https://www.lyon.fr/lieu/jardins/parc-zoologique"
+  },
+  "age_min": 0,
+  "age_max": 12,
+  "prix": "Gratuit",
+  "categorie": "Plein air",
+  "statut": "publie",
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Horaires du zoo à vérifier (plus courts que le parc)",
+  "lien_evenement": "https://www.lyon.fr/lieu/jardins/parc-zoologique"
+ },
+ {
+  "id": "cur-airt-de-famille",
+  "source": "curation",
+  "source_id": "cur-airt-de-famille",
+  "source_url": "https://airtdefamille.fr/",
+  "titre": "AiRT DE FAMILLE — festival d'art participatif",
+  "date": "2026-12-30",
+  "debut": "2026-09-19",
+  "fin": "2027-01-03",
+  "heure": "",
+  "horaires": "Vacances : lun.–mer. et dim. 10h–18h · jeu. 10h–16h · sam. 10h–20h · fermé le ven. (donc 25 déc. et 1er janv.)",
+  "occurrences": [],
+  "lieu": {
+   "nom": "Toits de Perrache (niveau 4)",
+   "adresse": "Centre d'échanges de Perrache, entrée place Carnot",
+   "cp": "69002",
+   "commune": "Lyon 2e",
+   "lat": 45.7497,
+   "lng": 4.8262,
+   "site": "https://airtdefamille.fr/"
+  },
+  "age_min": 3,
+  "age_max": 12,
+  "prix": "Gratuit −10 ans · adulte 12 € (réduit 9 €)",
+  "categorie": "Exposition",
+  "statut": "publie",
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Horaires différents entre le site officiel et l'Office de tourisme (qui donne mer. 11h–18h, ven. 10h–12h/14h–21h, sam. 10h–20h) : à vérifier. Âge indicatif (aucun âge conseillé). Coordonnées approximatives. Ateliers jeunesse et en famille annoncés, sans détail.",
+  "lien_evenement": "https://billetterie.airtdefamille.fr/event/737811-airt-de-famille-acte-5-exposition"
+ },
+ {
+  "id": "cur-illusion-saison-surprises",
+  "source": "curation",
+  "source_id": "cur-illusion-saison-surprises",
+  "source_url": "https://www.visiterlyon.com/sortir/l-agenda/expositions/musee-de-l-illusion-la-saison-des-surprises",
+  "titre": "La Saison des surprises au Musée de l'Illusion",
+  "date": "2026-12-30",
+  "debut": "2026-12-01",
+  "fin": "2027-01-03",
+  "heure": "",
+  "horaires": "Tous les jours 10h–22h jusqu'au 3 janv.",
+  "occurrences": [],
+  "lieu": {
+   "nom": "Musée de l'Illusion",
+   "adresse": "Grand Hôtel-Dieu, 1 rue Bellecordière",
+   "cp": "69002",
+   "commune": "Lyon 2e",
+   "lat": 45.759,
+   "lng": 4.8365,
+   "site": "https://museedelillusion.fr/"
   },
   "age_min": 4,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
+  "age_max": 12,
+  "prix": "Enfant 4–15 ans 13 € · adulte 19 € · famille (2+2) 49 € · gratuit −4 ans",
+  "categorie": "Exposition",
   "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T16:15:03.000Z"
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Décor de Noël dans le musée (Office de tourisme). Tarifs lyon.fr. Ouverture 25 déc. et 1er janv. à confirmer. Moins de 15 ans accompagnés. Coordonnées approximatives.",
+  "lien_evenement": "https://museedelillusion.fr/"
  },
  {
-  "id": "oa-61110924",
-  "source": "openagenda",
-  "source_id": "61110924",
-  "source_url": "https://openagenda.com/villeurbanne/events/musicalins-4803287",
-  "titre": "Musicâlins",
-  "date": "2027-02-20",
-  "debut": "2027-02-20",
-  "fin": "2027-02-20",
-  "heure": "10:15",
-  "occurrences": [
-   {
-    "date": "2027-02-20",
-    "heure": "10:15"
-   }
-  ],
+  "id": "cur-celestins-antichambre",
+  "source": "curation",
+  "source_id": "cur-celestins-antichambre",
+  "source_url": "https://www.lyon.fr/node/819608",
+  "titre": "Antichambre (Célestins)",
+  "date": "2026-12-30",
+  "debut": "2026-12-29",
+  "fin": "2026-12-31",
+  "heure": "",
+  "horaires": "Du 29 au 31 déc. · 50 min · horaires sur le site des Célestins",
+  "occurrences": [],
   "lieu": {
-   "nom": "Médiathèque du Tonkin",
-   "adresse": "2 bis promenade du lys orangé, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
+   "nom": "Célestins, Théâtre de Lyon",
+   "adresse": "4 rue Charles Dullin",
+   "cp": "69002",
+   "commune": "Lyon 2e",
+   "lat": 45.7604,
+   "lng": 4.8318,
+   "site": "https://www.theatredescelestins.com/"
+  },
+  "age_min": 8,
+  "age_max": 12,
+  "prix": "Tarif famille : enfant jusqu'à 16 ans 8–14 € · adulte 13–30 €",
+  "categorie": "Spectacle",
+  "statut": "publie",
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Horaires non indiqués sur lyon.fr. Coordonnées approximatives.",
+  "lien_evenement": "https://www.theatredescelestins.com/"
+ },
+ {
+  "id": "cur-acte2-bal-des-lutins",
+  "source": "curation",
+  "source_id": "cur-acte2-bal-des-lutins",
+  "source_url": "https://www.anthonyjames.fr/le-bal-des-lutins.html",
+  "titre": "Le Bal des Lutins — magie de Noël (Acte 2 Théâtre)",
+  "date": "2026-12-30",
+  "debut": "2026-12-26",
+  "fin": "2026-12-30",
+  "heure": "10:30",
+  "horaires": "Du sam. 26 au mer. 30 déc. à 10h30 (dim. 27 à 14h30)",
+  "occurrences": [],
+  "lieu": {
+   "nom": "Acte 2 Théâtre",
+   "adresse": "32 bis quai Arloing",
+   "cp": "69009",
+   "commune": "Lyon 9e",
+   "lat": 45.7705,
+   "lng": 4.8125,
+   "site": ""
+  },
+  "age_min": 4,
+  "age_max": 12,
+  "prix": "Voir la billetterie",
+  "categorie": "Spectacle",
+  "statut": "publie",
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Infos du site de l'artiste. Tarifs et site du théâtre à ajouter. Coordonnées approximatives.",
+  "lien_evenement": "https://www.anthonyjames.fr/le-bal-des-lutins.html"
+ },
+ {
+  "id": "cur-acte2-reveries",
+  "source": "curation",
+  "source_id": "cur-acte2-reveries",
+  "source_url": "https://www.visiterlyon.com/decouvrir/lyon-comme-vous-l-aimez/en-famille/spectacles-en-famille/reveries",
+  "titre": "Rêveries — chant, théâtre et danse aérienne (Acte 2 Théâtre)",
+  "date": "2027-01-02",
+  "debut": "2027-01-02",
+  "fin": "2027-01-03",
+  "heure": "",
+  "horaires": "Sam. 2 janv. 14h30 · dim. 3 janv. 15h",
+  "occurrences": [],
+  "lieu": {
+   "nom": "Acte 2 Théâtre",
+   "adresse": "32 quai Arloing",
+   "cp": "69009",
+   "commune": "Lyon 9e",
+   "lat": 45.7705,
+   "lng": 4.8125,
+   "site": ""
+  },
+  "age_min": 4,
+  "age_max": 12,
+  "prix": "De 13 à 14 €",
+  "categorie": "Spectacle",
+  "statut": "publie",
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Âge indicatif (non précisé). Autres dates en mars et avril. Coordonnées approximatives.",
+  "lien_evenement": "https://www.visiterlyon.com/decouvrir/lyon-comme-vous-l-aimez/en-famille/spectacles-en-famille/reveries"
+ },
+ {
+  "id": "cur-alouest-premier-opera",
+  "source": "curation",
+  "source_id": "cur-alouest-premier-opera",
+  "source_url": "https://www.jds.fr/lyon/spectacles/mon-premier-opera-1479920_A",
+  "titre": "Mon Premier Opéra (Théâtre à l'Ouest, Décines)",
+  "date": "2027-01-02",
+  "debut": "2027-01-02",
+  "fin": "2027-01-03",
+  "heure": "11:00",
+  "horaires": "Sam. 2 et dim. 3 janv. à 11h",
+  "occurrences": [],
+  "lieu": {
+   "nom": "Théâtre à l'Ouest",
+   "adresse": "",
+   "cp": "69150",
+   "commune": "Décines-Charpieu",
+   "lat": null,
+   "lng": null,
+   "site": ""
+  },
+  "age_min": 1,
+  "age_max": 5,
+  "prix": "Dès 14 €",
+  "categorie": "Spectacle",
+  "statut": "publie",
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Éveil musical interactif pour les tout-petits. ADRESSE ET COORDONNÉES À COMPLÉTER. Âge indicatif.",
+  "lien_evenement": "https://www.jds.fr/lyon/spectacles/mon-premier-opera-1479920_A"
+ },
+ {
+  "id": "cur-acte2-monsieur-do",
+  "source": "curation",
+  "source_id": "cur-acte2-monsieur-do",
+  "source_url": "https://www.visiterlyon.com/decouvrir/lyon-comme-vous-l-aimez/en-famille/spectacles-en-famille/les-aventures-de-monsieur-do-et-petit-re2",
+  "titre": "Les aventures de monsieur Do et petit Ré (Acte 2 Théâtre)",
+  "date": "2027-01-09",
+  "debut": "2027-01-09",
+  "fin": "2027-01-17",
+  "heure": "",
+  "horaires": "Sam. 9 janv. 10h30 · dim. 10 janv. 11h · sam. 16 et dim. 17 janv. 10h30 (40 min)",
+  "occurrences": [],
+  "lieu": {
+   "nom": "Acte 2 Théâtre",
+   "adresse": "32 quai Arloing",
+   "cp": "69009",
+   "commune": "Lyon 9e",
+   "lat": 45.7705,
+   "lng": 4.8125,
+   "site": ""
+  },
+  "age_min": 2,
+  "age_max": 6,
+  "prix": "Enfant dès 12 € · adulte 13 €",
+  "categorie": "Spectacle",
+  "statut": "publie",
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Spectacle interactif sur la musique. Âge indicatif (non précisé). Coordonnées approximatives.",
+  "lien_evenement": "https://www.visiterlyon.com/decouvrir/lyon-comme-vous-l-aimez/en-famille/spectacles-en-famille/les-aventures-de-monsieur-do-et-petit-re2"
+ },
+ {
+  "id": "cur-ileo-temps",
+  "source": "curation",
+  "source_id": "cur-ileo-temps",
+  "source_url": "https://www.jds.fr/lyon/spectacles/theatre/temps-1597322_A",
+  "titre": "Temps — bain sonore pour les tout-petits (Théâtre L'Île Ô)",
+  "date": "2027-01-09",
+  "debut": "2027-01-09",
+  "fin": "2027-01-10",
+  "heure": "",
+  "horaires": "Sam. 9 et dim. 10 janv. à 9h15, 10h15 et 11h15 (25 min)",
+  "occurrences": [],
+  "lieu": {
+   "nom": "Théâtre L'Île Ô",
+   "adresse": "",
+   "cp": "69007",
+   "commune": "Lyon 7e",
+   "lat": null,
+   "lng": null,
+   "site": ""
   },
   "age_min": 0,
   "age_max": 6,
-  "prix": "",
-  "categorie": "",
+  "prix": "Enfant 9,30 € · adulte 17,50 € · réduit 15,50 €",
+  "categorie": "Spectacle",
   "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T15:15:19.000Z"
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "ADRESSE ET COORDONNÉES À COMPLÉTER. Jusqu'à 6 ans.",
+  "lien_evenement": "https://www.jds.fr/lyon/spectacles/theatre/temps-1597322_A"
  },
  {
-  "id": "oa-8053276",
-  "source": "openagenda",
-  "source_id": "8053276",
-  "source_url": "https://openagenda.com/villeurbanne/events/rendez-vous-contes-5735538",
-  "titre": "Rendez-vous contes !",
-  "date": "2027-02-27",
-  "debut": "2027-02-27",
-  "fin": "2027-02-27",
-  "heure": "16:30",
-  "occurrences": [
-   {
-    "date": "2027-02-27",
-    "heure": "16:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Médiathèque du Tonkin",
-   "adresse": "2 bis promenade du lys orangé, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 4,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-09T15:15:15.000Z"
- },
- {
-  "id": "oa-15350996",
-  "source": "openagenda",
-  "source_id": "15350996",
-  "source_url": "https://openagenda.com/villeurbanne/events/bouquins-calins-6611311",
-  "titre": "Bouquins câlins",
-  "date": "2027-03-03",
-  "debut": "2027-03-03",
-  "fin": "2027-03-03",
-  "heure": "09:30",
-  "occurrences": [
-   {
-    "date": "2027-03-03",
-    "heure": "09:30"
-   },
-   {
-    "date": "2027-03-10",
-    "heure": "09:30"
-   }
-  ],
-  "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
-  },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-20T17:15:11.000Z"
- },
- {
-  "id": "oa-7694568",
-  "source": "openagenda",
-  "source_id": "7694568",
-  "source_url": "https://openagenda.com/le-rize-villeurbanne/events/sweet-books-369923",
-  "titre": "sweet books",
-  "date": "2027-03-04",
-  "debut": "2027-03-04",
-  "fin": "2027-03-04",
-  "heure": "09:45",
-  "occurrences": [
-   {
-    "date": "2027-03-04",
-    "heure": "09:45"
-   }
-  ],
-  "lieu": {
-   "nom": "Le Rize",
-   "adresse": "23 Rue Valentin Hauy, 69100 Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.759928,
-   "lng": 4.883507
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Le Rize - Villeurbanne",
-  "maj_le": "2026-12-02T18:30:30.000Z"
- },
- {
-  "id": "oa-82833319",
-  "source": "openagenda",
-  "source_id": "82833319",
-  "source_url": "https://openagenda.com/villeurbanne/events/danse-contemporaine-neo-classique-jeune-ballet-du-cnsmd",
-  "titre": "[danse contemporaine néo-classique] JEUNE BALLET du CNSMD",
-  "date": "2027-03-09",
-  "debut": "2027-03-09",
-  "fin": "2027-03-09",
-  "heure": "19:19",
-  "occurrences": [
-   {
-    "date": "2027-03-09",
-    "heure": "19:19"
-   }
-  ],
-  "lieu": {
-   "nom": "Théâtre Astrée - Université Lyon 1",
-   "adresse": "6 avenue Gaston Berger, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.783357,
-   "lng": 4.870438
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "Gratuit",
-  "categorie": "",
-  "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-12-08T07:30:11.000Z"
- },
- {
-  "id": "oa-10642867",
-  "source": "openagenda",
-  "source_id": "10642867",
-  "source_url": "https://openagenda.com/villeurbanne/events/bouquins-calins-5218821",
-  "titre": "Bouquins câlins",
-  "date": "2027-03-13",
-  "debut": "2027-03-13",
-  "fin": "2027-03-13",
+  "id": "cur-rikiki-bout-du-bec",
+  "source": "curation",
+  "source_id": "cur-rikiki-bout-du-bec",
+  "source_url": "https://www.visiterlyon.com/decouvrir/lyon-comme-vous-l-aimez/en-famille/spectacles-en-famille/o-bout-du-bec",
+  "titre": "Ô bout du bec (Au Rikiki Café-Théâtre)",
+  "date": "2027-01-09",
+  "debut": "2027-01-09",
+  "fin": "2027-02-13",
   "heure": "10:30",
-  "occurrences": [
-   {
-    "date": "2027-03-13",
-    "heure": "10:30"
-   }
-  ],
+  "horaires": "Les samedis 9, 16, 23, 30 janv., 6 et 13 févr. à 10h30 (35 min)",
+  "occurrences": [],
   "lieu": {
-   "nom": "Maison du livre, de l'image et du son",
-   "adresse": "247 cours émile Zola, Villeurbanne",
-   "commune": "Villeurbanne",
-   "cp": "69100",
-   "lat": 45.768033,
-   "lng": 4.887698
+   "nom": "Au Rikiki Café-Théâtre",
+   "adresse": "11 rue de l'Annonciade",
+   "cp": "69001",
+   "commune": "Lyon 1er",
+   "lat": 45.7705,
+   "lng": 4.8275,
+   "site": "https://www.aurikiki.com/"
   },
-  "age_min": 0,
-  "age_max": 3,
-  "prix": "",
-  "categorie": "",
+  "age_min": 1,
+  "age_max": 5,
+  "prix": "10 €",
+  "categorie": "Spectacle",
   "statut": "publie",
-  "licence": "Licence Ouverte (CGU OpenAgenda)",
-  "attribution": "OpenAgenda / Ville de Villeurbanne",
-  "maj_le": "2026-11-24T12:15:09.000Z"
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Âge indicatif (séance courte du samedi matin). Coordonnées approximatives.",
+  "lien_evenement": "https://www.aurikiki.com/o-bout-du-bec"
+ },
+ {
+  "id": "cur-opera-bazar-circus",
+  "source": "curation",
+  "source_id": "cur-opera-bazar-circus",
+  "source_url": "https://www.opera-lyon.com/en/programme/saison-2026-2027/concert/bazar-circus",
+  "titre": "Bazar Circus — l'orchestre fait son cirque ! (Opéra de Lyon)",
+  "date": "2027-02-10",
+  "debut": "2027-02-06",
+  "fin": "2027-02-12",
+  "heure": "",
+  "horaires": "Du 6 au 12 févr. · 1h10 · au Théâtre Théo Argence (Saint-Priest), au Radiant-Bellevue (Caluire) et au TNG (Lyon 9e) · dates par salle sur le site",
+  "occurrences": [],
+  "lieu": {
+   "nom": "Théâtre Nouvelle Génération (et autres salles)",
+   "adresse": "23 rue de Bourgogne",
+   "cp": "69009",
+   "commune": "Lyon 9e",
+   "lat": 45.7745,
+   "lng": 4.806,
+   "site": "https://www.tng-lyon.fr/"
+  },
+  "age_min": 6,
+  "age_max": 12,
+  "prix": "De 10 à 25 €",
+  "categorie": "Spectacle",
+  "statut": "publie",
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Concert en famille : l'Orchestre de l'Opéra, un récitant et du dessin en direct. Trois salles : séances publiques et adresses à confirmer (adresse du TNG non vérifiée).",
+  "lien_evenement": "https://www.opera-lyon.com/en/programme/saison-2026-2027/concert/bazar-circus"
+ },
+ {
+  "id": "cur-opera-olympe",
+  "source": "curation",
+  "source_id": "cur-opera-olympe",
+  "source_url": "https://www.opera-lyon.com/en/programme/saison-2026-2027/opera/olympe-the-rebel",
+  "titre": "Olympe la rebelle — opéra jeune public (Opéra de Lyon)",
+  "date": "2027-05-26",
+  "debut": "2027-05-22",
+  "fin": "2027-05-28",
+  "heure": "",
+  "horaires": "Du 22 au 28 mai · 1h10 sans entracte · horaires sur le site",
+  "occurrences": [],
+  "lieu": {
+   "nom": "Théâtre Nouvelle Génération",
+   "adresse": "23 rue de Bourgogne",
+   "cp": "69009",
+   "commune": "Lyon 9e",
+   "lat": 45.7745,
+   "lng": 4.806,
+   "site": "https://www.tng-lyon.fr/"
+  },
+  "age_min": 8,
+  "age_max": 12,
+  "prix": "De 13 à 25 €",
+  "categorie": "Spectacle",
+  "statut": "publie",
+  "licence": "",
+  "attribution": "",
+  "maj_le": "2026-12-13",
+  "a_verifier_note": "Opéra avec la Maîtrise de l'Opéra sur Olympe de Gouges. Adresse du TNG non vérifiée ; séances publiques à confirmer.",
+  "lien_evenement": "https://www.opera-lyon.com/en/programme/saison-2026-2027/opera/olympe-the-rebel"
  }
 ]
