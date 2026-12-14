@@ -32,7 +32,10 @@ button{font:inherit;color:inherit}
 .hero div{flex:1 1 280px}
 .hero h1{font-size:clamp(26px,5.5vw,44px);color:#fff}
 .hero p{margin:4px 0 0;color:#e6e6e0;font-size:15px}
-.meteo{display:flex;flex-wrap:wrap;gap:8px}
+/* 14 déc. : météo remontée dans la ligne du logo */
+.meteo{display:flex;flex-wrap:nowrap;gap:6px;flex:none;margin-left:12px}
+.meteo:empty{display:none}
+@media(max-width:700px){.brand span{display:none}.meteo{margin-left:auto}.meteo .mb{font-size:15px;padding:3px 8px 3px 4px}.meteo .mb svg{width:24px;height:24px}}
 .mb{display:inline-flex;align-items:center;gap:6px;border:1px solid #444;border-radius:12px;padding:4px 10px 4px 6px;font:700 17px/1 Fredoka,sans-serif;color:#fff}
 .mb svg{width:28px;height:28px;flex:none}
 .mb small{font:400 13px "Atkinson Hyperlegible",sans-serif;color:#bbb}
@@ -42,10 +45,10 @@ button{font:inherit;color:inherit}
   <div class="brand">
     <svg width="28" height="34" viewBox="0 0 30 36" aria-hidden="true"><path d="M15 35C15 35 2 21 2 13a13 13 0 0 1 26 0c0 8-13 22-13 22z" fill="#FFD400"/><path d="M9 17v-5l3-2 3-4 3 4 3 2v5z" fill="#111"/><rect x="14" y="3" width="2" height="4" fill="#111"/></svg>
     <b>Sortir les gones</b><span>Lyon et alentours</span>
+    <section class="meteo" id="meteo" aria-label="Météo à Lyon"></section>
   </div>
   <div class="hero">
     <div><h1 id="h1">L'agenda des vacances de Noël</h1><p id="hp">5 à 7 idées par âge et par jour. On a trié pour vous.</p></div>
-    <section class="meteo" id="meteo" aria-label="Météo à Lyon"></section>
   </div>
 </div></header>
 
@@ -226,14 +229,14 @@ const WEEKS=[
     sem:{day:'En semaine',lbl:'lun. 11, mar. 12, jeu. 14, ven. 15 janv.',chip:'En semaine',big:'11–15',top:'LUN.–VEN.',bot:'janv.',plus:'11–15 janv.'},
     mer:{day:'Mercredi',lbl:'13 janv.',chip:'Mer. 13',big:'13',top:'MER.',bot:'janv.',plus:'mer. 13 janv.'},
     we:{day:'Week-end',lbl:'15 → 17 janv.',chip:'Week-end 15–17',big:'15–17',top:'VEN.–DIM.',bot:'janv.',plus:'15–17 janv.'}}}];
-const TYPES={'Spectacle':'#C2255C','Sciences':'#1C64F2','Exposition':'#7048E8','Plein air':'#2B8A3E','Sport':'#C2410C','Autres':'#475569'};
+const TYPES={'Spectacle':'#C2255C','Sciences':'#1C64F2','Exposition':'#7048E8','Plein air':'#2B8A3E','Sport':'#C2410C','Atelier':'#0E7490','Autres':'#475569'};
 const TORDER=Object.keys(TYPES);
 const AGES=[['0-3','0–3 ans'],['4-6','4–6 ans'],['7-9','7–9 ans'],['10-12','10–12 ans']];
 const ALL=['0-3','4-6','7-9','10-12'];
 const ACT='https://claude.ai/artifact/833MUMMctRCsvBVzeakNaK';
 // Index des lieux du catalogue (page Activités), pour les favoris communs
 const PMIN=[{"id": "act-cur-005", "n": "Musée des Confluences", "t": "Exposition", "v": "Lyon 2e"}, {"id": "act-cur-003", "n": "Théâtre Comédie Odéon", "t": "Spectacle", "v": "Lyon 2e"}, {"id": "act-cur-001", "n": "Théâtre La Maison de Guignol", "t": "Spectacle", "v": "Lyon 5e"}, {"id": "act-cur-002", "n": "Théâtre Le Guignol de Lyon", "t": "Spectacle", "v": "Lyon 5e"}, {"id": "act-cur-006", "n": "Parc zoologique de la Tête d'Or", "t": "Plein air", "v": "Lyon 6e"}, {"id": "act-cur-007", "n": "Mini World Lyon", "t": "Exposition", "v": "Vaulx-en-Velin"}, {"id": "act-cur-004", "n": "Le Planétarium", "t": "Sciences", "v": "Vaulx-en-Velin"}, {"id": "act-1ee0db350b", "n": "Patinoire Charlemagne", "t": "Sport", "v": "Lyon 2e"}, {"id": "act-3b4fd98d79", "n": "Patinoire Baraban", "t": "Sport", "v": "Lyon 3e"}, {"id": "act-d9359d637e", "n": "Piscine Garibaldi", "t": "Sport", "v": "Lyon 3e"}, {"id": "act-1c55cc56f6", "n": "Piscine Tronchet", "t": "Sport", "v": "Lyon 6e"}, {"id": "act-1ad34ed840", "n": "Piscine du Rhône", "t": "Sport", "v": "Lyon 7e"}, {"id": "act-d8135a5ff2", "n": "Piscine d'hiver de Vaise", "t": "Sport", "v": "Lyon 9e"}, {"id": "act-c4cb5d0106", "n": "Piscine d'été de la Duchère", "t": "Sport", "v": "Lyon 9e"}, {"id": "act-bfe1b72944", "n": "Lyon Plage", "t": "Sport", "v": "Lyon 4e"}, {"id": "act-3df9fce69c", "n": "LOU Piscine - UCPA Aqua Stadium de Lyon", "t": "Sport", "v": "Lyon 7e"}, {"id": "act-a3bbb795b6", "n": "Centre aquatique Camille Muffat", "t": "Sport", "v": "Décines-Charpieu"}, {"id": "act-a5e35657c1", "n": "Centre aquatique Les Vagues", "t": "Sport", "v": "Meyzieu"}, {"id": "act-95b0612517", "n": "Piscine Isabelle Jouffroy", "t": "Sport", "v": "Caluire-et-Cuire"}, {"id": "act-1ecaa4ad3e", "n": "Centre aquatique Calicéo", "t": "Sport", "v": "Sainte-Foy-lès-Lyon"}, {"id": "act-d104545d4c", "n": "Fourvière Aventure", "t": "Plein air", "v": "Lyon 5e"}, {"id": "act-9d3ca6dd8c", "n": "City Aventure", "t": "Plein air", "v": "Sainte-Foy-lès-Lyon"}, {"id": "act-90dc031876", "n": "Bowling du 8ème", "t": "Autres", "v": "Lyon 8e"}, {"id": "act-c8b28f506a", "n": "Bowling de l'Ouest lyonnais", "t": "Autres", "v": "Brignais"}, {"id": "act-3a5c2f9c3d", "n": "Golf du Parc de Miribel Jonage", "t": "Sport", "v": "Vaulx-en-Velin"}, {"id": "act-88d403ddb8", "n": "Base Canoë-Kayak", "t": "Sport", "v": "Lyon 7e"}, {"id": "act-cf82a8543d", "n": "Poney club du Grand Celard", "t": "Sport", "v": "Chasselay"}, {"id": "act-74307fc977", "n": "Centre Équestre de Tournebride", "t": "Sport", "v": "Dardilly"}];
-const TCOL={'Spectacle':'#C2255C','Sciences':'#1C64F2','Exposition':'#7048E8','Plein air':'#2B8A3E','Sport':'#C2410C','Autres':'#475569'};
+const TCOL={'Spectacle':'#C2255C','Sciences':'#1C64F2','Exposition':'#7048E8','Plein air':'#2B8A3E','Sport':'#C2410C','Atelier':'#0E7490','Autres':'#475569'};
 // res: réservation conseillée · acc: accessibilité connue ('poussette', 'pmr') — seulement quand l'info est vérifiée
 const EV=[
 {id:'cur-marche-noel-carnot',free:1,t:ALL,s:['w52-mer'],c:'Autres',n:'Le marché de Noël de la place Carnot',a:'Tous âges',p:'Entrée libre',l:'Place Carnot',v:'Lyon 2e',ad:'Place Carnot, 69002 Lyon',in:0,prive:0,h:{'w52-mer':'Mer. 23 déc. · 11h–20h (dernier jour le jeu. 24)'},tip:'Une centaine de chalets devant Perrache. Dernière semaine : allez-y avant Noël.',ev:'https://www.marche-noel-lyon.com/',site:'https://www.lyon.fr/lieu/marches-divers/marche-de-noel'},
