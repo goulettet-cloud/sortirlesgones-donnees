@@ -1,37 +1,5 @@
 [
  {
-  "id": "cur-opera-roi-musique",
-  "source": "curation",
-  "source_id": "cur-opera-roi-musique",
-  "source_url": "https://www.opera-lyon.com/en/programme/saison-2026-2027/concert/the-music-hating-king",
-  "titre": "Le Roi qui n'aimait pas la musique — conte musical (Opéra de Lyon)",
-  "date": "2026-12-19",
-  "debut": "2026-12-17",
-  "fin": "2026-12-19",
-  "heure": "",
-  "horaires": "Du 17 au 19 déc. · 1h sans entracte (deux contes de 30 min) · horaires sur le site",
-  "occurrences": [],
-  "lieu": {
-   "nom": "Opéra de Lyon",
-   "adresse": "1 place de la Comédie",
-   "cp": "69001",
-   "commune": "Lyon 1er",
-   "lat": 45.7676,
-   "lng": 4.8361,
-   "site": "https://www.opera-lyon.com/"
-  },
-  "age_min": 5,
-  "age_max": 12,
-  "prix": "De 10 à 28 €",
-  "categorie": "Spectacle",
-  "statut": "publie",
-  "licence": "",
-  "attribution": "",
-  "maj_le": "2026-12-13",
-  "a_verifier_note": "Programmation famille de l'Opéra. Titre français à confirmer (page en anglais : The Music-Hating King / The King in Love). Horaires des séances non indiqués.",
-  "lien_evenement": "https://www.opera-lyon.com/en/programme/saison-2026-2027/concert/the-music-hating-king"
- },
- {
   "id": "cur-celestins-dark-circus",
   "source": "curation",
   "source_id": "cur-celestins-dark-circus",
