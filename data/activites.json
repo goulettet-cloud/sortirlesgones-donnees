@@ -304,16 +304,16 @@
    "equitation"
   ],
   "types": [
-   "Carrière",
-   "Carrière de dressage/rond de longe"
+   "Carrière de dressage/rond de longe",
+   "Carrière"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "4 chemin des terres d'or",
    "cp": "69280",
    "commune": "Marcy-l'Étoile",
-   "lat": 45.78186,
-   "lng": 4.71477
+   "lat": 45.7816,
+   "lng": 4.71462
   },
   "url": "",
   "source": "data-es",
@@ -358,8 +358,8 @@
    "equitation"
   ],
   "types": [
-   "Carrière",
    "Manège",
+   "Carrière",
    "Carrière de dressage/rond de longe"
   ],
   "organisateur_type": "prive",
@@ -367,8 +367,8 @@
    "adresse": "8 chemin des brelles",
    "cp": "69380",
    "commune": "Lissieu",
-   "lat": 45.8504,
-   "lng": 4.75588
+   "lat": 45.84982,
+   "lng": 4.75605
   },
   "url": "",
   "source": "data-es",
@@ -467,16 +467,16 @@
    "equitation"
   ],
   "types": [
-   "Carrière",
-   "Manège"
+   "Manège",
+   "Carrière"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "chemin du findez",
    "cp": "69340",
    "commune": "Francheville",
-   "lat": 45.73448,
-   "lng": 4.73137
+   "lat": 45.73378,
+   "lng": 4.73091
   },
   "url": "",
   "source": "data-es",
@@ -494,16 +494,16 @@
    "equitation"
   ],
   "types": [
-   "Manège",
-   "Carrière"
+   "Carrière",
+   "Manège"
   ],
   "organisateur_type": "public",
   "lieu": {
    "adresse": "112 Chemin de saint bonnet",
    "cp": "69800",
    "commune": "Saint-Priest",
-   "lat": 45.69247,
-   "lng": 4.96609
+   "lat": 45.69264,
+   "lng": 4.96516
   },
   "url": "",
   "source": "data-es",
@@ -529,8 +529,8 @@
    "adresse": "49 Chemin de la Clotre",
    "cp": "69380",
    "commune": "Lissieu",
-   "lat": 45.85818,
-   "lng": 4.74656
+   "lat": 45.85737,
+   "lng": 4.74685
   },
   "url": "",
   "source": "data-es",
@@ -732,16 +732,16 @@
    "equitation"
   ],
   "types": [
-   "Manège",
-   "Carrière"
+   "Carrière",
+   "Manège"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "53 rue vallières",
    "cp": "69390",
    "commune": "Vourles",
-   "lat": 45.67014,
-   "lng": 4.78243
+   "lat": 45.6695,
+   "lng": 4.77951
   },
   "url": "",
   "source": "data-es",
@@ -867,8 +867,8 @@
   ],
   "types": [
    "Manège",
-   "Carrière",
-   "Parcours de cross"
+   "Parcours de cross",
+   "Carrière"
   ],
   "organisateur_type": "prive",
   "lieu": {
@@ -1107,16 +1107,16 @@
    "equitation"
   ],
   "types": [
-   "Manège",
-   "Carrière"
+   "Carrière",
+   "Manège"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "137 rue claude Monnet",
    "cp": "69150",
    "commune": "Décines-Charpieu",
-   "lat": 45.7879,
-   "lng": 4.96587
+   "lat": 45.78763,
+   "lng": 4.96642
   },
   "url": "",
   "source": "data-es",
@@ -1163,9 +1163,9 @@
   ],
   "types": [
    "Parcours de cross",
+   "Carrière de dressage/rond de longe",
    "Piste de course sur le plat",
    "Carrière",
-   "Carrière de dressage/rond de longe",
    "Manège"
   ],
   "organisateur_type": "prive",
@@ -1247,8 +1247,8 @@
   ],
   "types": [
    "Manège",
-   "Parcours de cross",
-   "Carrière"
+   "Carrière",
+   "Parcours de cross"
   ],
   "organisateur_type": "prive",
   "lieu": {
@@ -3250,8 +3250,7 @@
   ],
   "types": [
    "Practice",
-   "Parcours 18 trous",
-   "Parcours 9 trous"
+   "Parcours 18 trous"
   ],
   "organisateur_type": "prive",
   "lieu": {
@@ -3277,8 +3276,8 @@
    "golf"
   ],
   "types": [
-   "Parcours 9 trous",
-   "Parcours 18 trous"
+   "Parcours 18 trous",
+   "Parcours 9 trous"
   ],
   "organisateur_type": "prive",
   "lieu": {
@@ -3826,8 +3825,8 @@
    "patinoire"
   ],
   "types": [
-   "Salle de musculation/cardiotraining",
    "Aire de sports de glace sportive",
+   "Salle de musculation/cardiotraining",
    "Salle de danse"
   ],
   "organisateur_type": "public",
@@ -3835,8 +3834,8 @@
    "adresse": "100 cours Charlemagne",
    "cp": "69002",
    "commune": "Lyon 2e Arrondissement",
-   "lat": 45.741875,
-   "lng": 4.820206
+   "lat": 45.74253893689855,
+   "lng": 4.819759278761387
   },
   "url": "",
   "source": "data-es",
@@ -4124,16 +4123,16 @@
    "piscine"
   ],
   "types": [
-   "Bassin ludique de natation",
-   "Bassin sportif de natation"
+   "Bassin sportif de natation",
+   "Bassin ludique de natation"
   ],
   "organisateur_type": "public",
   "lieu": {
    "adresse": "Place Gaillard Romanet",
    "cp": "69500",
    "commune": "Bron",
-   "lat": 45.74109,
-   "lng": 4.908286
+   "lat": 45.741354,
+   "lng": 4.908393
   },
   "url": "",
   "source": "data-es",
@@ -4655,8 +4654,8 @@
    "piscine"
   ],
   "types": [
-   "Fosse à plongeon",
    "Bassin ludique de natation",
+   "Fosse à plongeon",
    "Bassin sportif de natation"
   ],
   "organisateur_type": "public",
@@ -4664,8 +4663,8 @@
    "adresse": "270 AVENUE ANDREI SAKHARA",
    "cp": "69009",
    "commune": "Lyon 9e Arrondissement",
-   "lat": 45.78877,
-   "lng": 4.7981
+   "lat": 45.78858,
+   "lng": 4.79827
   },
   "url": "",
   "source": "data-es",
@@ -4923,16 +4922,16 @@
    "piscine"
   ],
   "types": [
-   "Bassin ludique de natation",
-   "Bassin sportif de natation"
+   "Bassin sportif de natation",
+   "Bassin ludique de natation"
   ],
   "organisateur_type": "public",
   "lieu": {
    "adresse": "AVENUE  ELIE VIGNAL quartier de MONTESSUY",
    "cp": "69300",
    "commune": "Caluire-et-Cuire",
-   "lat": 45.79228,
-   "lng": 4.85072
+   "lat": 45.79283,
+   "lng": 4.85096
   },
   "url": "",
   "source": "data-es",
@@ -5011,8 +5010,8 @@
    "piscine"
   ],
   "types": [
-   "Bassin mixte de natation",
    "Bassin ludique de natation",
+   "Bassin mixte de natation",
    "Bassin sportif de natation"
   ],
   "organisateur_type": "public",
@@ -5020,8 +5019,8 @@
    "adresse": "44 grande rue",
    "cp": "69600",
    "commune": "Oullins-Pierre-Bénite",
-   "lat": 45.71818,
-   "lng": 4.80907
+   "lat": 45.71816,
+   "lng": 4.80945
   },
   "url": "",
   "source": "data-es",
@@ -5698,16 +5697,16 @@
    "skate-roller"
   ],
   "types": [
-   "Pumptrack",
-   "Skatepark"
+   "Skatepark",
+   "Pumptrack"
   ],
   "organisateur_type": "public",
   "lieu": {
    "adresse": "70 Avenue Jean COLLOMB",
    "cp": "69280",
    "commune": "Marcy-l'Étoile",
-   "lat": 45.784659,
-   "lng": 4.709895
+   "lat": 45.784354,
+   "lng": 4.710063
   },
   "url": "",
   "source": "data-es",
@@ -6278,8 +6277,8 @@
    "adresse": "24 allée Pierre de Courbertin",
    "cp": "69007",
    "commune": "Lyon 7e Arrondissement",
-   "lat": 45.72394,
-   "lng": 4.82413
+   "lat": 45.7243,
+   "lng": 4.82483
   },
   "url": "",
   "source": "data-es",
@@ -6486,8 +6485,8 @@
    "adresse": "quai Général Sarrial",
    "cp": "69006",
    "commune": "Lyon 6e Arrondissement",
-   "lat": 45.76847,
-   "lng": 4.84089
+   "lat": 45.76839,
+   "lng": 4.84087
   },
   "url": "",
   "source": "data-es",
@@ -7078,16 +7077,16 @@
    "skate-roller"
   ],
   "types": [
-   "Skatepark",
-   "Pumptrack"
+   "Pumptrack",
+   "Skatepark"
   ],
   "organisateur_type": "public",
   "lieu": {
    "adresse": "rue de l'ancienne gare",
    "cp": "69440",
    "commune": "Saint-Laurent-d'Agny",
-   "lat": 45.641421,
-   "lng": 4.692043
+   "lat": 45.642161,
+   "lng": 4.693068
   },
   "url": "",
   "source": "data-es",
