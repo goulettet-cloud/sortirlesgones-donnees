@@ -32,38 +32,6 @@
   "lien_evenement": "https://www.theatredescelestins.com/"
  },
  {
-  "id": "cur-caillou-patachon",
-  "source": "curation",
-  "source_id": "cur-caillou-patachon",
-  "source_url": "https://69.agendaculturel.fr/jeune-public/lyon/le-noel-de-patachon.html",
-  "titre": "Le Noël de Patachon (Théâtre Sous le caillou)",
-  "date": "2026-12-23",
-  "debut": "2026-12-19",
-  "fin": "2026-12-23",
-  "heure": "",
-  "horaires": "Du 19 au 23 déc.",
-  "occurrences": [],
-  "lieu": {
-   "nom": "Théâtre Sous le caillou",
-   "adresse": "",
-   "cp": "",
-   "commune": "Lyon",
-   "lat": null,
-   "lng": null,
-   "site": ""
-  },
-  "age_min": 2,
-  "age_max": 6,
-  "prix": "Dès 6,95 €",
-  "categorie": "Spectacle",
-  "statut": "publie",
-  "licence": "",
-  "attribution": "",
-  "maj_le": "2026-12-13",
-  "a_verifier_note": "Aventures d'un chaton. ADRESSE, HORAIRES ET COORDONNÉES À COMPLÉTER. Âge indicatif.",
-  "lien_evenement": "https://69.agendaculturel.fr/jeune-public/lyon/le-noel-de-patachon.html"
- },
- {
   "id": "cur-guignol-bebe",
   "source": "curation",
   "source_id": "cur-guignol-bebe",

@@ -33,6 +33,34 @@
   "maj_le": "2026-07-05"
  },
  {
+  "id": "dt-e6cfebf9-6ca3-3c17-8a5f-26c07922dbd8",
+  "source": "datatourisme",
+  "source_id": "https://data.datatourisme.fr/13/e6cfebf9-6ca3-3c17-8a5f-26c07922dbd8",
+  "source_url": "https://museedesconfluences.fr/fr/expositions/expositions-temporaires/au-mali",
+  "lien_evenement": "https://museedesconfluences.fr/fr/expositions/expositions-temporaires/au-mali",
+  "titre": "Au Mali, quand les animaux dansent - Donation Sonia et Albert Loeb",
+  "date": "2026-12-24",
+  "debut": "2026-02-07",
+  "fin": "2027-02-07",
+  "heure": "",
+  "occurrences": [],
+  "lieu": {
+   "adresse": "86 quai Perrache Musée des Confluences",
+   "commune": "Lyon 2e Arrondissement",
+   "cp": "69002",
+   "lat": 45.733775,
+   "lng": 4.818794
+  },
+  "age_min": null,
+  "age_max": null,
+  "prix": "",
+  "categorie": "ExhibitionEvent",
+  "statut": "a_verifier",
+  "licence": "Licence Ouverte 2.0",
+  "attribution": "DATAtourisme / Lyon Tourisme et Congrès / ONLYLYON Tourisme",
+  "maj_le": "2026-04-21"
+ },
+ {
   "id": "dt-82c43126-8218-381e-a30e-e945b6d6d955",
   "source": "datatourisme",
   "source_id": "https://data.datatourisme.fr/13/82c43126-8218-381e-a30e-e945b6d6d955",
@@ -96,34 +124,6 @@
   "licence": "Licence Ouverte 2.0",
   "attribution": "DATAtourisme / Lyon Tourisme et Congrès / ONLYLYON Tourisme",
   "maj_le": "2026-07-16"
- },
- {
-  "id": "dt-e6cfebf9-6ca3-3c17-8a5f-26c07922dbd8",
-  "source": "datatourisme",
-  "source_id": "https://data.datatourisme.fr/13/e6cfebf9-6ca3-3c17-8a5f-26c07922dbd8",
-  "source_url": "https://museedesconfluences.fr/fr/expositions/expositions-temporaires/au-mali",
-  "lien_evenement": "https://museedesconfluences.fr/fr/expositions/expositions-temporaires/au-mali",
-  "titre": "Au Mali, quand les animaux dansent - Donation Sonia et Albert Loeb",
-  "date": "2026-12-23",
-  "debut": "2026-02-07",
-  "fin": "2027-02-07",
-  "heure": "",
-  "occurrences": [],
-  "lieu": {
-   "adresse": "86 quai Perrache Musée des Confluences",
-   "commune": "Lyon 2e Arrondissement",
-   "cp": "69002",
-   "lat": 45.733775,
-   "lng": 4.818794
-  },
-  "age_min": null,
-  "age_max": null,
-  "prix": "",
-  "categorie": "ExhibitionEvent",
-  "statut": "a_verifier",
-  "licence": "Licence Ouverte 2.0",
-  "attribution": "DATAtourisme / Lyon Tourisme et Congrès / ONLYLYON Tourisme",
-  "maj_le": "2026-04-21"
  },
  {
   "id": "dt-31894d2d-1ff2-3593-b397-010d76faeeed",
