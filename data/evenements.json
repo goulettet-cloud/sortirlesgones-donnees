@@ -1,37 +1,5 @@
 [
  {
-  "id": "cur-celestins-dark-circus",
-  "source": "curation",
-  "source_id": "cur-celestins-dark-circus",
-  "source_url": "https://www.lyon.fr/node/819608",
-  "titre": "Dark Circus — spectacle visuel et musical (Célestins)",
-  "date": "2026-12-23",
-  "debut": "2026-12-23",
-  "fin": "2026-12-27",
-  "heure": "",
-  "horaires": "Du 23 au 27 déc. · 55 min · horaires sur le site des Célestins",
-  "occurrences": [],
-  "lieu": {
-   "nom": "Célestins, Théâtre de Lyon",
-   "adresse": "4 rue Charles Dullin",
-   "cp": "69002",
-   "commune": "Lyon 2e",
-   "lat": 45.7604,
-   "lng": 4.8318,
-   "site": "https://www.theatredescelestins.com/"
-  },
-  "age_min": 8,
-  "age_max": 12,
-  "prix": "Tarif famille : enfant jusqu'à 16 ans 8–14 € · adulte 13–30 €",
-  "categorie": "Spectacle",
-  "statut": "publie",
-  "licence": "",
-  "attribution": "",
-  "maj_le": "2026-12-13",
-  "a_verifier_note": "Un film d'animation fabriqué en direct sur scène. Horaires non indiqués sur lyon.fr. Coordonnées approximatives.",
-  "lien_evenement": "https://www.theatredescelestins.com/"
- },
- {
   "id": "cur-guignol-bebe",
   "source": "curation",
   "source_id": "cur-guignol-bebe",

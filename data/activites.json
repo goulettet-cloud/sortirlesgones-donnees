@@ -213,8 +213,8 @@
    "bowling"
   ],
   "types": [
-   "Salle de billard",
-   "Bowling"
+   "Bowling",
+   "Salle de billard"
   ],
   "organisateur_type": "prive",
   "lieu": {
@@ -331,8 +331,8 @@
    "equitation"
   ],
   "types": [
-   "Carrière de dressage/rond de longe",
-   "Carrière"
+   "Carrière",
+   "Carrière de dressage/rond de longe"
   ],
   "organisateur_type": "prive",
   "lieu": {
@@ -358,8 +358,8 @@
    "equitation"
   ],
   "types": [
-   "Manège",
    "Carrière",
+   "Manège",
    "Carrière de dressage/rond de longe"
   ],
   "organisateur_type": "prive",
@@ -367,8 +367,8 @@
    "adresse": "8 chemin des brelles",
    "cp": "69380",
    "commune": "Lissieu",
-   "lat": 45.84982,
-   "lng": 4.75605
+   "lat": 45.8504,
+   "lng": 4.75588
   },
   "url": "",
   "source": "data-es",
@@ -386,17 +386,17 @@
    "equitation"
   ],
   "types": [
+   "Manège",
    "Carrière",
-   "Parcours de cross",
-   "Manège"
+   "Parcours de cross"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "60 chemin des dames",
    "cp": "69780",
    "commune": "Saint-Pierre-de-Chandieu",
-   "lat": 45.64342,
-   "lng": 4.97856
+   "lat": 45.64317,
+   "lng": 4.97682
   },
   "url": "",
   "source": "data-es",
@@ -440,16 +440,16 @@
    "equitation"
   ],
   "types": [
-   "Carrière",
-   "Manège"
+   "Manège",
+   "Carrière"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "45 chemin de la beffe",
    "cp": "69570",
    "commune": "Dardilly",
-   "lat": 45.80394,
-   "lng": 4.73097
+   "lat": 45.80347,
+   "lng": 4.73031
   },
   "url": "",
   "source": "data-es",
@@ -494,16 +494,16 @@
    "equitation"
   ],
   "types": [
-   "Carrière",
-   "Manège"
+   "Manège",
+   "Carrière"
   ],
   "organisateur_type": "public",
   "lieu": {
    "adresse": "112 Chemin de saint bonnet",
    "cp": "69800",
    "commune": "Saint-Priest",
-   "lat": 45.69264,
-   "lng": 4.96516
+   "lat": 45.69284,
+   "lng": 4.96583
   },
   "url": "",
   "source": "data-es",
@@ -529,8 +529,8 @@
    "adresse": "49 Chemin de la Clotre",
    "cp": "69380",
    "commune": "Lissieu",
-   "lat": 45.85737,
-   "lng": 4.74685
+   "lat": 45.85818,
+   "lng": 4.74656
   },
   "url": "",
   "source": "data-es",
@@ -600,19 +600,19 @@
    "equitation"
   ],
   "types": [
-   "Manège",
+   "Carrière",
    "Carrière de dressage/rond de longe",
-   "Carrière"
+   "Manège"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "chemin de la grange neuve",
    "cp": "69280",
    "commune": "Marcy-l'Étoile",
-   "lat": 45.786989,
-   "lng": 4.695017
+   "lat": 45.786555,
+   "lng": 4.695352
   },
-  "url": "",
+  "url": "http://www.grange-neuve.com/",
   "source": "data-es",
   "source_id": "I691270003",
   "licence": "Licence Ouverte 2.0",
@@ -732,16 +732,16 @@
    "equitation"
   ],
   "types": [
-   "Carrière",
-   "Manège"
+   "Manège",
+   "Carrière"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "53 rue vallières",
    "cp": "69390",
    "commune": "Vourles",
-   "lat": 45.6695,
-   "lng": 4.77951
+   "lat": 45.67014,
+   "lng": 4.78243
   },
   "url": "",
   "source": "data-es",
@@ -811,16 +811,16 @@
    "equitation"
   ],
   "types": [
-   "Carrière",
-   "Manège"
+   "Manège",
+   "Carrière"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "791 Chemin de four",
    "cp": "69270",
    "commune": "Cailloux-sur-Fontaines",
-   "lat": 45.85805,
-   "lng": 4.87178
+   "lat": 45.8579,
+   "lng": 4.87148
   },
   "url": "",
   "source": "data-es",
@@ -866,17 +866,17 @@
    "equitation"
   ],
   "types": [
-   "Manège",
+   "Carrière",
    "Parcours de cross",
-   "Carrière"
+   "Manège"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "12 Chemin de la Brochetière",
    "cp": "69570",
    "commune": "Dardilly",
-   "lat": 45.81471,
-   "lng": 4.72994
+   "lat": 45.81603,
+   "lng": 4.72845
   },
   "url": "",
   "source": "data-es",
@@ -1000,8 +1000,8 @@
    "equitation"
   ],
   "types": [
-   "Carrière de dressage/rond de longe",
    "Carrière",
+   "Carrière de dressage/rond de longe",
    "Manège"
   ],
   "organisateur_type": "prive",
@@ -1009,8 +1009,8 @@
    "adresse": "1 Route de pusignan",
    "cp": "69330",
    "commune": "Jonage",
-   "lat": 45.78536,
-   "lng": 5.05765
+   "lat": 45.78428,
+   "lng": 5.05858
   },
   "url": "",
   "source": "data-es",
@@ -1028,16 +1028,16 @@
    "equitation"
   ],
   "types": [
-   "Manège",
-   "Carrière"
+   "Carrière",
+   "Manège"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "Chemin du creux du lac",
    "cp": "69380",
    "commune": "Dommartin",
-   "lat": 45.82574,
-   "lng": 4.69403
+   "lat": 45.8261,
+   "lng": 4.69373
   },
   "url": "",
   "source": "data-es",
@@ -1107,16 +1107,16 @@
    "equitation"
   ],
   "types": [
-   "Carrière",
-   "Manège"
+   "Manège",
+   "Carrière"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "137 rue claude Monnet",
    "cp": "69150",
    "commune": "Décines-Charpieu",
-   "lat": 45.78763,
-   "lng": 4.96642
+   "lat": 45.7879,
+   "lng": 4.96587
   },
   "url": "",
   "source": "data-es",
@@ -1162,9 +1162,9 @@
    "equitation"
   ],
   "types": [
+   "Piste de course sur le plat",
    "Parcours de cross",
    "Carrière de dressage/rond de longe",
-   "Piste de course sur le plat",
    "Carrière",
    "Manège"
   ],
@@ -1173,8 +1173,8 @@
    "adresse": "12  Chemin de la Brochetière",
    "cp": "69570",
    "commune": "Dardilly",
-   "lat": 45.815493,
-   "lng": 4.728597
+   "lat": 45.814803,
+   "lng": 4.732683
   },
   "url": "",
   "source": "data-es",
@@ -1218,8 +1218,8 @@
    "equitation"
   ],
   "types": [
-   "Parcours de cross",
    "Carrière",
+   "Parcours de cross",
    "Manège"
   ],
   "organisateur_type": "prive",
@@ -1227,8 +1227,8 @@
    "adresse": "le poirier",
    "cp": "69210",
    "commune": "Lentilly",
-   "lat": 45.79538,
-   "lng": 4.69241
+   "lat": 45.79549,
+   "lng": 4.69108
   },
   "url": "",
   "source": "data-es",
@@ -1246,8 +1246,8 @@
    "equitation"
   ],
   "types": [
-   "Manège",
    "Carrière",
+   "Manège",
    "Parcours de cross"
   ],
   "organisateur_type": "prive",
@@ -3825,17 +3825,17 @@
    "patinoire"
   ],
   "types": [
+   "Salle de danse",
    "Aire de sports de glace sportive",
-   "Salle de musculation/cardiotraining",
-   "Salle de danse"
+   "Salle de musculation/cardiotraining"
   ],
   "organisateur_type": "public",
   "lieu": {
    "adresse": "100 cours Charlemagne",
    "cp": "69002",
    "commune": "Lyon 2e Arrondissement",
-   "lat": 45.74253893689855,
-   "lng": 4.819759278761387
+   "lat": 45.741875,
+   "lng": 4.820206
   },
   "url": "",
   "source": "data-es",
@@ -3958,16 +3958,16 @@
    "piscine"
   ],
   "types": [
-   "Terrain de football",
-   "Terrain mixte"
+   "Terrain mixte",
+   "Terrain de football"
   ],
   "organisateur_type": "public",
   "lieu": {
    "adresse": "65 Rue du Dauphiné",
    "cp": "69800",
    "commune": "Saint-Priest",
-   "lat": 45.714405,
-   "lng": 4.917412
+   "lat": 45.71493,
+   "lng": 4.918377
   },
   "url": "",
   "source": "data-es",
@@ -3985,16 +3985,16 @@
    "piscine"
   ],
   "types": [
-   "Bassin d'exercices aquatiques",
-   "Bassin ludique de natation"
+   "Bassin ludique de natation",
+   "Bassin d'exercices aquatiques"
   ],
   "organisateur_type": "prive",
   "lieu": {
    "adresse": "Rue sainte barbe Le plan du loup",
    "cp": "69110",
    "commune": "Sainte-Foy-lès-Lyon",
-   "lat": 45.731303,
-   "lng": 4.786692
+   "lat": 45.731305,
+   "lng": 4.786693
   },
   "url": "",
   "source": "data-es",
@@ -4012,8 +4012,8 @@
    "piscine"
   ],
   "types": [
-   "Bassin sportif de natation",
    "Bassin mixte de natation",
+   "Bassin sportif de natation",
    "Bassin ludique de natation"
   ],
   "organisateur_type": "public",
@@ -4021,8 +4021,8 @@
    "adresse": "110 Rue Emile Zola",
    "cp": "69150",
    "commune": "Décines-Charpieu",
-   "lat": 45.763302,
-   "lng": 4.952855
+   "lat": 45.763305,
+   "lng": 4.953166
   },
   "url": "",
   "source": "data-es",
@@ -4257,16 +4257,16 @@
    "piscine"
   ],
   "types": [
-   "Bassin mixte de natation",
-   "Bassin sportif de natation"
+   "Bassin sportif de natation",
+   "Bassin mixte de natation"
   ],
   "organisateur_type": "public",
   "lieu": {
    "adresse": "102 rue Antoine Charrial",
    "cp": "69003",
    "commune": "Lyon 3e Arrondissement",
-   "lat": 45.7573662621,
-   "lng": 4.87098544836
+   "lat": 45.75739,
+   "lng": 4.87123
   },
   "url": "",
   "source": "data-es",
@@ -4338,8 +4338,8 @@
    "piscine"
   ],
   "types": [
-   "Bassin ludique de natation",
-   "Bassin sportif de natation"
+   "Bassin sportif de natation",
+   "Bassin ludique de natation"
   ],
   "organisateur_type": "public",
   "lieu": {
@@ -4347,7 +4347,7 @@
    "cp": "69320",
    "commune": "Feyzin",
    "lat": 45.66582,
-   "lng": 4.84536
+   "lng": 4.84509
   },
   "url": "",
   "source": "data-es",
@@ -4523,8 +4523,8 @@
    "piscine"
   ],
   "types": [
-   "Bassin sportif de natation",
-   "Bassin ludique de natation"
+   "Bassin ludique de natation",
+   "Bassin sportif de natation"
   ],
   "organisateur_type": "public",
   "lieu": {
@@ -4682,16 +4682,16 @@
    "piscine"
   ],
   "types": [
-   "Bassin mixte de natation",
-   "Bassin ludique de natation"
+   "Bassin ludique de natation",
+   "Bassin mixte de natation"
   ],
   "organisateur_type": "public",
   "lieu": {
    "adresse": "12 PLACE LATARJET",
    "cp": "69008",
    "commune": "Lyon 8e Arrondissement",
-   "lat": 45.73045,
-   "lng": 4.88613
+   "lat": 45.73039,
+   "lng": 4.88636
   },
   "url": "",
   "source": "data-es",
@@ -4842,8 +4842,8 @@
   ],
   "types": [
    "Bassin mixte de natation",
-   "Bassin sportif de natation",
-   "Fosse à plongée"
+   "Fosse à plongée",
+   "Bassin sportif de natation"
   ],
   "organisateur_type": "public",
   "lieu": {
@@ -4922,16 +4922,16 @@
    "piscine"
   ],
   "types": [
-   "Bassin sportif de natation",
-   "Bassin ludique de natation"
+   "Bassin ludique de natation",
+   "Bassin sportif de natation"
   ],
   "organisateur_type": "public",
   "lieu": {
    "adresse": "AVENUE  ELIE VIGNAL quartier de MONTESSUY",
    "cp": "69300",
    "commune": "Caluire-et-Cuire",
-   "lat": 45.79283,
-   "lng": 4.85096
+   "lat": 45.79228,
+   "lng": 4.85072
   },
   "url": "",
   "source": "data-es",
@@ -5010,17 +5010,17 @@
    "piscine"
   ],
   "types": [
+   "Bassin sportif de natation",
    "Bassin ludique de natation",
-   "Bassin mixte de natation",
-   "Bassin sportif de natation"
+   "Bassin mixte de natation"
   ],
   "organisateur_type": "public",
   "lieu": {
    "adresse": "44 grande rue",
    "cp": "69600",
    "commune": "Oullins-Pierre-Bénite",
-   "lat": 45.71816,
-   "lng": 4.80945
+   "lat": 45.71839,
+   "lng": 4.80969
   },
   "url": "",
   "source": "data-es",
@@ -6277,8 +6277,8 @@
    "adresse": "24 allée Pierre de Courbertin",
    "cp": "69007",
    "commune": "Lyon 7e Arrondissement",
-   "lat": 45.7243,
-   "lng": 4.82483
+   "lat": 45.72394,
+   "lng": 4.82413
   },
   "url": "",
   "source": "data-es",
@@ -6485,8 +6485,8 @@
    "adresse": "quai Général Sarrial",
    "cp": "69006",
    "commune": "Lyon 6e Arrondissement",
-   "lat": 45.76839,
-   "lng": 4.84087
+   "lat": 45.76847,
+   "lng": 4.84089
   },
   "url": "",
   "source": "data-es",
@@ -6998,16 +6998,16 @@
    "skate-roller"
   ],
   "types": [
-   "Skatepark",
-   "Pumptrack"
+   "Pumptrack",
+   "Skatepark"
   ],
   "organisateur_type": "public",
   "lieu": {
    "adresse": "rue de la Liberté",
    "cp": "69740",
    "commune": "Genas",
-   "lat": 45.7269881345,
-   "lng": 5.0037201815
+   "lat": 45.726880761,
+   "lng": 5.00374406576
   },
   "url": "",
   "source": "data-es",
