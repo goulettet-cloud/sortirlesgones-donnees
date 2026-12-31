@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T04:51:30.753Z",
+ "maj": "2026-12-31T04:51:08.420Z",
  "licence": "Licence Ouverte 2.0 (Etalab) pour DATAtourisme ; licence propre à chaque agenda OpenAgenda",
  "sources": [
   {
@@ -17,9 +17,9 @@
    "erreurs": []
   }
  ],
- "publies": 23,
+ "publies": 19,
  "a_verifier": 5,
  "retires": 13,
  "valides": 24,
- "agenda": 21
+ "agenda": 9
 }
