@@ -352,38 +352,6 @@
   "lien_evenement": "https://museedelillusion.fr/"
  },
  {
-  "id": "cur-celestins-antichambre",
-  "source": "curation",
-  "source_id": "cur-celestins-antichambre",
-  "source_url": "https://www.lyon.fr/node/819608",
-  "titre": "Antichambre (Célestins)",
-  "date": "2026-12-30",
-  "debut": "2026-12-29",
-  "fin": "2026-12-31",
-  "heure": "",
-  "horaires": "Du 29 au 31 déc. · 50 min · horaires sur le site des Célestins",
-  "occurrences": [],
-  "lieu": {
-   "nom": "Célestins, Théâtre de Lyon",
-   "adresse": "4 rue Charles Dullin",
-   "cp": "69002",
-   "commune": "Lyon 2e",
-   "lat": 45.7604,
-   "lng": 4.8318,
-   "site": "https://www.theatredescelestins.com/"
-  },
-  "age_min": 8,
-  "age_max": 12,
-  "prix": "Tarif famille : enfant jusqu'à 16 ans 8–14 € · adulte 13–30 €",
-  "categorie": "Spectacle",
-  "statut": "publie",
-  "licence": "",
-  "attribution": "",
-  "maj_le": "2026-12-13",
-  "a_verifier_note": "Horaires non indiqués sur lyon.fr. Coordonnées approximatives.",
-  "lien_evenement": "https://www.theatredescelestins.com/"
- },
- {
   "id": "cur-acte2-reveries",
   "source": "curation",
   "source_id": "cur-acte2-reveries",
